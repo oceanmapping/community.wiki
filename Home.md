@@ -1,4 +1,4 @@
-The **Multibeam Community Wiki** hosts resources from the [MAC](https://mac.unols.org) and guidance from users throughout the multibeam mapping community, with the aim of improving data quality and uptime for all.
+The **Ocean Mapping Community Wiki** hosts resources from the [Multibeam Advisory Committee](https://mac.unols.org) and experts throughout the ocean mapping community, with the aim of improving data quality and uptime for all.
 
 This platform is for sharing your configurations, practices, and 'lessons learned' with other mappers.
 
@@ -20,6 +20,12 @@ Please [contact us](mailto:mac-help@unols.org) to request a topic or [contribute
 1. Transit mapping
 1. Troubleshooting
 1. Bug trackers
+
+## Other mapping topics
+Links to other system guidance, from the surface through the seabed.
+1. Acoustic Doppler Current Profilers (ADCPs)
+1. EK60/EK80 midwater mapping
+1. Subbottom profilers
 
 ## Resources
 Below are a few helpful resources to find, manage and evaluate data.
