@@ -1,0 +1,5 @@
+Please add your name and affiliation so that we can help foster the community of knowledge:
+
+Kevin Jerram, University of New Hampshire Center for Coastal and Ocean Mapping, Multibeam Advisory Committee
+Colleen Peters, Saildrone, MAC groupie
+Shannon Hoy, NOAA Office of Ocean Exploration and Research
