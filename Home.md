@@ -42,9 +42,11 @@ Below are a few helpful resources to find, manage and evaluate data.
 ## Planning Tools
 1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels)
 1. [GMRT Map Tool](https://www.gmrt.org/GMRTMapTool/) - helpful for locating/downloading background data for planning maps, Fledermaus visualizations, etc. 
+1. [SmartMap](https://www.hydroffice.org/smartmap/) - sound speed forecasting and line planning web service  
 1. [Coordinate Systems](https://epsg.io/)
 1. [Coordinate Conversion](http://rcn.montana.edu/resources/converter.aspx) - handy for converting between geographic and UTM for single points.
 1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - a library of web map applications for background data products, also available to integrate with ESRI Arc Pro/Online!
+1. [Mapshaper](https://mapshaper.org/) - quick conversions of line planning file formats
 
 # Contact Us
 [**Kevin Jerram**](mailto:mac-help@unols.org), University of New Hampshire Center for Coastal and Ocean Mapping, Multibeam Advisory Committee\
