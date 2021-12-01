@@ -6,9 +6,7 @@ This platform is for sharing your configurations, practices, and 'lessons learne
 We hope you'll [add your expertise](https://github.com/oceanmapping/community/wiki/Adding-and-Editing-Content) to the conversation and [provide feedback](#contact-us).
 
 # Multibeam topics
-A wide variety of topics have been suggested by partners in academia, government, and industry. 
-
-Please [contact us](mailto:mac-help@unols.org) to request a topic or [contribute directly](https://github.com/oceanmapping/community/wiki/Adding-and-Editing-Content).
+A wide variety of topics have been suggested by partners in academia, government, and industry.
 
 1. [Dimensional control](https://github.com/oceanmapping/community/wiki/Dimensional-control)
 1. [Calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test))
