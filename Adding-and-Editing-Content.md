@@ -33,13 +33,15 @@ Please [email the MAC](mailto:mac-help@unols.org) to be added as a GitHub collab
 
 Remember this is new for many of us and we are excited for your contributions!
 
-## Through the MAC
-You don't have to edit the wiki to contribute.  [Contact us](mailto:mac-help@unols.org) with the content you'd like to add or the changes you'd like to see. 
+## Contact us
+You don't have join GitHub to contribute.  Please reach out to any of the wiki managers with the content or updates you'd like to see.
+ 
+[**Kevin Jerram**](mailto:mac-help@unols.org), University of New Hampshire Center for Coastal and Ocean Mapping, Multibeam Advisory Committee\
+[**Shannon Hoy**](mailto:shannon.hoy@noaa.gov), NOAA Office of Ocean Exploration and Research\
+**Colleen Peters**, Saildrone
 
 # Support
 GitHub has several helpful resources:
 1. [Writing on GitHub](https://docs.github.com/en/github/writing-on-github)
 1. [Using wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 1. Add others you like!
-
-[Reach out](mailto:mac-help@unols.org) any time with questions or comments.
