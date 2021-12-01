@@ -5,6 +5,8 @@ This platform is for sharing your configurations, practices, and 'lessons learne
 ## Contributing
 We hope you'll [add your expertise](https://github.com/oceanmapping/community/wiki/Adding-and-Editing-Content) to the conversation and provide [feedback to the MAC](mailto:mac-help@unols.org).
 
+[List of Contributors](https://github.com/oceanmapping/community/wiki/Contributors)
+
 ## Multibeam topics
 A wide variety of topics have been suggested by partners in academia, government, and industry. 
 
