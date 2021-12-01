@@ -1,4 +1,4 @@
-The **Ocean Mapping Community Wiki** hosts resources from the [Multibeam Advisory Committee](https://mac.unols.org) and experts throughout the ocean mapping community, with the aim of improving data quality and uptime for all.
+The **Ocean Mapping Community Wiki** is hosted by the [Multibeam Advisory Committee](https://mac.unols.org), providing resources and expertise throughout the global ocean mapping community, with the aim of improving data quality and uptime for all.
 
 This platform is for sharing your configurations, practices, and 'lessons learned' with other mappers.
 
