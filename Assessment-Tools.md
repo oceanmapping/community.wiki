@@ -52,7 +52,7 @@ The BIST menu is accessed through the Installation Parameters.
 
 SIS 4 | SIS 5
 :-------------------------:|:-------------------------:
-![](https://github.com/oceanmapping/community/wiki/blob/main/BIST%20menu%20SIS%204%20small.png) | ![](https://github.com/oceanmapping/community/blob/main/BIST%20menu%20SIS%205%20small.png)
+![](https://github.com/oceanmapping/community/blob/main/BIST%20menu%20SIS%204%20small.png) | ![](https://github.com/oceanmapping/community/blob/main/BIST%20menu%20SIS%205%20small.png)
 
 Be aware of certain features / limitations for [SIS 4](#sis-4) and [SIS 5](#sis-5) and consult each test section for recommendations on acquisition.
 
