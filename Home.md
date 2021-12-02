@@ -26,7 +26,7 @@ Links to other system guidance, from the surface through the seabed.
 1. Subbottom profilers
 
 # Resources
-Below are a few helpful resources to find, manage and evaluate data.
+Below are a few helpful resources to find, manage and evaluate ocean mapping data.
 
 ## Finding Data
 1. [GMRT resources](https://www.gmrt.org) - only processed data is published to this grid, GMRT includes so much more than bathymetry!
@@ -47,6 +47,15 @@ Below are a few helpful resources to find, manage and evaluate data.
 1. [Coordinate Conversion](http://rcn.montana.edu/resources/converter.aspx) - handy for converting between geographic and UTM for single points.
 1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - a library of web map applications for background data products, also available to integrate with ESRI Arc Pro/Online!
 1. [Mapshaper](https://mapshaper.org/) - quick conversions of line planning file formats
+
+## ADCP Resources
+[UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
+
+## Midwater Mapping
+Midwater Mapping Working Group
+
+## General Ocean Science Resources
+1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
 
 # Contact Us
 [**Kevin Jerram**](mailto:mac-help@unols.org), University of New Hampshire Center for Coastal and Ocean Mapping, Multibeam Advisory Committee\
