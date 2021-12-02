@@ -54,7 +54,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 ## Midwater Mapping
 Midwater Mapping Working Group
 
-## General Ocean Science Resources
+## General Ocean Science
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
 
 # Contact Us
