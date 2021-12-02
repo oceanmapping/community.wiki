@@ -19,3 +19,28 @@ The recommendations address a few common pitfalls:
 
 The MAC welcomes other user experiences and recommendations related to mapping system survey reports.
 
+# Axis and Sign Conventions
+Manufacturers generally define a fixed set of axis and sign conventions that *must be applied consistently* for all survey reporting and software configuration.  Misinterpretations of axis and sign conventions are a primary cause of survey reporting and software configuration errors.
+
+Axis and sign conventions are presented below for several hardware manufacturers.
+
+| Manufacturer |    +X    |    +Y    |    +Z    |  +Roll   |  +Pitch  |  +Heading |   Source  |
+| ------------ | -------- | -------- | -------- | -------- | -------- |  -------- |  -------- |
+|  Kongsberg   | Forward  | Starboard| Down     | Port Up  | Bow Up   |  Compass  |  [EM Installation Manual](https://www.kongsberg.com/globalassets/maritime/km-products/product-documents/427620_em304_installation_manual_en.pdf) p. 140 |
+|  Seapath     | Forward  | Starboard| Down     | Port Up  | Bow Up   |  Compass  |  MRU 5+ Installation Manual p. 146 |
+|  Applanix     | Forward  | Starboard| Down     | Port Up  | Bow Up   |  Compass  |  POS MV V5 Guide p. 2-31 |
+
+## Right Hand Rule
+Coordinate systems can be described as 'right-handed' or 'left-handed' based on the orientation of the +Z axis from the X-Y plane.
+
+[Wiki image of RH coordinate system]
+
+## Kongsberg / Seapath
+
+## Reson
+
+## Applanix
+
+## iXBlue
+
+
