@@ -1,8 +1,8 @@
 # Overview
 Multibeam assessment tools developed by the MAC include:
 
-1. Swath Coverage Plotter
-1. Swath Accuracy Plotter
+1. [Swath Coverage Plotter](#swath-coverage-plotter)
+1. [Swath Accuracy Plotter](#swath-accuracy-plotter)
 1. [BIST Plotter](#bist-plotter)
 1. [File Trimmer](#file-trimmer)
 
@@ -14,6 +14,32 @@ The tools are available as standalone Python apps on the [multibeam_tools_distri
 
 Currently, only Kongsberg data formats are supported.
 
+# Swath Coverage Plotter
+The swath coverage plotter extracts the outermost soundings (flagged 'valid') and plots these with a variety of filtering and plotting options.  Currently only .all and .kmall are supported.
+
+[Swath coverage plotter image]
+
+## Data collection
+## Plotting
+## Filtering
+## Archiving
+## Data rates
+
+# Swath Accuracy Plotter
+The swath accuracy plotter compares soundings in a given file to a trusted bathymetric reference surface.  Differences between 'crossline' soundings and the reference grid are plotted as a function of absolute depth bias (m) or percentage of water depth (%WD).  The mean and standard deviation of these differences are calculated in 1-degree bins across the swath to examine trends.
+
+[Swath accuracy plotter image]
+
+## Data collection
+### Reference surface
+### Crosslines
+
+## Processing 
+### Reference surface
+### Tide
+
+## Plotting
+## Filtering
 
 # BIST Plotter
 The Built-In Self-Test (BIST) plotter currently supports three types of testing:
