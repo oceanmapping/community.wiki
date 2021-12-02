@@ -17,7 +17,7 @@ Currently, only Kongsberg data formats are supported.
 # Swath Coverage Plotter
 The swath coverage plotter extracts the outermost soundings (flagged 'valid') and plots these with a variety of filtering and plotting options.  Currently only .all and .kmall are supported.
 
-![](https://github.com/oceanmapping/community/blob/main/08_MAC_Tools_swath_coverage_plotter_EX_EM304_SAT_vs_2018-19_EM302_data_filter_options.PNG)
+![Swath coverage plotter example](https://github.com/oceanmapping/community/blob/main/08_04_MAC_Tools_swath_coverage_plotter_EX_EM304_SAT_vs_2018-19_EM302_updated.PNG)
 
 ## Data collection
 ## Plotting
@@ -26,11 +26,14 @@ The swath coverage plotter extracts the outermost soundings (flagged 'valid') an
 ## Archiving
 ## Gap Filler
 ## Data rates
+The swath coverage plotter calculates data rates based on a running average of the time and bytes between first swaths in each ping cycle.  Water column data rates are estimated from the associated (.wcd or .kmwcd) files, if available in the same directory.
+
+![Data rates calculated for coverage files](https://github.com/oceanmapping/community/blob/main/AT_EM124_SAT_coverage_off_shelf_20210718_files_13-20_data_rate%20small.png)
 
 # Swath Accuracy Plotter
 The swath accuracy plotter compares soundings in a given file to a trusted bathymetric reference surface.  Differences between 'crossline' soundings and the reference grid are plotted as a function of absolute depth bias (m) or percentage of water depth (%WD).  The mean and standard deviation of these differences are calculated in 1-degree bins across the swath to examine trends.
 
-![](https://github.com/oceanmapping/community/blob/main/08_MAC_Tools_acc_plotter_combined.png)
+![Swath accuracy plotter examples](https://github.com/oceanmapping/community/blob/main/08_MAC_Tools_acc_plotter_combined.png)
 
 ## Data collection
 ### Reference surface
@@ -61,7 +64,7 @@ The Built-In Self-Test (BIST) plotter currently supports three types of testing:
 1. [RX Channels](#tx-and-rx-channels)
 1. [RX Noise Level](#rx-noise-level)
 
-![BIST Plotter test types](https://github.com/oceanmapping/community/blob/main/08_MAC_Tools_BIST_plotter_updated.png)
+![BIST Plotter test types](https://github.com/oceanmapping/community/blob/main/08_08_MAC_Tools_BIST_plotter_updated.png)
 
 ## Collecting BISTs
 The BIST menu is accessed through the Installation Parameters.
