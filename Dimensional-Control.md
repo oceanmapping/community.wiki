@@ -47,6 +47,8 @@ Axis and sign conventions are presented below for several hardware manufacturers
 ## Right-Hand Rule
 Coordinate systems can be described as 'right-handed' (RH) or 'left-handed' (LH) based on the orientation of the +Z axis from the X-Y plane.
 
+![Vessel reference frame and right-hand rule example](https://github.com/oceanmapping/community/blob/main/Applanix%20sign%20convention%20no%20figure%20number%20small.PNG)
+
 In both cases, you can easily visualize a RH or LH coordinate system using your thumb as +X, pointer finger as +Y, and middle finger as +Z.  The only difference is which hand is used; this changes the orientation of the 'Z' finger relative to the 'X' and 'Y' fingers.
 
 *Rotations* about these axes are typically described by the [right-hand rule](https://en.wikipedia.org/wiki/Right-hand_rule).  After aligning the right-hand thumb with the positive axis, the curvature of the right hand (i.e., the direction that the fingers are pointing) represents a positive rotation about that axis.  For instance, aligning the RH thumb with the +X axis (toward the bow) indicates that roll (rotation about X) is positive with starboard side down and port side up.
