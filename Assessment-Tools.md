@@ -17,18 +17,20 @@ Currently, only Kongsberg data formats are supported.
 # Swath Coverage Plotter
 The swath coverage plotter extracts the outermost soundings (flagged 'valid') and plots these with a variety of filtering and plotting options.  Currently only .all and .kmall are supported.
 
-[Swath coverage plotter image]
+![](https://github.com/oceanmapping/community/blob/main/08_MAC_Tools_swath_coverage_plotter_EX_EM304_SAT_vs_2018-19_EM302_data_filter_options.PNG)
 
 ## Data collection
 ## Plotting
 ## Filtering
+## Theoretical coverage
 ## Archiving
+## Gap Filler
 ## Data rates
 
 # Swath Accuracy Plotter
 The swath accuracy plotter compares soundings in a given file to a trusted bathymetric reference surface.  Differences between 'crossline' soundings and the reference grid are plotted as a function of absolute depth bias (m) or percentage of water depth (%WD).  The mean and standard deviation of these differences are calculated in 1-degree bins across the swath to examine trends.
 
-[Swath accuracy plotter image]
+![](https://github.com/oceanmapping/community/blob/main/08_MAC_Tools_acc_plotter_combined.png)
 
 ## Data collection
 ### Reference surface
@@ -36,16 +38,30 @@ The swath accuracy plotter compares soundings in a given file to a trusted bathy
 
 ## Processing 
 ### Reference surface
+[Importing and filtering reference surfaces]
+
+![](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_2.PNG)
+
 ### Tide
+[Sourcing and importing a tide file]
 
 ## Plotting
+[Plotting crossline coverage and results]
+
+![](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_4.PNG)
+
+![](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_1.PNG)
+
 ## Filtering
+[Filtering crosslines to remove outliers]
 
 # BIST Plotter
 The Built-In Self-Test (BIST) plotter currently supports three types of testing:
 1. [TX Channels](#tx-and-rx-channels)
 1. [RX Channels](#tx-and-rx-channels)
 1. [RX Noise Level](#rx-noise-level)
+
+![BIST Plotter test types](https://github.com/oceanmapping/community/blob/main/08_MAC_Tools_BIST_plotter_updated.png)
 
 ## Collecting BISTs
 The BIST menu is accessed through the Installation Parameters.
