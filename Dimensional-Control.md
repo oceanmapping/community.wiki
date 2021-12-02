@@ -42,7 +42,7 @@ Axis and sign conventions are presented below for several hardware manufacturers
 1. Heave sign conventions in a mapping system are generally controlled by the selected attitude input format (e.g., Simrad 3000 or KM binary)
 1. Kongsberg waterline in SIS is positive down from the origin
 1. Reson waterline is positive up from the Center of Gravity Point (CGP)
-1. Simrad EK80 water level is positive down from the origin (i.e., Kongsberg convention; personal communication with Kongsberg support, as this is not stated explicitly in Simrad documentation)
+1. Simrad EK80 water level is positive down from the origin (i.e., Kongsberg convention; personal communication 2021-05-04 with Kongsberg support, as this is not stated explicitly in Simrad documentation)
 
 ## Right-Hand Rule
 Coordinate systems can be described as 'right-handed' (RH) or 'left-handed' (LH) based on the orientation of the +Z axis from the X-Y plane.
