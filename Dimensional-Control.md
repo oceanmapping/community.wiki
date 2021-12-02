@@ -22,7 +22,9 @@ The MAC welcomes other user experiences and recommendations related to mapping s
 # Axis and Sign Conventions
 Manufacturers generally define a fixed set of axis and sign conventions that *must be applied correctly* for all survey reporting and software configuration.  Misinterpretations of axis and sign conventions are a primary cause of survey reporting and software configuration errors.
 
-Axis and sign conventions are presented below for several hardware manufacturers (alphabetical order).  All units are meters and degrees unless otherwise noted.  Sources are linked if publicly available; otherwise, consult the manufacturer for documentation.
+Axis and sign conventions are presented below for several hardware manufacturers (alphabetical order).  All units are meters and degrees unless otherwise noted.
+
+*It is always recommended to confirm these conventions with the most recent manufacturer documentation.  Sources are linked if publicly available; otherwise, please consult the manufacturer.*
 
 | System      | +X  | +Y   | +Z   |  +Roll  | +Pitch   | +Heading| +Heave | +Waterline |   Source  |
 |-------------|-----|------|------|---------|----------|---------|--------|-----------|-----------|
@@ -38,7 +40,7 @@ Notes:
 1. Reson conventions may differ between models and documents (e.g., T50 dual-head drawings are +X forward, +Y starboard, Z+ down)
 1. Simrad rotations are assumed to follow the right-hand rule (as do Seapath and other Kongsberg products)
 
-## Right Hand Rule
+## Right-Hand Rule
 Coordinate systems can be described as 'right-handed' (RH) or 'left-handed' (LH) based on the orientation of the +Z axis from the X-Y plane.
 
 In both cases, you can easily visualize a RH or LH coordinate system using your thumb as +X, pointer finger as +Y, and middle finger as +Z.  The only difference is which hand is used; this changes the orientation of the 'Z' finger relative to the 'X' and 'Y' fingers.
