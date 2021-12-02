@@ -22,16 +22,16 @@ The MAC welcomes other user experiences and recommendations related to mapping s
 # Axis and Sign Conventions
 Manufacturers generally define a fixed set of axis and sign conventions that *must be applied correctly* for all survey reporting and software configuration.  Misinterpretations of axis and sign conventions are a primary cause of survey reporting and software configuration errors.
 
-Axis and sign conventions are presented below for several hardware manufacturers (alphabetical order).  Sources are linked if publicly available; otherwise, consult the manufacturer for documentation.
+Axis and sign conventions are presented below for several hardware manufacturers (alphabetical order).  All units are meters and degrees unless otherwise noted.  Sources are linked if publicly available; otherwise, consult the manufacturer for documentation.
 
-| System        |    +X    |    +Y    |    +Z    |  +Roll   |  +Pitch  |  +Heading |   Source  |
-| ------------  | -------- | -------- | -------- | -------- | -------- |  -------- |  -------- |
-|  **Applanix** | Forward  | Starboard| Down     | Port Up  | Bow Up   |  Compass  |  POS MV V5 Guide p. 2-31 |
-|  **iXBlue**   | Forward  | Port     | Up       | Port Down| Bow Down   |  Compass  |  iXBlue PHINS report (DRiX) |
-|  **Kongsberg**| Forward  | Starboard| Down     | Port Up  | Bow Up   |  Compass  |  [EM Installation Manual](https://www.kongsberg.com/globalassets/maritime/km-products/product-documents/427620_em304_installation_manual_en.pdf) p. 140 |
-|  **Reson**    | Starboard| Forward  | Up       | Port Up  | Bow Up   |  Compass  |  [Teledyne PDS](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Teledyne%20PDS%20User%20Manual.pdf) p. 117, [Calibration](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Multibeam%20Calibration.pdf) p. 20 |
-|  **Seapath**  | Forward  | Starboard| Down     | Port Up  | Bow Up   |  Compass  |  MRU 5+ Installation Manual p. 146 |
-|  **Simrad**   | Forward  | Starboard| Down     | Port Up  | Bow Up   |  Compass  |  [EK80 Manual](https://www.simrad.online/ek80/ref_en/default.htm), Transducer Installation |
+| System      | +X  | +Y   | +Z   |  +Roll  | +Pitch   | +Heading| +Heave | +Waterline |   Source  |
+|-------------|-----|------|------|---------|----------|---------|--------|-----------|-----------|
+|**Applanix** | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS |        |           | POS MV V5 Guide sec. 2-31 |
+|**iXBlue**   | FWD | PORT | UP   | PORT UP | BOW DOWN | COMPASS |        |           | PHINS Manual (Rev. Q) pp. 42-45 |
+|**Kongsberg**| FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS |        | DOWN      | [EM Installation Manual](https://www.kongsberg.com/globalassets/maritime/km-products/product-documents/427620_em304_installation_manual_en.pdf) p. 140 |
+|**Reson**    | STBD| FWD  | UP   | PORT UP | BOW UP   | COMPASS |        |           | [Teledyne PDS](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Teledyne%20PDS%20User%20Manual.pdf) p. 117, [Calibration](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Multibeam%20Calibration.pdf) p. 20 |
+|**Seapath**  | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | DOWN   |    N/A    | MRU 5+ Installation Manual (Rev. 8) pp. 33, 146 |
+|**Simrad**   | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS |        |           | [EK80 Manual](https://www.simrad.online/ek80/ref_en/default.htm), Transducer Installation |
 
 Notes:
 1. iXBlue alongship (X), athwartship (Y), and vertical (Z) axes are named '1', '2', and '3', respectively.
