@@ -20,25 +20,29 @@ The recommendations address a few common pitfalls:
 The MAC welcomes other user experiences and recommendations related to mapping system survey reports.
 
 # Axis and Sign Conventions
-Manufacturers generally define a fixed set of axis and sign conventions that *must be applied correctly* for all survey reporting and software configuration.  Misinterpretations of axis and sign conventions are a primary cause of survey reporting and software configuration errors.
+Manufacturers define axis and sign conventions that *must be applied correctly* when interpreting survey reports and configuring software. 
+ Misinterpretation of these conventions will cause data quality issues that cannot always be addressed in post-processing.
 
 Axis and sign conventions are presented below for several hardware manufacturers (alphabetical order).  All units are meters and degrees unless otherwise noted.
 
 *It is always recommended to confirm these conventions with the most recent manufacturer documentation.  Sources are linked if publicly available; otherwise, please consult the manufacturer.*
 
-| System      | +X  | +Y   | +Z   |  +Roll  | +Pitch   | +Heading| +Heave | +Waterline |   Source  |
-|-------------|-----|------|------|---------|----------|---------|--------|-----------|-----------|
-|**Applanix** | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS |        |           | POS MV V5 Guide sec. 2-31 |
-|**iXBlue**   | FWD | PORT | UP   | PORT UP | BOW DOWN | COMPASS |        |           | PHINS Manual (Rev. Q) pp. 42-45 |
-|**Kongsberg**| FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS |        | DOWN      | [EM Installation Manual](https://www.kongsberg.com/globalassets/maritime/km-products/product-documents/427620_em304_installation_manual_en.pdf) p. 140 |
-|**Reson**    | STBD| FWD  | UP   | PORT UP | BOW UP   | COMPASS |        |           | [Teledyne PDS](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Teledyne%20PDS%20User%20Manual.pdf) p. 117, [Calibration](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Multibeam%20Calibration.pdf) p. 20 |
-|**Seapath**  | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | DOWN   |    N/A    | MRU 5+ Installation Manual (Rev. 8) pp. 33, 146 |
-|**Simrad**   | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS |        |           | [EK80 Manual](https://www.simrad.online/ek80/ref_en/default.htm), Transducer Installation |
+| System      | +X  | +Y   | +Z   |  +Roll  | +Pitch   | +Heading| +Heave         | +Waterline       | Source    |
+|-------------|-----|------|------|---------|----------|---------|----------------|------------------|-----------|
+|**Applanix** | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | DOWN           | N/A              | POS MV V5 Guide (Rev. 4) secs. 2-31, 5-8|
+|**iXBlue**   | FWD | PORT | UP   | PORT UP | BOW DOWN | COMPASS | N/A<sup>4</sup>| N/A              | PHINS Manual (Rev. Q) pp. 42-45 |
+|**Kongsberg**| FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | N/A<sup>4</sup>| DOWN <sup>5</sup>| [EM Installation Manual](https://www.kongsberg.com/globalassets/maritime/km-products/product-documents/427620_em304_installation_manual_en.pdf) p. 140 |
+|**Reson**    | STBD| FWD  | UP   | PORT UP | BOW UP   | COMPASS | N/A<sup>4</sup>| UP <sup>6</sup>  | [Teledyne PDS](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Teledyne%20PDS%20User%20Manual.pdf) p. 117, [Calibration](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Multibeam%20Calibration.pdf) p. 20 |
+|**Seapath**  | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | DOWN           | N/A              | MRU 5+ Installation Manual (Rev. 8) pp. 33, 146 |
+|**Simrad**   | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | N/A<sup>4</sup>| DOWN <sup>7</sup>| [EK80 Manual](https://www.simrad.online/ek80/ref_en/default.htm), Transducer Installation |
 
-Notes:
 1. iXBlue alongship (X), athwartship (Y), and vertical (Z) axes are named '1', '2', and '3', respectively.
 1. Reson conventions may differ between models and documents (e.g., T50 dual-head drawings are +X forward, +Y starboard, Z+ down)
 1. Simrad rotations are assumed to follow the right-hand rule (as do Seapath and other Kongsberg products)
+1. Heave sign conventions in a mapping system are generally controlled by the selected attitude input format (e.g., Simrad 3000 or KM binary)
+1. Kongsberg waterline in SIS is positive down from the origin
+1. Reson waterline is positive up from the Center of Gravity Point (CGP)
+1. Simrad EK80 water level is positive down from the origin (i.e., Kongsberg convention; personal communication with Kongsberg support, as this is not stated explicitly in Simrad documentation)
 
 ## Right-Hand Rule
 Coordinate systems can be described as 'right-handed' (RH) or 'left-handed' (LH) based on the orientation of the +Z axis from the X-Y plane.
