@@ -34,7 +34,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [GMRT resources](https://www.gmrt.org) - only processed data is published to this grid, GMRT includes so much more than bathymetry!
 1. [GEBCO](https://download.gebco.net/) - Can download the grid with or without satellite altimetry mask
 1. [IHO Data Centre for Digital Bathymetry](https://www.ncei.noaa.gov/maps/iho_dcdb/) - find out where industry and other non-public data exists
-1. [NCEI Bathymetry Viewer](https://www.ncei.noaa.gov/maps/bathymetry/) - some of the data in this mosaic is not processed--user beware.
+1. [NCEI Bathymetry Viewer](https://www.ncei.noaa.gov/maps/bathymetry/) - most of the data in this mosaic is not processed--user beware.
 1. [EMODnet Bathymetry](https://www.emodnet-bathymetry.eu/data-products) - data for the European region. Can also find out where non-public data exists and make inquiries for access.
 
 ## Data Tools
@@ -60,6 +60,6 @@ Midwater Mapping Working Group
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
 
 # Contact Us
-[**Kevin Jerram**](mailto:mac-help@unols.org), University of New Hampshire Center for Coastal and Ocean Mapping, Multibeam Advisory Committee\
-[**Shannon Hoy**](mailto:shannon.hoy@noaa.gov), NOAA Office of Ocean Exploration and Research\
-**Colleen Peters**, Saildrone
+[Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee\
+[Shannon Hoy](mailto:shannon.hoy@noaa.gov), NOAA Office of Ocean Exploration and Research\
+[Colleen Peters](mailto:colleen.peters@saildrone.com), Saildrone
