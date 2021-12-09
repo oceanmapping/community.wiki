@@ -19,8 +19,55 @@ The swath coverage plotter extracts the outermost soundings (flagged 'valid') an
 
 ![Swath coverage plotter example](https://github.com/oceanmapping/community/blob/main/08_04_MAC_Tools_swath_coverage_plotter_EX_EM304_SAT_vs_2018-19_EM302_updated.PNG)
 
+
+## Purpose
+Swath coverage testing is intended to illustrate the maximum coverage achieved by a given multibeam system over a wide range of depths.  The depth range of interest spans from the shallowest typical operating depth for the vessel down to the practical swath extinction limit (e.g., where the system may no longer track the seafloor, as governed by attenuation of the transmitted signal, [noise levels](#rx-noise-level) perceived by the multibeam, and reflectivity of the seafloor).
+
+These tests are valuable for a wide variety of purposes, such as survey planning, system acceptance testing against expected performance, evaluating noise impacts of the vessel and other sensors, and routine quality assurance testing to detect hardware degradation or damage (e.g., following a dry dock maintenance period).  These data can be collected, archived, and compared throughout the service life for a given system, and across similar systems installed aboard multiple vessels.  Accordingly, swath coverage testing is a standard MAC SAT and QAT activity, and can be conducted opportunistically during transits for remote processing.
+
 ## Data collection
+Ideally, swath coverage test data is collected under vessel operating parameters (e.g., speed, engine lineup, active sensors) that reflects ‘typical’ mapping configurations.  For example, transit data collected at 12 kts with additional engines or generators online may not reflect the flow and machinery noise environment present at a typical mapping speed of 8 kts.  Additional acoustic sensors (e.g., a bridge Doppler speed log) may cause interference and outliers in the coverage data that do not represent the standard mapping configuration with those sensors secured.  Likewise, highly elevated sea state may not represent suitable mapping conditions.
+
+The MAC recommends acquiring coverage test data at typical mapping speeds (e.g., 8-10 kts) and crossing contours at perpendicular angles wherever possible.  Maintaining the ship heading directly up and down the slope is important for reducing coverage biases on either side of the swath that may result from the slope facing toward or away from the system.  A coverage test line off HI for the R/V *Roger Revelle* EM124 / EM712 SAT is shown as an example of transiting ‘up’ and ‘down’ the major seafloor slopes in order to reduce port / starboard coverage biases across a wide depth range (~100-4000 m).  In this example, the transit from waypoint A toward port was routed through waypoints B and C to cross contours more perpendicularly; this small amount of additional transit time produced much more useful data for coverage assessment. 
+
+![Swath coverage test lines crossing contours over a wide range of depths; line plan shown in Fledermaus and achieved coverage shown in Google Earth](https://github.com/oceanmapping/community/blob/main/swath%20coverage%20lines%20across%20contours.PNG)
+
+## Runtime parameters
+The purpose of testing is to let the multibeam system achieve its maximum coverage under the mode it selects automatically for the given depth.
+
+The following settings are generally recommended for Kongsberg EM systems to best illustrate ‘automatic’ system performance.  Vessels that use different parameters during routine mapping should apply those settings where appropriate, aside from the maximum angle, coverage, and depth gates that may inadvertently limit the coverage test data.
+
+| Parameter               | Recommended | Notes                       |
+|-------------------------|-------------|-----------------------------|
+| **Depth mode**          | Automatic   |                             |
+| **Dual swath**          | Dynamic     |                             |
+| **FM Transmission**     | Enabled     | Read checkbox carefully <sup>1</sup>|
+| **Max angles**          | 75°/75°     | 70°/70° for some systems    |
+| **Max coverage**        | Maximum     | Varies by model             |
+| **Depth limits**        | As needed   | Adjust as needed<sup>2</sup>|
+| **TX power**            | Maximum     | 0 dB                        |
+| **Frequency**           | Typical     | Match 'typical' mapping freq. <sup>3</sup>|
+| **Pitch stabilization** | Enabled     |                             |
+| **Alongship direction** | 0           |                             |
+| **Auto tilt**           | Off         |                             |
+| **Yaw stabilization**   | RMH         | Relative Mean Heading (Med.)|
+| **Enable scanning**     | Off         |                             |
+| **Spike filter**        | Medium      |                             |
+| **Range gate**          | Normal      |                             |
+| **Phase ramp**          | Normal      |                             |
+| **Penetration filter**  | Weak        |                             |
+| **Slope filter**        | Checked     |                             |
+| **Aeration filter**     | Unchecked   |                             |
+| **Sector tracking**     | Unchecked   |                             |
+| **Interference filter** | Unchecked   |                             |
+
+1. The FM checkbox *enables* or *disables* this option, depending on software version; ensure the correct selection to enable FM transmission as needed
+1. Operator should monitor the system and adjust depth gates as necessary to reduce outliers while ensuring a sufficient buffer to accommodate rapid depth changes along the slopes
+1. If user-selectable, the frequency range should match that used for ‘typical’ mapping operations; if multiple frequency ranges are used, then multiple data sets can be collected to evaluate frequency-specific coverage trends (e.g., 40-100 kHz and 70-100 kHz for the EM712, or 200, 300, and 400 kHz trends for the EM2040), just as separate data sets are acquired for difference systems (e.g., EM712 and EM124 data example above)
+
 ## Plotting
+
+
 ## Filtering
 ## Theoretical coverage
 ## Archiving
