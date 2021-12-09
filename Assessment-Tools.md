@@ -21,7 +21,7 @@ The swath coverage plotter extracts the outermost soundings (flagged 'valid') an
 
 
 ## Purpose
-Swath coverage testing is intended to illustrate the maximum coverage achieved by a given multibeam system over a wide range of depths.  The depth range of interest spans from the shallowest typical operating depth for the vessel down to the practical swath extinction limit (e.g., where the system may no longer track the seafloor, as governed by attenuation of the transmitted signal, [noise levels](#rx-noise-level) perceived by the multibeam, and reflectivity of the seafloor).
+Swath coverage testing is intended to illustrate the maximum coverage achieved by a given multibeam system over a wide range of depths.  The depth range of interest spans from the shallowest typical operating depth for the vessel down to the practical swath extinction limit (e.g., where the system may no longer track the seafloor, generally governed by attenuation of the transmitted signal, [noise levels](#rx-noise-level) perceived by the multibeam, and reflectivity of the seafloor).
 
 These tests are valuable for a wide variety of purposes, such as survey planning, system acceptance testing against expected performance, evaluating noise impacts of the vessel and other sensors, and routine quality assurance testing to detect hardware degradation or damage (e.g., following a dry dock maintenance period).  These data can be collected, archived, and compared throughout the service life for a given system, and across similar systems installed aboard multiple vessels.  Accordingly, swath coverage testing is a standard MAC SAT and QAT activity, and can be conducted opportunistically during transits for remote processing.
 
@@ -65,13 +65,65 @@ The following settings are generally recommended for Kongsberg EM systems to bes
 1. Operator should monitor the system and adjust depth gates as necessary to reduce outliers while ensuring a sufficient buffer to accommodate rapid depth changes along the slopes
 1. If user-selectable, the frequency range should match that used for ‘typical’ mapping operations; if multiple frequency ranges are used, then multiple data sets can be collected to evaluate frequency-specific coverage trends (e.g., 40-100 kHz and 70-100 kHz for the EM712, or 200, 300, and 400 kHz trends for the EM2040), just as separate data sets are acquired for difference systems (e.g., EM712 and EM124 data example above)
 
-## Plotting
+## Synchronization / multiple systems
+Note that multiple systems may collect swath coverage / extinction data simultaneously, provided that neither system causes interference or mistracking of the seafloor and that the performance of each system is representative of 'typical' mapping conditions.  Multiple systems may be synchronized with a common ping trigger, such as from a K-Sync or other source.  Care must be taken with any synchronization scheme in place to ensure ping triggering will continue if one (e.g., higher frequency) system fails to track the seafloor while another (e.g., lower frequency) maintains tracking.
 
+The EM712 / EM124 combination on R/V *Roger Revelle* provides a useful example case (above).  If transiting from shallow to deep, the EM712 may lose bottom track at ~2500 m and may be secured if transiting from shallow to deep, whereas the EM124 must continue to collect data.  If transiting from deep to shallow, the operator may start pinging the EM712 (without recording) in ~3000 m and then start recording when the EM712 starts to develop a very narrow swath with stable detection of the seafloor (i.e., slightly shallower than the extinction depth, as shown in the overlapping R/V Roger Revelle EM712 and EM124 coverage data in Google Earth, above).  Under all circumstances, the runtime parameters must accommodate the expected depth range, and may be adjusted throughout acquisition to reduce outliers.
 
-## Filtering
+## Plotting and filtering
+1. Use the **Add Files** or **Add Directory** button (incl. subdirectories, if desired) to load .all and .kmall coverage test files.
+1. Select **Calc Coverage** to process the loaded coverage files.
+
+The plotter will parse each file, extract the outermost soundings and associated runtime parameters from each ping, and plot the results.  The plotter will decimate the data uniformly if necessary (default: maximum 50,000 points) to improve plotting speed.  This limit is generally sufficient to depict coverage trends and is adjustable to meet your plotting needs.
+
+The **Plot** tab includes a variety of plotting options, such as setting custom plot limits and title information; adding lines representing swath angles or multiples of water depth; coloring and scaling by various runtime parameters and filter results; and setting the plot order for new and archive data.
+
+The **Filter** tab provides options to mask data that are not representative of typical performance, such as soundings that may have been inadvertantly limited by the runtime coverage limits (degrees or meters) or those with anomalous backscatter (reflectivity) values.
+
+![Swath coverage plotting and filtering options](https://github.com/oceanmapping/community/blob/main/swath%20coverage%20plotter%20options%20small.png)
+
 ## Theoretical coverage
+The theoretical coverage specification provided by a manufacturer can be plotted using the **Load Spec. Curve** button to compare achieved versus expected performance.
+
+For instance, the expected performance for a particular EM304 topside unit / EM302 TX array is shown as red curves on the port and starboard sides in the coverage plotter example above.  The underlying points were manually digitized from a sea acceptance report and recorded in the specification format described below, although manufacturers can usually provide expected coverage curves for all models or configurations across a wide range of oceanographic and seabed parameters.
+
+For the coverage plotter, this specification curve is described in a text file with:
+1. one-line header describing some parameters of the specification (e.g., -30 dB assumed seabed reflectivity)
+1. comma-delimited pairs of depth and total coverage in meters (e.g., "1600, 7500" means the system should achieve 7500 m of coverage in 1600 m depth, or 4.5 times water depth) 
+
+![Swath coverage specification text format](https://github.com/oceanmapping/community/blob/main/swath%20coverage%20plotter%20spec%20format.PNG)
+
+While manufacturers are understandably reluctant to share their theoretical coverage calculation software, the MAC and perhaps others would be interested in cataloging expected coverage curves provided in a standard format across oceanographic and seabed parameters (i.e., the calculation output rather than the software).
+
+For example, a set of coverage curves for a given model would cover a few nominal parameters:
+
+| Temperature / Reflectivity | -20 dB | -30 dB | -40 dB |
+|----------------------------|--------|--------|--------|
+| **Warm Ocean**             | Spec_1 | Spec_2 | Spec_3 |
+| **Cold Ocean**             | Spec_4 | Spec_5 | Spec_6 |
+
 ## Archiving
-## Gap Filler
+Coverage data loaded in the plotter can be archived for future reference without having to link back to the original files.
+
+Select 'Archive Data' to create a .pkl file with all 'new' data (soundings and runtime parameters parsed from the .all and .kmall files that have been plotted).  Ensure the archive file has a descriptive name.
+
+Select 'Load Archive' to load a .pkl file with historic coverage data.  The plot order and color parameters for the archive are controlled under the Plot tab.
+
+Note that the archive format will continue to change and may be replaced altogether with a new file type.  More recent plotting parameters may not have been saved in early archive versions, meaning some plotting options might not be available when these are loaded.  The original dataset can be reloaded and plotted to create a new archive if necessary.
+
+The example below shows EM712 (blue) and EM124 (black) data colored by frequency, clearly indicating differences in coverage as the EM712 approaches attenuation.  In this case, the EM124 data is loaded as an archive to show the histogram of sounding distributions for each system separately.
+
+![Example of EM124 and EM712 coverage data colored by frequency](https://github.com/oceanmapping/community/blob/main/swath%20coverage%20example%20EM124%20and%20EM712.png)
+
+## Gap-Filler
+Coverage trends observed during this assessment can be exported for use in the [BathyGlobe](https://bathyglobe.ccom.unh.edu/) Gap-Filler [link pending] developed by Colin Ware at the [CCOM VisLab](https://ccom.unh.edu/vislab/projects/).
+
+Select **Export Gap Filler** button with the desired data source ('new' or 'archive') to calculate the median coverage across a number of depth bins.  This trend (in multiples of water depth) is exported to a format describing the achieved coverage for line planning with that particular vessel or multibeam system using the Gap-Filler app.
+
+In the example below, the coverage trend for Gap-Filler is shown as black dots.  This particular dataset (collected during sea acceptance trials) revealed coverage trends that would exceed hard-coded limits (5000 m) in the acquisition software; these limits were updated by the manufacturer to support the wider achievable coverage.
+
+![Swath coverage trend exported to GapFiller](https://github.com/oceanmapping/community/blob/main/swath%20coverage%20example%20gap%20filler%20export.png)
+
 ## Data rates
 The swath coverage plotter calculates data rates based on a running average of the time and bytes between first swaths in each ping cycle.  Water column data rates are estimated from the associated (.wcd or .kmwcd) files, if available in the same directory.
 
