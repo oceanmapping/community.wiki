@@ -10,13 +10,13 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 # Multibeam topics
 A wide variety of topics have been suggested by partners in academia, government, and industry.
 
-1. [Dimensional control](https://github.com/oceanmapping/community/wiki/Dimensional-control)
-1. [Calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test))
-1. [Sound speed](https://github.com/oceanmapping/community/wiki/Sound-Speed)
+1. [Dimensional control](https://github.com/oceanmapping/community/wiki/Dimensional-control) - recommendations for acquiring sensor offsets to enhance system accuracy
+1. [Calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) - how to calibrate the multibeam sonars
+1. [Sound speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) - best practices and recommendations for incorporating sound speed into the multibeam survey
 1. [Data acquisition](https://github.com/oceanmapping/community/wiki/Data-Acquisition)
 1. Data processing
 1. Performance testing
-1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools)
+1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) - tools to help assess multibeam data quality and performance
 1. Transit mapping
 1. Troubleshooting
 1. Bug trackers
