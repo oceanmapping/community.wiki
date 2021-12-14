@@ -23,9 +23,14 @@ A wide variety of topics have been suggested by partners in academia, government
 
 # Other mapping topics
 Links to other system guidance, from the surface through the seabed.
-1. Acoustic Doppler Current Profilers (ADCPs)
-1. EK60/EK80 midwater mapping
-1. Subbottom profilers
+## ADCP Resources
+[UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
+
+## Midwater Mapping
+Midwater Mapping Working Group
+
+## Subbottom Profiling
+Subbottom topics
 
 # Resources
 Below are a few helpful resources to find, manage and evaluate ocean mapping data.
@@ -50,11 +55,10 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - a library of web map applications for background data products, also available to integrate with ESRI Arc Pro/Online
 1. [Mapshaper](https://mapshaper.org/) - quick conversions of line planning file formats
 
-## ADCP Resources
-[UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
 
-## Midwater Mapping
-Midwater Mapping Working Group
+## Presentations
+1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
+
 
 ## General Ocean Science
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
