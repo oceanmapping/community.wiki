@@ -60,8 +60,11 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
 
 
-## General Ocean Science
+## Best Practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
+1. [GEBCO Manual](https://www.gebco.net/data_and_products/gebco_cook_book/)
+
+
 
 # Contact Us
 [Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee\
