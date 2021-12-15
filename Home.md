@@ -27,7 +27,10 @@ Links to other system guidance, from the surface through the seabed.
 [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
 
 ## Midwater Mapping
-Midwater Mapping Working Group
+1. [What is Water Column Data?](https://storymaps.arcgis.com/stories/e245977def474bdba60952f30576908f)
+1. [Water Column Mapping](http://ccom.unh.edu/theme/water-column-mapping)
+1. [Water Column Sonar Data Viewer](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) - where to find publicly available water column data
+1. Midwater Mapping Working Group
 
 ## Subbottom Profiling
 Subbottom topics
@@ -41,6 +44,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [IHO Data Centre for Digital Bathymetry](https://www.ncei.noaa.gov/maps/iho_dcdb/) - find out where industry and other non-public data exists
 1. [NCEI Bathymetry Viewer](https://www.ncei.noaa.gov/maps/bathymetry/) - most of the data in this mosaic is not processed--user beware
 1. [EMODnet Bathymetry](https://www.emodnet-bathymetry.eu/data-products) - data for the European region; can also find out where non-public data exists and make inquiries for access
+1. [SCUFN](https://www.gebco.net/about_us/committees_and_groups/scufn/) How to determine if a feature has already been named, or to submit a name for a new seafloor feature!
 
 ## Data Tools
 1. [Ocean Data Tools](https://github.com/OceanDataTools) - tools for data acquisition, management and event logging
@@ -63,7 +67,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 ## Best Practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
 1. [GEBCO Manual](https://www.gebco.net/data_and_products/gebco_cook_book/)
-
+1. [NOAA OER DEEPWATER EXPLORATION MAPPING PROCEDURES MANUAL] (https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) 
 
 
 # Contact Us
