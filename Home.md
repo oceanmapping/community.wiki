@@ -18,7 +18,7 @@ A wide variety of topics have been suggested by partners in academia, government
 1. Performance testing
 1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) - tools to help assess multibeam data quality and performance
 1. Transit mapping
-1. Troubleshooting
+1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions for acquisition and processing
 1. Bug trackers
 
 # Other mapping topics
