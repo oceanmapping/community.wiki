@@ -74,15 +74,18 @@ The EM712 / EM124 combination on R/V *Roger Revelle* provides a useful example c
 1. Use the **Add Files** or **Add Directory** button (incl. subdirectories, if desired) to load .all and .kmall coverage test files.
 1. Select **Calc Coverage** to process the loaded coverage files.
 
+<img align="left" src="https://github.com/oceanmapping/community/blob/main/swath%20coverage%20plotter%20options%20small.png" alt="Swath coverage plotting and filtering options">
+
 The plotter will parse each file, extract the outermost soundings and associated runtime parameters from each ping, and plot the results.  The plotter will decimate the data uniformly if necessary (default: maximum 50,000 points) to improve plotting speed.  This limit is generally sufficient to depict coverage trends and is adjustable to meet your plotting needs.
 
 The **Plot** tab includes a variety of plotting options, such as setting custom plot limits and title information; adding lines representing swath angles or multiples of water depth; coloring and scaling by various runtime parameters and filter results; and setting the plot order for new and archive data.
 
 The **Filter** tab provides options to mask data that are not representative of typical performance, such as soundings that may have been inadvertantly limited by the runtime coverage limits (degrees or meters) or those with anomalous backscatter (reflectivity) values.
 
-![Swath coverage plotting and filtering options](https://github.com/oceanmapping/community/blob/main/swath%20coverage%20plotter%20options%20small.png)
+<br clear="left"/>
 
 ## Theoretical coverage
+<img align="right" src="https://github.com/oceanmapping/community/blob/main/swath%20coverage%20plotter%20spec%20format.PNG" alt="Swath coverage specification text format">
 The theoretical coverage specification provided by a manufacturer can be plotted using the **Load Spec. Curve** button to compare achieved versus expected performance.
 
 For instance, the expected performance for a particular EM304 topside unit / EM302 TX array is shown as red curves on the port and starboard sides in the coverage plotter example above.  The underlying points were manually digitized from a sea acceptance report and recorded in the specification format described below, although manufacturers can usually provide expected coverage curves for all models or configurations across a wide range of oceanographic and seabed parameters.
@@ -90,8 +93,6 @@ For instance, the expected performance for a particular EM304 topside unit / EM3
 For the coverage plotter, this specification curve is described in a text file with:
 1. one-line header describing some parameters of the specification (e.g., -30 dB assumed seabed reflectivity)
 1. comma-delimited pairs of depth and total coverage in meters (e.g., "1600, 7500" means the system should achieve 7500 m of coverage in 1600 m depth, or 4.5 times water depth) 
-
-![Swath coverage specification text format](https://github.com/oceanmapping/community/blob/main/swath%20coverage%20plotter%20spec%20format.PNG)
 
 While manufacturers are understandably reluctant to share their theoretical coverage calculation software, the MAC and perhaps others would be interested in cataloging expected coverage curves provided in a standard format across oceanographic and seabed parameters (i.e., the calculation output rather than the software).
 
@@ -102,7 +103,11 @@ For example, a set of coverage curves for a given model would cover a few nomina
 | **Warm Ocean**             | Spec_1 | Spec_2 | Spec_3 |
 | **Cold Ocean**             | Spec_4 | Spec_5 | Spec_6 |
 
+<br clear="right"/>
+
 ## Archiving
+<img align="right" src="https://github.com/oceanmapping/community/blob/main/swath%20coverage%20example%20EM124%20and%20EM712%20small.png" alt="Example of EM124 and EM712 coverage data colored by frequency">
+
 Coverage data loaded in the plotter can be archived for future reference without having to link back to the original files.
 
 Select 'Archive Data' to create a .pkl file with all 'new' data (soundings and runtime parameters parsed from the .all and .kmall files that have been plotted).  Ensure the archive file has a descriptive name.
@@ -111,9 +116,9 @@ Select 'Load Archive' to load a .pkl file with historic coverage data.  The plot
 
 Note that the archive format will continue to change and may be replaced altogether with a new file type.  More recent plotting parameters may not have been saved in early archive versions, meaning some plotting options might not be available when these are loaded.  The original dataset can be reloaded and plotted to create a new archive if necessary.
 
-The example below shows EM712 (blue) and EM124 (black) data colored by frequency, clearly indicating differences in coverage as the EM712 approaches attenuation.  In this case, the EM124 data is loaded as an archive to show the histogram of sounding distributions for each system separately.
+The example at right shows EM712 (blue) and EM124 (black) data colored by frequency, clearly indicating differences in coverage as the EM712 approaches attenuation.  In this case, the EM124 data is loaded as an archive to show the histogram of sounding distributions for each system separately.
 
-![Example of EM124 and EM712 coverage data colored by frequency](https://github.com/oceanmapping/community/blob/main/swath%20coverage%20example%20EM124%20and%20EM712.png)
+<br clear="right"/>
 
 ## Gap-Filler
 Coverage trends observed during this assessment can be exported for use in the [BathyGlobe](https://bathyglobe.ccom.unh.edu/) Gap-Filler [link pending] developed by Colin Ware at the [CCOM VisLab](https://ccom.unh.edu/vislab/projects/).
@@ -127,7 +132,7 @@ In the example below, the coverage trend for Gap-Filler is shown as black dots. 
 ## Data rates
 The swath coverage plotter calculates data rates based on a running average of the time and bytes between first swaths in each ping cycle.  Water column data rates are estimated from the associated (.wcd or .kmwcd) files, if available in the same directory.
 
-![Data rates calculated for coverage files](https://github.com/oceanmapping/community/blob/main/AT_EM124_SAT_coverage_off_shelf_20210718_files_13-20_data_rate%20small.png)
+![Data rates calculated for coverage files](https://github.com/oceanmapping/community/blob/main/AT_EM124_SAT_coverage_off_shelf_20210718_files_13-20_data_rate%20smaller.png)
 
 # Swath Accuracy Plotter
 The swath accuracy plotter compares soundings in a given file to a trusted bathymetric reference surface.  Differences between 'crossline' soundings and the reference grid are plotted as a function of absolute depth bias (m) or percentage of water depth (%WD).  The mean and standard deviation of these differences are calculated in 1-degree bins across the swath to examine trends.
