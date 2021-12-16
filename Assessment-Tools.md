@@ -140,8 +140,41 @@ The swath accuracy plotter compares soundings in a given file to a trusted bathy
 ![Swath accuracy plotter examples](https://github.com/oceanmapping/community/blob/main/08_MAC_Tools_acc_plotter_combined.png)
 
 ## Data collection
+Swath accuracy test data collection is typically broken into two parts:
+1. Reference surface survey
+1. Accuracy crosslines
+
+### Scope of accuracy testing
+The scope of the accuracy testing depends on the modes of interest and their intended depth ranges.  
+
+For example, a new Kongsberg system might be tested across all depth modes (nominally, Very Shallow or Shallow through Extra Deep or Extreme Deep, depending on system) using 'typical' runtime parameters (e.g., dual-swath and FM enabled).  This set of modes is typically sufficient to characterize baseline performance under the most commonly applicable settings, and might be repeated for quality assurance testing throughout the system's service life.  Other testing might focus on a select few modes to investigate data artifacts in particular conditions or depth ranges.
+
+More comprehensive testing or troubleshooting might include variations on runtime parameters or vessel operations within each depth mode to highlight the impacts of each decision, such as:
+1. single- and dual-swath;
+1. FM enabled and disabled;
+1. yaw stabilization enabled and disabled;
+1. different survey speeds; or
+1. other acoustic systems transmitting.
+
+### Planning constraints
+The reference survey is typically the more significant time commitment for each test, so reducing the number of surveys required can yield major time savings (or provide more flexibility for working around other ship activities).  For systems with discrete depth modes, it would be ideal to conduct an entirely new reference survey and set of crosslines within the intended depth range for every mode; however, this is usually impractical (or impossible, given the available terrain) and some scheduling and planning compromises must be made.
+
+Instead, the modes of interest can be grouped into depth ranges that are acceptable (if not ideal) for testing in order to reduce the number of reference surfaces. The depth ranges required for testing, and availability of suitable seafloor, will determine the locations of the reference surfaces.
+
+Each working area is a compromise, selecting from the available seafloor regions in order to assess a greater number of crossline modes within the constraints of scheduling and sea state.  The image below provides a planning overview of reference sites selected during EM304 MKII sea trials aboard the Okeanos Explorer (EX2101); four depth areas were selected for testing seven modes, building into the cruise plan across two distinct working areas in the Gulf of Mexico and off Blake Ridge.  (The transits across these depth ranges were used for swath coverage testing.)
+
+![Accuracy test sites selected for EM304 MKII sea acceptance trials](https://github.com/oceanmapping/community/blob/main/accuracy%20plotter%20reference%20sites%20EX2101%20combined.PNG)
+
+These areas were selected based on the intended depth ranges for each mode and the availability of suitable, flat seafloor.  Note that several of the deeper modes were run as crosslines at more than one reference site, providing some crossover to see how these modes behave at the upper and lower ends of their intended ranges.
+
 ### Reference surface
+A suitable reference surface site may already exist, in which case that survey step can be skipped if the existing reference grid is trusted.  If time allows, a re-survey of an existing reference surface can provide a useful comparison between ships or systems over the same terrain.
+
+### Reference surface
+Reference surface planning and settings
+
 ### Crosslines
+Crossline planning and settings
 
 ## Processing 
 ### Reference surface
