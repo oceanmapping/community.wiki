@@ -28,7 +28,7 @@ Links to other system guidance, from the surface through the seabed.
 
 ## Midwater Mapping
 1. [What is Water Column Data?](https://storymaps.arcgis.com/stories/e245977def474bdba60952f30576908f)
-1. [Water Column Mapping](http://ccom.unh.edu/theme/water-column-mapping)
+1. [Water Column Mapping](http://ccom.unh.edu/theme/water-column-mapping) - UNH overview
 1. [Water Column Sonar Data Viewer](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) - where to find publicly available water column data
 1. Midwater Mapping Working Group
 
@@ -54,7 +54,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels)
 1. [GMRT Map Tool](https://www.gmrt.org/GMRTMapTool/) - helpful for locating/downloading background data for planning maps, Fledermaus visualizations, etc. 
 1. [SmartMap](https://www.hydroffice.org/smartmap/) - sound speed forecasting and line planning web service  
-1. [Coordinate Systems](https://epsg.io/)
+1. [Coordinate Systems](https://epsg.io/) - find the espg code for a given coordinate system (useful for QPS, ESRI, etc.) 
 1. [Coordinate Conversion](http://rcn.montana.edu/resources/converter.aspx) - handy for converting between geographic and UTM for single points
 1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - a library of web map applications for background data products, also available to integrate with ESRI Arc Pro/Online
 1. [Mapshaper](https://mapshaper.org/) - quick conversions of line planning file formats
