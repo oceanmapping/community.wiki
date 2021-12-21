@@ -20,7 +20,7 @@ Troubleshooting steps are also of interest for solving common issues.
 
 # Adding and editing content
 ## Through GitHub
-Please [email the MAC](mailto:mac-help@unols.org) to be added as a GitHub collaborator.
+Please [contact us](https://github.com/oceanmapping/community/wiki#contact-us) to be added as a GitHub collaborator.
 
 1. Review the existing topics to see where your content fits.
 1. Whenever possible, expand on existing topics and add sub-topics to existing pages.
