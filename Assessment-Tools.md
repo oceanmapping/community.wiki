@@ -140,7 +140,7 @@ The swath coverage plotter calculates data rates based on a running average of t
 ![Difference between attitude datagram timestamp and MRU sample time](https://github.com/oceanmapping/community/blob/main/RR_EM124_SAT_system_then_ZDA_time_diff_small.png)
 
 # Swath Accuracy Plotter
-The swath accuracy plotter compares soundings in a given file to a trusted bathymetric reference surface.  Differences between 'crossline' soundings and the reference grid are plotted as a function of absolute depth bias (m) or percentage of water depth (%WD).  The mean and standard deviation of these differences are calculated in 1-degree bins across the swath to examine trends.
+The swath accuracy plotter compares soundings in a single-pass survey file to a trusted bathymetric reference surface.  Differences between 'crossline' soundings and the reference grid are plotted as depth biases in meters (m) or as percentages of water depth (%WD).  The mean and standard deviation of these differences are calculated in 1-degree bins across the swath to examine trends.
 
 ![Swath accuracy plotter examples](https://github.com/oceanmapping/community/blob/main/08_MAC_Tools_acc_plotter_combined.png)
 
@@ -148,6 +148,8 @@ The swath accuracy plotter compares soundings in a given file to a trusted bathy
 Swath accuracy test data collection is typically broken into two parts:
 1. Reference surface survey
 1. Accuracy crosslines
+
+The reference surface is typically surveyed in its entirety before accuracy crosslines are run across it.  However, the reverse order may be useful when there is uncertainty about approaching weather or the ship's departure time from a working area; this reverse order ensures crosslines are collected first before running as many reference survey lines as possible under the circumstances.
 
 ### Scope of data collection
 The scope of data collection depends on the modes of interest and their intended depth ranges.  
@@ -160,6 +162,8 @@ More comprehensive testing or troubleshooting might include variations on runtim
 1. yaw stabilization enabled and disabled;
 1. different survey speeds; and/or
 1. other acoustic systems transmitting.
+
+The 'depth modes' for some systems are more commonly described by the frequency range and pulse length (e.g., EM2040 operating at 300 kHz with short CW pulse) rather than 'Shallow' or 'Medium' modes.  Refer to the manufacturer specifications for available modes and review the typical survey runtime parameters to identify the modes of interest for a particular system.
 
 ### Planning constraints
 For systems with discrete depth modes, it would be ideal to conduct an entirely new reference survey and set of crosslines within the intended depth range for every mode.  However, this is usually impractical (or impossible, given the available terrain) and some scheduling and planning compromises must be made.
@@ -182,7 +186,7 @@ These are readily reused for accuracy crossline testing in future visits by thes
 
 
 ### Reference survey acquisition
-The reference survey should be planned over flat, benign, homogenous seafloor with slopes no greater than a few degrees.  Small regions of steeper slopes may be filtered during processing, if present (e.g., the 3900 m reference site off San Diego, below).
+The reference survey should be planned over relatively flat, benign, homogenous seafloor with slopes no greater than a few degrees.  Because the selected depths will likely be used for testing several different modes, the area may also be suitable for backscatter normalization across those modes [wiki development: add link to BS normalization section when complete]. 
 
 The reference survey lines are planned with a few key considerations:
 1. Orientation orthogonal to the crossline (or as a 'grid' if time allows)
@@ -190,13 +194,15 @@ The reference survey lines are planned with a few key considerations:
 1. Narrow spacing (e.g., 1 WD) to achieve very high sounding density
 1. Length sufficient to cover the full crossline swath width (e.g., 6-8 WD, with buffer for ship handling)
 1. Number of reference lines to accommodate desired crossline length
-    1. Typically 8-10 reference lines at 1 WD spacing, yielding several hundred crossline pings
+    1. Typically 6-10 reference lines at 1 WD spacing, depending on depth, to yield several hundred crossline pings
+
+Small regions of steeper slopes may be filtered during processing, if present (e.g., the 3900 m reference site off San Diego, below).  Likewise, the number of lines may be adjusted to fit the terrain and the schedule.
 
 ![SR2104 EM124 3900 m accuracy plan off San Diego](https://github.com/oceanmapping/community/blob/main/RR2020_ref_surf_overview_SR2104.PNG)
 
 Reference survey settings and speed should follow the 'typical' mapping settings for this depth.  Swath angles are typically narrowed to 65° on each side in order to cover slightly more than 4X WD coverage; this provides up to 500% coverage with 1 WD line spacing and increases ping rate (i.e., alongtrack sounding density) compared to wide-open swath angles of 70-75°.
 
-Sound speed profiles must be taken and applied routinely throughout the reference survey to preclude refraction artifacts.
+Sound speed profiles must be taken and applied routinely throughout the reference survey to preclude refraction artifacts.  Ideally, a CTD or XCTD cast is conducted to get the baseline for salinity and temperature profiles, and the salinity profile can be applied for processing additional XBT casts throughout data collection.
 
 For the example EM124 3900 m reference site above, the reference lines were acquired in Deeper mode with dual-swath, FM transmission, and yaw stabilization enabled.  The ship operated at its standard survey speed and machinery lineup (a vessel-specific decision that can be aided by [RX noise-vs-speed testing](https://github.com/oceanmapping/community/wiki/Assessment-Tools#rx-noise-level)) and all other echosounders were secured.
 
@@ -211,13 +217,39 @@ Crosslines are typically run in 'pairs' on opposite headings for each mode to as
 
 For the example reference site above, the crosslines were run first in the default mode for this depth (Deeper) plus Deep and Very Deep modes to capture their performance at the limits of the intended depth ranges for those modes.  These first three crossline modes were collected dual-swath, FM transmission, and yaw stabilization enabled, with all other echosounders secured.
 
-Additional crosslines were run with another echosounder (SBP29) operating in two different modes of synchronization with the EM124 ('synced' and 'burst'), as these systems will likely be operated together during future science missions.  The last two crossline tests were oriented with the seas in order to reduce the impacts of bubble sweep and utilize the ship time within the constraints of a degrading sea state.
+In this particular SAT example, additional crosslines were run with another echosounder (SBP29) operating in two different modes of synchronization with the EM124 ('synced' and 'burst'), as these systems will likely be operated together during future science missions.  The last two crossline tests were oriented with the seas in order to reduce the impacts of bubble sweep and utilize the ship time within the constraints of a degrading sea state.
 
 The table below provides an overview of crossline settings at this site, with user-selected mode changes in red.  Note that settings determined by the system under these parameters (e.g., swath mode and pulse form when dual-swath and FM transmission are enabled) are left in gray.
 
 ![SR2104 EM124 3900 m crossline settings](https://github.com/oceanmapping/community/blob/main/SR2104%203900m%20accuracy%20settings%20small.PNG)
 
-## Processing 
+## Processing
+The Swath Accuracy Plotter simply compares the crossline soundings to a reference surface provided by the user.  It is not meant to perform data processing available in third-party software.  [Note that a priority for development includes support for edited GSF files and more flexible file naming.]
+
+The user provides the following inputs:
+
+1. **Reference bathymetric grid** processed in third-party software
+    1. Format: .XYZ ASCII with no header
+    1. Projection: single UTM zone appropriate for the site
+    1. Units: meters, Z positive up
+    1. File name includes UTM zone (e.g., "SR2104_EM124_1000m_ref_surf_25m_UTM10N.xyz")
+    1. Tide correction applied prior to export
+
+1. **Crossline(s)** with sound speed applied during acquisition
+    1. Format: .all or .kmall
+
+1. OPTIONAL: **Sounding density grid** associated with the bathymetry grid
+    1. Format: .XYD ASCII with no header (may export as .XYZ and simply change extension)
+ 
+1. OPTIONAL: **Tide file** covering the crossline sounding times
+    1. Vertical datum **must** match that used for reference surface
+    1.  Format:
+        1. [Caris .tid](http://www.teledynecaris.com/docs/4.4.11/hips%20and%20sips/index.html#page/CARIS%20HIPS%20and%20SIPS%20Help/HIPS_SIPS_SupportFiles.47.08.html) (any source)
+        1. [TXPO .txt](https://tpxows.azurewebsites.net/) (predicted tide)
+            1. Note that the TXPO download format uses '24:00' for midnight; this is corrected on import
+
+QPS Qimera users may reference these [notes on exporting bathymetry and density grids](https://github.com/oceanmapping/community/blob/main/Qimera%20exports%20for%20Swath%20Accuracy%20Plotter.pdf) for use in the accuracy plotter. 
+
 ### Reference surface
 [Importing and filtering reference surfaces]
 
