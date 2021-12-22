@@ -149,8 +149,8 @@ Swath accuracy test data collection is typically broken into two parts:
 1. Reference surface survey
 1. Accuracy crosslines
 
-### Scope of accuracy testing
-The scope of the accuracy testing depends on the modes of interest and their intended depth ranges.  
+### Scope of data collection
+The scope of data collection depends on the modes of interest and their intended depth ranges.  
 
 For example, a new Kongsberg system might be tested across all depth modes (nominally, Very Shallow or Shallow through Extra Deep or Extreme Deep, depending on system) using 'typical' runtime parameters (e.g., dual-swath and FM enabled).  This set of modes is typically sufficient to characterize baseline performance under the most commonly applicable settings, and might be repeated for quality assurance testing throughout the system's service life.  Other testing might focus on a select few modes to investigate data artifacts in particular conditions or depth ranges.
 
@@ -158,28 +158,62 @@ More comprehensive testing or troubleshooting might include variations on runtim
 1. single- and dual-swath;
 1. FM enabled and disabled;
 1. yaw stabilization enabled and disabled;
-1. different survey speeds; or
+1. different survey speeds; and/or
 1. other acoustic systems transmitting.
 
 ### Planning constraints
-The reference survey is typically the more significant time commitment for each test, so reducing the number of surveys required can yield major time savings (or provide more flexibility for working around other ship activities).  For systems with discrete depth modes, it would be ideal to conduct an entirely new reference survey and set of crosslines within the intended depth range for every mode; however, this is usually impractical (or impossible, given the available terrain) and some scheduling and planning compromises must be made.
+For systems with discrete depth modes, it would be ideal to conduct an entirely new reference survey and set of crosslines within the intended depth range for every mode.  However, this is usually impractical (or impossible, given the available terrain) and some scheduling and planning compromises must be made.
 
-Instead, the modes of interest can be grouped into depth ranges that are acceptable (if not ideal) for testing in order to reduce the number of reference surfaces. The depth ranges required for testing, and availability of suitable seafloor, will determine the locations of the reference surfaces.
+### Reference depths
+The reference survey is typically the largest time commitment for each test, so reducing the number of surveys required can yield real savings.  This can be done by grouping the crossline modes of interest into depth ranges that are acceptable (if not ideal) and identifying a smaller number of reference depths that will accommodate these modes.  The depth ranges required for testing, and availability of suitable seafloor, will determine the locations of the reference surfaces.
 
-Each working area is a compromise, selecting from the available seafloor regions in order to assess a greater number of crossline modes within the constraints of scheduling and sea state.  The image below provides a planning overview of reference sites selected during EM304 MKII sea trials aboard the Okeanos Explorer (EX2101); four depth areas were selected for testing seven modes, building into the cruise plan across two distinct working areas in the Gulf of Mexico and off Blake Ridge.  (The transits across these depth ranges were used for swath coverage testing.)
+Each working area may be a compromise, selecting from the available seafloor regions in order to assess a greater number of crossline modes within the constraints of scheduling and sea state.  The image below provides a planning overview of reference sites selected during EM304 MKII sea trials aboard the _Okeanos Explorer_ (EX2101); four depth areas were selected for testing seven modes, building into the cruise plan across two distinct working areas in the Gulf of Mexico and off Blake Ridge.  (The transits across these depth ranges were used for swath coverage testing.)
 
 ![Accuracy test sites selected for EM304 MKII sea acceptance trials](https://github.com/oceanmapping/community/blob/main/accuracy%20plotter%20reference%20sites%20EX2101%20combined.PNG)
 
 These areas were selected based on the intended depth ranges for each mode and the availability of suitable, flat seafloor.  Note that several of the deeper modes were run as crosslines at more than one reference site, providing some crossover to see how these modes behave at the upper and lower ends of their intended ranges.
 
-### Reference surface
-A suitable reference surface site may already exist, in which case that survey step can be skipped if the existing reference grid is trusted.  If time allows, a re-survey of an existing reference surface can provide a useful comparison between ships or systems over the same terrain.
+### Existing reference surfaces
+A suitable reference surface site may already exist, in which case that survey step can be skipped if the existing reference grid is trusted.  For instance, several reference surfaces have been surveyed off San Francisco (Saildrone _Surveyor_ and R/V _Sally Ride_) and San Diego (R/V _Roger Revelle_, R/V _Sikuliaq_, and R/V _Sally Ride_) at depths of 110 to 3900 m.
 
-### Reference surface
-Reference surface planning and settings
+These are readily reused for accuracy crossline testing in future visits by these and other vessels (SR2104 EM124 SAT overview below).  If time allows, a re-survey of an existing reference surface can provide a useful comparison between ships or systems over the same terrain.
 
-### Crosslines
-Crossline planning and settings
+![R/V Sally Ride EM124 SAT overview re-occupying existing reference sites off San Francisco and San Diego](https://github.com/oceanmapping/community/blob/main/SR2104%20planning%20overview.png)
+
+
+### Reference survey acquisition
+The reference survey should be planned over flat, benign, homogenous seafloor with slopes no greater than a few degrees.  Small regions of steeper slopes may be filtered during processing, if present (e.g., the 3900 m reference site off San Diego, below).
+
+The reference survey lines are planned with a few key considerations:
+1. Orientation orthogonal to the crossline (or as a 'grid' if time allows)
+    1. This reduces alignment of any swath biases in the reference grid with the crosslines
+1. Narrow spacing (e.g., 1 WD) to achieve very high sounding density
+1. Length sufficient to cover the full crossline swath width (e.g., 6-8 WD, with buffer for ship handling)
+1. Number of reference lines to accommodate desired crossline length
+    1. Typically 8-10 reference lines at 1 WD spacing, yielding several hundred crossline pings
+
+![SR2104 EM124 3900 m accuracy plan off San Diego](https://github.com/oceanmapping/community/blob/main/RR2020_ref_surf_overview_SR2104.PNG)
+
+Reference survey settings and speed should follow the 'typical' mapping settings for this depth.  Swath angles are typically narrowed to 65° on each side in order to cover slightly more than 4X WD coverage; this provides up to 500% coverage with 1 WD line spacing and increases ping rate (i.e., alongtrack sounding density) compared to wide-open swath angles of 70-75°.
+
+Sound speed profiles must be taken and applied routinely throughout the reference survey to preclude refraction artifacts.
+
+For the example EM124 3900 m reference site above, the reference lines were acquired in Deeper mode with dual-swath, FM transmission, and yaw stabilization enabled.  The ship operated at its standard survey speed and machinery lineup (a vessel-specific decision that can be aided by [RX noise-vs-speed testing](https://github.com/oceanmapping/community/wiki/Assessment-Tools#rx-noise-level)) and all other echosounders were secured.
+
+### Crossline data acquisition
+The primary crossline setting of interest should be the same used for the reference survey; ideally, this is a setting that would be selected automatically by the multibeam system for this depth.  This provides a consistent comparison between the 'trusted' bathymetry created from a dense survey and the single-pass crossline(s) for the mode that is intended for this terrain.
+
+As discussed in the [planning constraints](#planning-constraints), there may be several modes of interest that have been grouped for this reference surface depth.  Additional crosslines are added as needed and allowed by the ship schedule.
+
+Crosslines are typically run in 'pairs' on opposite headings for each mode to assess any heading-dependent impacts, such as sea state (example below shows accuracy heading with seas and into seas shown on top and bottom, respectively).  When seas are calm, this approach also supports deep roll verification using pairs of lines with the same mode and settings on opposite headings over the flat terrain.
+
+![Accuracy crossline results heading with seas (top) and into seas (bottom)](https://github.com/oceanmapping/community/blob/main/crossline%20example%20with%20seas%20and%20into%20seas%20v3.png)
+
+For the example reference site above, the crosslines were run first in the default mode for this depth (Deeper) plus Deep and Very Deep modes to capture their performance at the limits of the intended depth ranges for those modes.  These first three crossline modes were collected with all other echosounders secured.
+
+Additional crosslines were run with another echosounder (SBP29) operating in two different modes of synchronization with the EM124 ('synced' and 'burst'), as these systems will likely be operated together during future science missions.  The last two crossline tests were oriented with the seas in order to reduce the impacts of bubble sweep and utilize the ship time within the constraints of a degrading sea state.  The table below provides an overview of crossline settings at this site, with changes between modes in red.
+
+![SR2104 EM124 3900 m crossline settings](https://github.com/oceanmapping/community/blob/main/SR2104%203900m%20accuracy%20settings%20small.PNG)
 
 ## Processing 
 ### Reference surface
