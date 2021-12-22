@@ -134,6 +134,11 @@ The swath coverage plotter calculates data rates based on a running average of t
 
 ![Data rates calculated for coverage files](https://github.com/oceanmapping/community/blob/main/AT_EM124_SAT_coverage_off_shelf_20210718_files_13-20_data_rate%20smaller.png)
 
+## Attitude latency
+[In development]  Following a discussion about attitude timing for a SIS 5 system receiving Seapath data, the swath coverage plotter was updated to plot the timing differences between the MRU sample time parsed from the KM binary message and the SKM timestamp applied by the PU.  This function can be helpful in identifying network latencies or impacts of different time sources (below, showing less than 1 ms difference for most data and one jump to 34 ms).  It is still in development and may be expanded to other formats in the future.
+
+![Difference between attitude datagram timestamp and MRU sample time](https://github.com/oceanmapping/community/blob/main/RR_EM124_SAT_system_then_ZDA_time_diff_small.png)
+
 # Swath Accuracy Plotter
 The swath accuracy plotter compares soundings in a given file to a trusted bathymetric reference surface.  Differences between 'crossline' soundings and the reference grid are plotted as a function of absolute depth bias (m) or percentage of water depth (%WD).  The mean and standard deviation of these differences are calculated in 1-degree bins across the swath to examine trends.
 
