@@ -209,9 +209,11 @@ Crosslines are typically run in 'pairs' on opposite headings for each mode to as
 
 ![Accuracy crossline results heading with seas (top) and into seas (bottom)](https://github.com/oceanmapping/community/blob/main/crossline%20example%20with%20seas%20and%20into%20seas%20v3.png)
 
-For the example reference site above, the crosslines were run first in the default mode for this depth (Deeper) plus Deep and Very Deep modes to capture their performance at the limits of the intended depth ranges for those modes.  These first three crossline modes were collected with all other echosounders secured.
+For the example reference site above, the crosslines were run first in the default mode for this depth (Deeper) plus Deep and Very Deep modes to capture their performance at the limits of the intended depth ranges for those modes.  These first three crossline modes were collected dual-swath, FM transmission, and yaw stabilization enabled, with all other echosounders secured.
 
-Additional crosslines were run with another echosounder (SBP29) operating in two different modes of synchronization with the EM124 ('synced' and 'burst'), as these systems will likely be operated together during future science missions.  The last two crossline tests were oriented with the seas in order to reduce the impacts of bubble sweep and utilize the ship time within the constraints of a degrading sea state.  The table below provides an overview of crossline settings at this site, with changes between modes in red.
+Additional crosslines were run with another echosounder (SBP29) operating in two different modes of synchronization with the EM124 ('synced' and 'burst'), as these systems will likely be operated together during future science missions.  The last two crossline tests were oriented with the seas in order to reduce the impacts of bubble sweep and utilize the ship time within the constraints of a degrading sea state.
+
+The table below provides an overview of crossline settings at this site, with user-selected mode changes in red.  Note that settings determined by the system under these parameters (e.g., swath mode and pulse form when dual-swath and FM transmission are enabled) are left in gray.
 
 ![SR2104 EM124 3900 m crossline settings](https://github.com/oceanmapping/community/blob/main/SR2104%203900m%20accuracy%20settings%20small.PNG)
 
