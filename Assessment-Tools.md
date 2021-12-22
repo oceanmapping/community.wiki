@@ -224,7 +224,7 @@ The table below provides an overview of crossline settings at this site, with us
 ![SR2104 EM124 3900 m crossline settings](https://github.com/oceanmapping/community/blob/main/SR2104%203900m%20accuracy%20settings%20small.PNG)
 
 ## Processing
-The Swath Accuracy Plotter simply compares the crossline soundings to a reference surface provided by the user.  It is not meant to perform data processing available in third-party software.  [Note that a priority for development includes support for edited GSF files and more flexible file naming.]
+The Swath Accuracy Plotter simply compares the crossline soundings to a reference surface provided by the user.  It is not intended to perform data processing steps that are widely available in other software.
 
 The user provides the following inputs:
 
@@ -250,23 +250,59 @@ The user provides the following inputs:
 
 QPS Qimera users may reference these [notes on exporting bathymetry and density grids](https://github.com/oceanmapping/community/blob/main/Qimera%20exports%20for%20Swath%20Accuracy%20Plotter.pdf) for use in the accuracy plotter. 
 
-### Reference surface
-[Importing and filtering reference surfaces]
+Note that priorities for development include .GSF import for post-processed crossline files; this is helpful when the sound speed profiles applied during acquisition are later found to be inadequate.
 
-![](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_2.PNG)
+### Reference surface
+Import the post-processed reference bathymetric grid (.XYZ, required) and reference sounding density grid (.XYD, optional) with the **Add Ref. Surface** and **Add Dens. Surface** buttons, respectively.
+
+![](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_2_annotated.PNG)
+
+Depth, density, slope, and uncertainty plots will be shown under the Ref. Surf. Filter tab (above).  The filtered grid to be used for processing will be updated on the Ref. Surf. Final tab (below, shown with optional crossline visibility).
+
+Typical reference surface filtering settings include:
+1. 5 degree maximum slope
+1. Density and uncertainty filters to eliminate untrustworthy grid cells
+1. Depth filters as needed if a reference surface export includes zeros
+    1. WARNING: Crossline results as %WD go to infinity for reference grid cells with zero depth
+
+![Reference surface after filtering, shown with crossline data](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_3_annotated.PNG)
 
 ### Tide
-[Sourcing and importing a tide file]
+Import a tide file in [Caris .tid](http://www.teledynecaris.com/docs/4.4.11/hips%20and%20sips/index.html#page/CARIS%20HIPS%20and%20SIPS%20Help/HIPS_SIPS_SupportFiles.47.08.html) or [TXPO .txt](https://tpxows.azurewebsites.net/) format.  The units are assumed to be meters, with Z positive up.  The vertical datum must match that used for the reference bathymetry processing.
+
+Usually, the same tide file covering all reference survey lines and crossline acquisition can be applied in processing and in the plotter.
+
+The tide record will be plotted under the **Tide** tab, and the values applied to the crosslines will be highlighted in red (after calculating accuracy).
+
+![Imported tide record with applied crossline values in red](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_tide_applied_example_small.png)
+
+### Crosslines
+Import crosslines in .all or .kmall format with the **Add Crosslines** button.  Multiple files or directories of crosslines can be added.
 
 ## Plotting
-[Plotting crossline coverage and results]
+The **Calc Accuracy** Button will become active after a reference grid and at least one crossline are loaded.  The density grid and tide file are optional, but recommended for processing.
 
-![](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_4.PNG)
+Note that only _selected_ files will be processed when the **Calc Accuracy** button is selected.  It may be helpful to work with small batches of crosslines with identical runtime parameters.
 
-![](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_1.PNG)
+Examples below include a filtered reference surface showing the crossline coverage (top, including some plot options) and accuracy results for this crossline (bottom, including some typical filters applied for data in this depth range).  
+
+![Example of an EM304 MKII reference surface and crossline coverage](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_4.PNG)
+
+![Example of an EM304 MKII crossline accuracy result](https://github.com/oceanmapping/community/blob/main/accuracy_plotter_EX_example_1.PNG)
 
 ## Filtering
-[Filtering crosslines to remove outliers]
+Filtering options are available for the reference surface ([discussed above](#reference-surface) and the crosslines, as needed to make meaningful assessments of routine echosounder self-consistency across the swath.
+
+For instance, the raw crossline files may include outliers that would be readily flagged during routine processing.  This can be addressed by setting filters to exclude soundings based on:
+1. Angle (e.g., if outer RX beams are heavily affected by outliers)
+1. Depth (e.g., when mistracking due to interference)
+1. Depth difference from the reference grid (meters or %WD)
+1. Backscatter (reflectivity as recorded in the raw file; remove very high or low values)
+
+It is recommended that crossline files are acquired with consistent runtime parameters.  However, tf multiple depth modes are detected in a crossline, the user may filter  according the available modes (e.g., if a 
+
+## Saving
+After filtering and adjusting the ancillary plot parameters (title, optional text, etc.), the accuracy result plots can be saved using the Save Plot button.  Reference surface and tide plots can be saved with the 'Save' (hard disk) icon on each plot tab.  Future development will include automatic plot exports and archiving the accuracy results for comparison across systems and platforms.
 
 # BIST Plotter
 The Built-In Self-Test (BIST) plotter currently supports three types of testing:
