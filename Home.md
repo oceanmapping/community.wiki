@@ -25,6 +25,7 @@ A wide variety of topics have been suggested by partners in academia, government
 Links to other system guidance, from the surface through the seabed.
 ## ADCP Resources
 [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
+[UHDAS Presentation at RVTEC 2020](https://www.unols.org/sites/default/files/202010rvt_ap07.pdf)
 
 ## Midwater Mapping
 1. [What is Water Column Data?](https://storymaps.arcgis.com/stories/e245977def474bdba60952f30576908f)
@@ -62,12 +63,16 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 
 ## Presentations
 1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
+1. [Rolling Deck to Repository](https://www.unols.org/sites/default/files/202010rvt_ap04.pdf)
+1. [Open Vessel Data Management](https://www.unols.org/sites/default/files/202010rvt_ap06.pdf)
+1. [Lessons Learned from a Successful Integration of the EM 304 MKII Variant Multibeam Sonar](https://www.unols.org/sites/default/files/202110RVTap_08.pdf)
+
 
 
 ## Best Practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
 1. [GEBCO Manual](https://www.gebco.net/data_and_products/gebco_cook_book/)
-1. [NOAA OER DEEPWATER EXPLORATION MAPPING PROCEDURES MANUAL] (https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) 
+1. [NOAA OER DEEPWATER EXPLORATION MAPPING PROCEDURES MANUAL](https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) - reference for how NOAA OER conduct mapping operations on the NOAA Ship Okeanos Explorer
 
 
 # Contact Us
