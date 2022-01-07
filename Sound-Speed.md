@@ -46,9 +46,10 @@ CTDs are typically calibrated once per year. Be sure to keep track of the calibr
 ### Tips
 
 # Management
+## Sound Speed Manager
 [Sound Speed Manager](https://www.hydroffice.org/soundspeed/) is an open-source package used widely to manage sound speed information during acquisition, processing, and reporting. 
 
-## Tips
+### Tips
 This is a very useful tool to collate all profiles from all devices used onboard. Some vessels have only one method of profiling, while others may have several (e.g. XBT and CTD). Being able to bring data into one program helps streamlines the process of editing and transmitting casts to the multibeam. This program also enables you to use synthetic profiles when it is not possible to collect your own. 
 
 
