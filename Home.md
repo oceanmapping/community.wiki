@@ -25,6 +25,7 @@ A wide variety of topics have been suggested by partners in academia, government
 Links to other system guidance, from the surface through the seabed.
 ## ADCP Resources
 [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
+
 [UHDAS Presentation at RVTEC 2020](https://www.unols.org/sites/default/files/202010rvt_ap07.pdf)
 
 ## Midwater Mapping
@@ -48,7 +49,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [SCUFN](https://www.gebco.net/about_us/committees_and_groups/scufn/) How to determine if a feature has already been named, or to submit a name for a new seafloor feature!
 
 ## Data Tools
-1. [Ocean Data Tools](https://github.com/OceanDataTools) - tools for data acquisition, management and event logging
+1. [Ocean Data Tools](https://github.com/OceanDataTools) - tools for data acquisition, management and event logging, including OpenRVDAS, OpenVDM and Sealog. 
 1. GMRT Tiler - used to evaluate processed data compared to the GMRT grid before submitting--this helps identify issues with sound velocity, etc. so that you can be sure that what you are submitting is suited for archive
 
 ## Planning Tools
@@ -60,20 +61,16 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - a library of web map applications for background data products, also available to integrate with ESRI Arc Pro/Online
 1. [Mapshaper](https://mapshaper.org/) - quick conversions of line planning file formats
 
-
-## Presentations
-1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
-1. [Rolling Deck to Repository](https://www.unols.org/sites/default/files/202010rvt_ap04.pdf)
-1. [Open Vessel Data Management](https://www.unols.org/sites/default/files/202010rvt_ap06.pdf)
-1. [Lessons Learned from a Successful Integration of the EM 304 MKII Variant Multibeam Sonar](https://www.unols.org/sites/default/files/202110RVTap_08.pdf)
-
-
-
 ## Best Practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
 1. [GEBCO Manual](https://www.gebco.net/data_and_products/gebco_cook_book/)
 1. [NOAA OER DEEPWATER EXPLORATION MAPPING PROCEDURES MANUAL](https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) - reference for how NOAA OER conduct mapping operations on the NOAA Ship Okeanos Explorer
 
+## Helpful Presentations
+1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
+1. [Rolling Deck to Repository](https://www.unols.org/sites/default/files/202010rvt_ap04.pdf)
+1. [Open Vessel Data Management](https://www.unols.org/sites/default/files/202010rvt_ap06.pdf)
+1. [Lessons Learned from a Successful Integration of the EM 304 MKII Variant Multibeam Sonar](https://www.unols.org/sites/default/files/202110RVTap_08.pdf)
 
 # Contact Us
 [Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee\
