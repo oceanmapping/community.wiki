@@ -34,6 +34,13 @@ Links to other system guidance, from the surface through the seabed.
 1. [Water Column Sonar Data Viewer](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) - where to find publicly available water column data
 1. Midwater Mapping Working Group
 
+### Fisheries Water Column Sonars
+Some vessels may also collect data with an EK60 or EK80 system, which can be contributed to the NOAA Water Column Sonar Data archive linked above. Many fisheries/acoustics groups will use their own MatLab regimes to process the data. Some groups use [Echoview](https://echoview.com/) for target detection and other in-depth analysis. Others, like those looking for seeps or other anomalies, use [Fledermaus Midwater](https://www.qps.nl/fledermaus/). 
+
+#### Open Source Tools for processing EK data
+1. [ESP3](https://github.com/petejan/esp3)
+1. [EchoLab](https://github.com/CI-CMG/pyEcholab/tree/RHT-EK80)
+
 ## Subbottom Profiling
 Subbottom topics
 
