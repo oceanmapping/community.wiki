@@ -54,7 +54,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 ## Best Practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
 1. [GEBCO Manual](https://www.gebco.net/data_and_products/gebco_cook_book/)
-1. [NOAA OER DEEPWATER EXPLORATION MAPPING PROCEDURES MANUAL](https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) - reference for how NOAA OER conduct mapping operations on the NOAA Ship Okeanos Explorer
+1. [NOAA OER Deepwater Exploration Mapping](https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) - reference for NOAA OER mapping operations on the NOAA Ship *Okeanos Explorer*
 
 ## Helpful Presentations
 1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
