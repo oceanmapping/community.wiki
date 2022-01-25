@@ -11,12 +11,12 @@ Solutions proposed here:
 
 # Discussions and Solutions
 For the purposes of this wiki, resolving a **new troubleshooting topic** is broken into two steps:
-1. [Discussing the topic](https://github.com/oceanmapping/community/discussions/categories/troubleshooting) until a solution is identified
+1. Step 1: [Discussing the topic](https://github.com/oceanmapping/community/discussions/categories/troubleshooting) until a solution is identified
     1. This makes it clear that a troubleshooting topic is active and invites input from experts, manufacturers, etc.
     1. Even if you have a solution, please post it as a Discussion first for feedback
     1. Please follow the [GitHub Community Guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines)
 
-1. [Adding a solution](#adding-solutions) to this page once an answer is generally agreed upon
+1. Step 2: [Adding a solution](#adding-solutions) to this page once an answer is generally agreed upon
     1. The symptom and solution are condensed for easy reference; no need to read through the whole discussion again!
     1. The Discussion is updated with a link to the solution page or closed altogether 
 
