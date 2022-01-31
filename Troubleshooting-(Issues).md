@@ -57,10 +57,12 @@ EM and SIS topics
 ## Swath artifacts
 ### Railroad tracks / Erik's horns
 Context: EM deepwater system (e.g., 12-100 kHz) operating over acoustically 'soft' sediments
+
 Symptoms: A bottom detection artifact near nadir known as 'railroad tracks' (or, affectionately, ‘Erik’s Horns’) based on its appearance in the grid.  Examples below from are from EX2101 with an EM304 MKII / SIS v5.6.0.441.
 
-![Swath artifacts near nadir showing up as 'railroad tracks' in the grid]
-***UPDATE TO NEW ISSUES EXAMPLE:*** (https://github.com/oceanmapping/community/blob/main/wiki%20troubleshooting%20eriks%20horns.png)
+Closed Issue: https://github.com/oceanmapping/community/issues/4
+
+![Swath artifacts near nadir showing up as 'railroad tracks' in the grid](https://github.com/oceanmapping/community/blob/main/wiki%20troubleshooting%20eriks%20horns.png)
 
 The system appears to be detecting high-amplitude returns from the specular reflection (i.e., near-nadir seafloor that is directly facing the echosounder) and tracking this return on RX sidelobes at a fairly constant range out to several degrees on port and starboard. 
 
