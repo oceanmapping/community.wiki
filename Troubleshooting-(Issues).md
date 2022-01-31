@@ -8,7 +8,7 @@ We propose using [GitHub Issues](https://github.com/oceanmapping/community/issue
 
 All troubleshooting topics are welcome in order to raise awareness among users and manufacturers.
 
-Topics have been pulled from a wide variety of other media (e.g., email, Slack, bug tracking spreadsheets, at-sea discussions with techs).  Credit for an original source is given where it is known, though there are almost always many contributors to the process.
+Topics have been pulled from a wide variety of other media (e.g., email, Slack, bug tracking spreadsheets, at-sea discussions).  Credit for an original source is given where it is known, though there are almost always many contributors to the process.
 
 Solutions proposed here:
 1. are to be used as a guide at the operator's own risk
