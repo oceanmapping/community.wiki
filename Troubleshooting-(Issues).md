@@ -6,29 +6,25 @@ Doing it again (and again) because the hard-won solution wasn't documented or sh
 
 We propose using [GitHub Issues](https://github.com/oceanmapping/community/issues) to document common problems and share solutions.
 
-All troubleshooting topics are welcome in order to raise awareness among users and manufacturers.
-
-Topics have been pulled from a wide variety of other media (e.g., email, Slack, bug tracking spreadsheets, at-sea discussions).  Credit for an original source is given where it is known, though there are almost always many contributors to the process.
-
-Solutions proposed here:
-1. are to be used as a guide at the operator's own risk
-1. may work only for particular configurations, or not at all
-1. do not replace (but should highlight) guidance provided by manufacturers
-
 # GitHub Issues and Solutions
+Troubleshooting topics are broken into three easy steps:
 
-Resolving new troubleshooting topics are broken into two easy steps:
-1. Step 1: [Describe an Issue](https://github.com/oceanmapping/community/issues) that you are troubleshooting
-    1. This creates an active Issue using GitHub's built-in tracking features and invites input from others
-    1. Tag the Issue with labels for filtering and assign individuals, as appropriate
-        1. Create new tags as needed to characterize the Issue
-    1. Even if you already have a solution, please create an Issue so others can see that you've solved it! 
-    1. Please follow the [GitHub Community Guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines)
+**Step 0:** Search for your topic under [Issues](https://github.com/oceanmapping/community/issues) and on this page
+1. Hopefully, someone else has solved this same problem and saved the day
+1. If not, carry on because your Issue will clearly be useful for the community
 
-1. Step 2: [Adding a solution](#adding-solutions) to this page once an Issue is resolved
-    1. The symptoms and solution are condensed into a brief section here for easy reference
-    1. The Issue is marked as closed and linked to this solution page
-        1. This preserves the detailed discussions to be re-opened, if needed
+**Step 1:** [Describe a new Issue](https://github.com/oceanmapping/community/issues) that you are troubleshooting
+1. Create an Issue to invite input from others and use GitHub's tracking features
+1. Tag the Issue with labels (and create new labels as needed) to help others find this topic
+
+**Step 2:** [Add a solution](#adding-solutions) to this page once an Issue is resolved
+1. Condense the symptoms and solution into a brief section here for easy reference
+1. Close the Issue with a link to this solution page
+    1. This preserves the detailed discussions to be re-opened, if needed
+
+Even if you already have a solution, please create an Issue so others can see that you've solved it! 
+
+As always, please follow the [GitHub Community Guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines)
 
 # Adding solutions
 Once an Issue is resolved, it is important to condense and clarify the symptoms and solution for quick and easy reference.
@@ -38,6 +34,16 @@ Document the reference 'you wish you had' while troubleshooting:
 1. Clearly and concisely describe the symptoms, solution, and limitations (with images where helpful)
 1. In this solution, add a link to the original Issue for readers who want more details
 1. In the original Issue, add a link to this solution and mark it as closed
+
+# Topics
+All troubleshooting topics are welcome in order to raise awareness among users and manufacturers.
+
+Topics have been pulled from a wide variety of other media (e.g., email, Slack, bug tracking spreadsheets, at-sea discussions).  Credit for an original source is given where it is known, though there are almost always many contributors to the process.
+
+Solutions proposed here:
+1. are to be used as a guide at the operator's own risk
+1. may work only for particular configurations, or not at all
+1. do not replace (but should highlight) guidance provided by manufacturers
 
 # Kongsberg
 EM and SIS topics
