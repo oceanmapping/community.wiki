@@ -16,6 +16,7 @@ Troubleshooting topics are broken into three easy steps:
 **Step 1:** [Describe a new Issue](https://github.com/oceanmapping/community/issues) that you are troubleshooting
 1. Create an Issue to invite input from others and use GitHub's tracking features
 1. Tag the Issue with labels (and create new labels as needed) to help others find this topic
+1. See GitHub Issues https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart
 
 **Step 2:** [Add a solution](#adding-solutions) to this page once an Issue is resolved
 1. Condense the symptoms and solution into a brief section here for easy reference
@@ -77,7 +78,7 @@ Subsets below show the artifact (top) with normal runtime parameters (top) and a
 ![Differences in 'railroad tracks' artifact near nadir with changes to runtime parameters](https://github.com/oceanmapping/community/blob/main/wiki%20troubleshooting%20eriks%20horns%203.png)
 
 Notes:
-1. Adjusting TX Tilt is especially helpful when the Penetration Filter strength cannot be reduced, either because it already OFF or reducing the strength leads to excessive 'punch-through' at nadir.
+1. Adjusting TX Tilt is especially helpful when the Penetration Filter strength cannot be reduced, either because it is already OFF or reducing the strength leads to excessive 'punch-through' at nadir.
 1. The TX tilt needs adjustment based on local slopes to make sure the transmission is a few degrees off from orthogonal (i.e., so the specular reflection is not directed exactly back to the sonar).  Make sure to apply TX tilt adjustments in very small steps, such as the TX beamwidth of 0.5 deg, to avoid leaving gaps.
 1. Recent versions of SIS 5 support an iterative fore-and-aft transmission tilt feature effectively implementing this solution while maintaining uniform alongtrack sounding density.  This feature reduces the risks of excessively 'punching-through' at nadir when tilting into a slope and leaving gaps when manual tilt adjustments are made.
 
