@@ -1,6 +1,6 @@
 ![SF Bay sand waves [https://maps.ccom.unh.edu/portal/apps/webappviewer/index.html?id=c006169df0c84097a0f943b3ef027e67]](https://github.com/oceanmapping/community/blob/main/oceanmapping%20community%20wiki%20banner%20SF%20Bay%20ESRI%20CCOM%20map%20server%20narrow%20v2.PNG)
 
-The **Ocean Mapping Community Wiki** is hosted by the [Multibeam Advisory Committee (MAC)](https://mac.unols.org), providing resources and expertise from the global ocean mapping community, with the aim of improving data quality and uptime for all.
+The **Ocean Mapping Community Wiki** is hosted by the [Multibeam Advisory Committee (MAC)](https://mac.unols.org), presenting resources and expertise from the global ocean mapping community, with the aim of improving data quality and uptime for all.
 
 This platform is for sharing your configurations, practices, and 'lessons learned' with other mappers.
 
@@ -17,6 +17,7 @@ A wide variety of topics have been suggested by partners in academia, government
 1. [Data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - available software and best practices
 1. Performance testing
 1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) - tools to help assess multibeam data quality and performance
+1. Backscatter normalization
 1. Transit mapping
 1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions for acquisition and processing
 1. Bug trackers
