@@ -86,6 +86,7 @@ The **Filter** tab provides options to mask data that are not representative of 
 
 ## Theoretical coverage
 <img align="right" src="https://github.com/oceanmapping/community/blob/main/swath%20coverage%20plotter%20spec%20format.PNG" alt="Swath coverage specification text format">
+
 The theoretical coverage specification provided by a manufacturer can be plotted using the **Load Spec. Curve** button to compare achieved versus expected performance.
 
 For instance, the expected performance for a particular EM304 topside unit / EM302 TX array is shown as red curves on the port and starboard sides in the coverage plotter example above.  The underlying points were manually digitized from a sea acceptance report and recorded in the specification format described below, although manufacturers can usually provide expected coverage curves for all models or configurations across a wide range of oceanographic and seabed parameters.
