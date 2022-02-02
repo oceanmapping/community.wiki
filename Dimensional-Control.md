@@ -59,11 +59,11 @@ Sensor reference points are presented below for several common sensors (alphabet
 ||
 ||
 | **Antenna**                   | **Reference Point**                         | **Notes** | **Source**             |
-| NovAtel GNSS0850              | Phase center XXX.X mm above base            |           | NovAtel spec           |
+| NovAtel GNSS0850              | Phase center 51.7 mm above base             |           | [Antenna diagram<sup>3</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
 
 1. Need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
-
+1. Image provided by WHOI (2021 _Atlantis_ EM124 SAT)
 # Axis and Sign Conventions
 Manufacturers define axis and sign conventions that *must be applied correctly* when interpreting survey reports and configuring software. 
  Misinterpretation of these conventions will cause data quality issues that cannot always be addressed in post-processing.
