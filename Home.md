@@ -67,3 +67,5 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 [Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee\
 [Shannon Hoy](mailto:shannon.hoy@noaa.gov), NOAA Office of Ocean Exploration and Research\
 [Colleen Peters](mailto:colleen.peters@saildrone.com), Saildrone
+
+_Banner image from 2021 Saildrone_ Surveyor _EM2040 SAT in San Francisco Bay_
