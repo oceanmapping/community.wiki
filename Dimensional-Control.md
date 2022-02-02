@@ -51,11 +51,12 @@ Sensor reference points are presented below for several common sensors (alphabet
 |:------------------------------|:--------------------------------------------|:----------|:-----------------------|
 | Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | Kongsberg manual       |
 | Kongsberg EM2040 <sup>2</sup> | PENDING                                     |           | Kongsberg manual       |
-| Simrad EK80                   | Center of array face                        |           | Simrad manual          |
+| Simrad EK80                   | Center of array face                        |           | Simrad manual (?)      |
 ||
 ||
 | **Motion Sensor**             | **Reference Point**                         | **Notes** | **Source**             |
-| Seapath MRU 5+                | Target on bottle housing                    |           | [Seapath manual](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)         |
+| Applanix IMU                  | Target on housing                           |           | [Applanix manual<sup>4</sup>](https://github.com/oceanmapping/community/blob/main/Applanix%20IMU%20reference%20target.PNG)
+| Seapath MRU 5+                | Target on housing                           |           | [Seapath manual<sup>5</sup>](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)         |
 ||
 ||
 | **Antenna**                   | **Reference Point**                         | **Notes** | **Source**             |
@@ -64,6 +65,10 @@ Sensor reference points are presented below for several common sensors (alphabet
 1. Need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
 1. Image provided by WHOI (2021 _Atlantis_ EM124 SAT)
+1. Applanix POS MV v5 manual (Rev. 4, section 2-8 / p. 44)
+1. Seapath [mounting wizard](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target%20in%20setup%20wizard.PNG) indicates offsets to target on housing
+
+
 # Axis and Sign Conventions
 Manufacturers define axis and sign conventions that *must be applied correctly* when interpreting survey reports and configuring software. 
  Misinterpretation of these conventions will cause data quality issues that cannot always be addressed in post-processing.
