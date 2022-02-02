@@ -55,7 +55,7 @@ Sensor reference points are presented below for several common sensors (alphabet
 ||
 ||
 | **Motion Sensor**             | **Reference Point**                         | **Notes** | **Source**             |
-| Seapath MRU 5+                | Target on bottle housing                    |           | Seapath manual         |
+| Seapath MRU 5+                | Target on bottle housing                    |           | [Seapath manual](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)         |
 ||
 ||
 | **Antenna**                   | **Reference Point**                         | **Notes** | **Source**             |
