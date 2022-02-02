@@ -43,30 +43,26 @@ As with axis and sign conventions, misinterpretation of these definitions will c
 
 Sensor reference points are presented below for several common sensors (alphabetical order).  All units are meters unless otherwise noted.
 
-**IN DEVELOPMENT**
+**TABLE IN DEVELOPMENT; GitHub-flavored Markdown experts welcome!**
 
 *It is always recommended to confirm these conventions with the most recent manufacturer documentation.  Sources are linked if publicly available; otherwise, please consult the manufacturer.*
 
-### Antennas
-| Antenna          | Reference Point                  | Notes | Source       |
-|------------------|----------------------------------|-------|--------------|
-| NovAtel GNSS0850 | Phase center XXX.X mm above base |       | NovAtel spec |
-
-### Motion Sensors
-| IMU/MRU         | Reference Point                                  | Notes | Source         |
-|-----------------|--------------------------------------------------|-------|----------------|
-| Seapath MRU 5+  | Target on flat / non-cable end of bottle housing |       | Seapath manual |
-
-### Echosounders
-| Echosounder/Array             | Reference Point                            | Notes | Source           |
-|-------------------------------|--------------------------------------------|-------|------------------|
-| Kongsberg TX/RX arrays        | Center of transducer array face<sup>1</sup>|       | Kongsberg manual |
-| Kongsberg EM2040 <sup>2</sup> | PENDING                                    |       | Kongsberg manual |
+| Transducer                    | Reference Point                             | Notes     | Source                 |
+|:------------------------------|:--------------------------------------------|:----------|:-----------------------|
+| Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | Kongsberg manual       |
+| Kongsberg EM2040 <sup>2</sup> | PENDING                                     |           | Kongsberg manual       |
+| Simrad EK80                   | Center of array face                        |           | Simrad manual          |
+||
+||
+| **Motion Sensor**             | **Reference Point**                         | **Notes** | **Source**             |
+| Seapath MRU 5+                | Target on bottle housing                    |           | Seapath manual         |
+||
+||
+| **Antenna**                   | **Reference Point**                         | **Notes** | **Source**             |
+| NovAtel GNSS0850              | Phase center XXX.X mm above base            |           | NovAtel spec           |
 
 1. Need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
-
-
 
 # Axis and Sign Conventions
 Manufacturers define axis and sign conventions that *must be applied correctly* when interpreting survey reports and configuring software. 
