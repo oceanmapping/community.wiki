@@ -19,6 +19,55 @@ The recommendations address a few common pitfalls:
 
 The MAC welcomes other user experiences and recommendations related to mapping system survey reports.
 
+# System Geometry Review
+The survey report should present offsets for clearly defined points on the vessel (e.g., benchmarks) and sensors (e.g., reference targets) for correct interpretation and configuration of sensor software.
+
+A system geometry review must be carried out (ideally by multiple individuals) to ensure the final mapping system reference frame and sensor offsets are consistent with definitions for the [reference points](#reference-points) and [axis and sign conventions](#axis-and-sign-conventions).
+
+In some cases, it is necessary to modify the reported locations by known offsets for consistency with the manufacturers' specifications and users' expectations of a unified mapping system reference frame.
+
+This process can involve any range of adjustments, individually or en masse, from applying small vertical offsets for an antenna phase center height to adjusting the sign convention of a transducer roll angle to choosing a different mapping system origin altogether.  Each step of the system geometry review should be carried out by multiple reviewers to ensure consistent interpretation.
+
+The final reference frame must be consistent and intuitive for users in order to avoid errors in configuration.  Likewise, the final offsets for each sensor must be consistent with the manufacturer's specification for software configuration.
+
+# Reference Points
+The mapping system reference frame and the vessel / sensor reference points are reviewed to ensure the survey report can be used directly - or interpreted correctly - for configuration.  The [origin](#origin) and [sensor reference point](#sensors) definitions are critical for this step, as the reported location on a piece of equipment may differ from the manufacturer or user expectation.
+
+## Origin
+The mapping system origin can be defined by the user.  Ideally, it is a physical marker on the hull or equipment that provides an unambiguous and easily surveyed reference point.  There is tremendous value for future users to be able to identify this point with complete certainty.  If a sensor reference point (e.g., MRU housing target) is used for the origin, document nearby reference points so the origin's location in space can be re-established and reported consistently if/when the sensor is removed.
+
+## Sensors
+Manufacturers define sensor reference points that must be interpreted correctly when configuring that sensor's software.
+
+As with axis and sign conventions, misinterpretation of these definitions will cause data quality issues that cannot always be addressed in post-processing.
+
+Sensor reference points are presented below for several common sensors (alphabetical order).  All units are meters unless otherwise noted.
+
+**IN DEVELOPMENT**
+
+*It is always recommended to confirm these conventions with the most recent manufacturer documentation.  Sources are linked if publicly available; otherwise, please consult the manufacturer.*
+
+### Antennas
+| Antenna          | Reference Point                  | Notes | Source       |
+|------------------|----------------------------------|-------|--------------|
+| NovAtel GNSS0850 | Phase center XXX.X mm above base |       | NovAtel spec |
+
+### Motion Sensors
+| IMU/MRU         | Reference Point                                  | Notes | Source         |
+|-----------------|--------------------------------------------------|-------|----------------|
+| Seapath MRU 5+  | Target on flat / non-cable end of bottle housing |       | Seapath manual |
+
+### Echosounders
+| Echosounder/Array             | Reference Point                            | Notes | Source           |
+|-------------------------------|--------------------------------------------|-------|------------------|
+| Kongsberg TX/RX arrays        | Center of transducer array face<sup>1</sup>|       | Kongsberg manual |
+| Kongsberg EM2040 <sup>2</sup> | PENDING                                    |       | Kongsberg manual |
+
+1. Need to verify for arrays with ice protection
+1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
+
+
+
 # Axis and Sign Conventions
 Manufacturers define axis and sign conventions that *must be applied correctly* when interpreting survey reports and configuring software. 
  Misinterpretation of these conventions will cause data quality issues that cannot always be addressed in post-processing.
@@ -56,5 +105,4 @@ In both cases, you can easily visualize a RH or LH coordinate system using your 
 Most mapping systems use a right-handed coordinate system for linear offsets and follow the right-hand rule for angular offsets.  Almost all manufacturers use +X as the alongship axis, positive toward the bow.  The difference between manufacturers is typically the orientation of +Z (up or down) and the corresponding change in +Y (to starboard or port); these are still RH systems, simply rotated 180 degrees around the X axis.
 
 Of course, a manufacturer may follow a LH system and apply the left-hand rule, so it **is critical to review and adhere to the manufacturer's definitions**.
-
 
