@@ -1,7 +1,7 @@
 
 [IN DEVELOPMENT]
 
-Geometric calibration (patch testing) is a process of identifying and correcting residual (small) biases in the swath data. This is performed only after all sensor offsets have been surveyed to manufacturer's standards.  A full review of system geometry and sensor configurations must be completed before patch testing.
+Geometric calibration (patch testing) is a process of identifying and correcting residual (small) biases in the swath data. This is performed only after all sensor offsets have been surveyed to manufacturer's standards.  [A full review of system geometry and sensor configurations](https://github.com/oceanmapping/community/wiki/Dimensional-control) must be completed before patch testing.
 
 It is important to consider [what it is that we are really aligning](http://www.omg.unb.ca/omg/papers/Lect_23_paper_ushc03.pdf) through this process.  The process identifies angular biases that exist between the navigation/attitude system and the echosounder (as observed in the swath data), yet it is not always clear how to handle or apply these in the vessel reference frame.
 
