@@ -55,9 +55,11 @@ Sensor reference points are presented below for several common sensors (alphabet
 |:------------------------------|:--------------------------------------------|:----------|:-----------------------|
 | Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | Kongsberg manual       |
 | Kongsberg EM2040 portable<sup>2</sup>| [Pending review]                     |           | Kongsberg manual       |
+| Norbit                        | 
 | Reson T50                     | Bracket reference point                     |           |                        |
 | Reson 7125                    |                                             |           |                        |
 | Reson 7160 TX/RX arrays       | Center of array face                        |           |                        |
+| R2Sonic                       |                                             |           |                        |
 | Simrad EK80                   | Center of array face                        |           | Simrad manual (?)      |
 ||
 ||
