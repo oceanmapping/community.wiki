@@ -72,7 +72,7 @@ Reference points are presented below for several common sensors (alphabetical or
 | Reson T20/T50                 | Sonar ref. point (see manual)<sup>3</sup>   |           | [Reson T-Series manual](https://github.com/oceanmapping/community/blob/main/Reson%20T-Series%20reference%20point.PNG)|
 | Reson 7125                    |                                             |           |                        |
 | Reson 7160                    | Sonar ref. point (see manual)<sup>3</sup>   |           | [Reson 7160 manual](https://github.com/oceanmapping/community/blob/main/Reson%207160%20reference%20point.PNG)|
-| R2Sonic                       |                                             |           |                        |
+| R2Sonic                       | Acoustic centers of TX (horiz.) / RX (vert.)|           | [R2Sonic knowledgebase](https://www.r2sonic.com/how-to-best-use-the-multibeam-echosounder-manual/)|
 | Simrad EK80                   | Center of array face                        |           | Simrad manual (?)      |
 ||
 ||
