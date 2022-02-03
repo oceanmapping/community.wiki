@@ -66,8 +66,8 @@ Reference points are presented below for several common sensors (alphabetical or
 
 | Transducer                    | Reference Point                             | Notes     | Source                 |
 |:------------------------------|:--------------------------------------------|:----------|:-----------------------|
-| Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | Kongsberg manual       |
-| Kongsberg EM2040 portable<sup>2</sup>| [Pending review]                     |           | Kongsberg manual       |
+| Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)       |
+| Kongsberg EM2040 portable<sup>2</sup>| [Pending review]                     |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)       |
 | Norbit                        | 
 | Reson T50                     | Bracket reference point                     |           |                        |
 | Reson 7125                    |                                             |           |                        |
