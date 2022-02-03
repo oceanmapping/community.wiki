@@ -60,7 +60,8 @@ Sensor reference points are presented below for several common sensors (alphabet
 ||
 ||
 | **Antenna**                   | **Reference Point**                         | **Notes** | **Source**             |
-| NovAtel GNSS0850              | Phase center 51.7 mm above base             |           | [Antenna diagram<sup>3</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
+| Trimble GA830                 | Phase center 88.8 mm above base             |           | [Antenna specification](https://github.com/oceanmapping/community/blob/main/Trimble%20GA830%20antenna%20diagram%20L1%200p0885%20m%20above%20bottom.pdf)|
+| NovAtel GNSS-850              | Phase center 51.7 mm above base             |           | [Antenna diagram<sup>3</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
 
 1. Need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
