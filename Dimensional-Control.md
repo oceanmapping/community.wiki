@@ -1,7 +1,16 @@
 # Overview
-Data quality depends directly on correct configuration of linear and angular offsets between mapping sensors, typically determined through a dedicated survey of the vessel and sensors.  At a minimum, this survey includes locations and angles (meeting manufacturer uncertainty requirements) for the TX and RX arrays, motion sensor(s), and GNSS antennas in a unified reference frame aligned with the vessel.
+Data quality depends directly on correct configuration of linear and angular offsets between mapping sensors.
 
-Many multibeam systems apply these offsets in real-time for beamforming and beemsteering; likewise, other calibration (e.g., 'patch test') results depend directly on these numbers.  Consequently, the data quality issues that arise from incorrect configuration of offsets cannot be fully addressed in post-processing.
+These offsets are typically determined through a professional survey of the vessel and sensors.  At a minimum, this survey includes locations and angles (meeting manufacturer uncertainty requirements) for the TX and RX arrays, motion sensor(s), and GNSS antennas in a unified reference frame aligned with the vessel.  The results are carefully documented in a survey report for error-free interpretation during software setup.
+
+Many multibeam systems apply these offsets in real-time for beamforming, beemsteering, and Doppler correction, among other critical functions.  Likewise, other calibration (e.g., 'patch test') results depend directly on these numbers.
+
+**Consequently, some data quality issues that arise from incorrect configuration of offsets cannot be fully addressed in post-processing.**
+
+Some important topics for the end-user are presented below:
+1. [Survey reports](#survey-reports)
+1. [Reference points](#reference-points)
+1. [Axis and sign conventions](#axis-and-sign-conventions)
 
 # Survey reports
 A single vessel survey report is commonly referenced for the entire service life of a multibeam mapping system.  Keeping this in mind, the costs of a high-quality survey and clear report are small compared to the costs of acquiring and processing reduced-quality data.
