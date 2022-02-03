@@ -13,7 +13,9 @@ Some important topics for the end-user are presented below:
 1. [Axis and sign conventions](#axis-and-sign-conventions)
 
 # Survey reports
-A single vessel survey report is commonly referenced for the entire service life of a multibeam mapping system.  Keeping this in mind, the costs of a high-quality survey and clear report are small compared to the costs of acquiring and processing reduced-quality data.
+It is common for a single survey report to be referenced routinely for the entire service life of a multibeam mapping system.  When sensors are moved or replaced, the original survey is used to re-establish the vessel frame and tie in new equipment.
+
+Keeping this in mind, the costs of a high-quality initial survey and clear report are relatively small compared to the ship (and human) time spent acquiring and processing reduced-quality data.  Occasionally it is discovered that a survey must be repeated entirely for mapping system configuration.
 
 ## Recommendations
 The MAC developed a set of [recommendations for mapping vessel survey reports](https://github.com/oceanmapping/community/blob/main/MAC%20Survey%20Report%20Recommendations%20v1p0.pdf) based on a wide array of experiences interpreting these documents.  This guide is intended to help the surveyor ensure that their final report can be easily and correctly interpreted by the vessel operator to reduce windows of opportunity for error in translation, as well as serve as a clear foundation for future vessel surveys in the years ahead.
@@ -47,7 +49,9 @@ The final reference frame must be consistent and intuitive for users in order to
 The mapping system reference frame and the vessel / sensor reference points are reviewed to ensure the survey report can be used directly - or interpreted correctly - for configuration.  The [origin](#origin) and [sensor reference point](#sensors) definitions are critical for this step, as the reported location on a piece of equipment may differ from the manufacturer or user expectation.
 
 ## Origin
-The mapping system origin can be defined by the user.  Ideally, it is a physical marker on the hull or equipment that provides an unambiguous and easily surveyed reference point.  There is tremendous value for future users to be able to identify this point with complete certainty.  If a sensor reference point (e.g., MRU housing target) is used for the origin, document nearby reference points so the origin's location in space can be re-established and reported consistently if/when the sensor is removed.
+The mapping system origin can be defined by the user.  Ideally, it is a physical marker on the hull or equipment that provides an unambiguous and easily surveyed reference point.
+
+There is _tremendous value_ for future users to be able to identify this point with complete certainty.  If a sensor reference point (e.g., MRU housing target) is used for the origin, document nearby reference points so the origin's location in space can be re-established and reported consistently if/when the sensor is removed.
 
 ## Sensors
 Manufacturers define sensor reference points that must be interpreted correctly when configuring that sensor's software.
