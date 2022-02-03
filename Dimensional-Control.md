@@ -66,10 +66,10 @@ Reference points are presented below for several common sensors (alphabetical or
 
 | Transducer                    | Reference Point                             | Notes     | Source                 |
 |:------------------------------|:--------------------------------------------|:----------|:-----------------------|
-| Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)       |
-| Kongsberg EM2040 portable<sup>2</sup>| [Pending review]                     |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)       |
-| Norbit                        | 
-| Reson T50                     | Bracket reference point                     |           |                        |
+| Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
+| Kongsberg EM2040 portable     | [Pending review]<sup>2</sup>                |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
+| Norbit                        |                                             |           |                        |
+| Reson T20/T50                 | [Y] of TX and [X,Z] of RX<sup>3</sup>       |           | [Reson manual](https://github.com/oceanmapping/community/blob/main/Reson%20T-Series%20reference%20point.PNG)|
 | Reson 7125                    |                                             |           |                        |
 | Reson 7160 TX/RX arrays       | Center of array face                        |           |                        |
 | R2Sonic                       |                                             |           |                        |
@@ -85,15 +85,18 @@ Reference points are presented below for several common sensors (alphabetical or
 | **Antenna**                   | **Reference Point**                         | **Notes** | **Source**             |
 | AeroAntenna                   | Notch 1.90 inch above base                  |           |                        |
 | Trimble GA830                 | Phase center 88.8 mm above base             |           | [Antenna specification](https://github.com/oceanmapping/community/blob/main/Trimble%20GA830%20antenna%20diagram%20L1%200p0885%20m%20above%20bottom.pdf)|
-| NovAtel GNSS-850              | Phase center 51.7 mm above base             |           | [Antenna diagram<sup>3</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
+| NovAtel GNSS-850              | Phase center 51.7 mm above base             |           | [Antenna diagram<sup>6</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
 | NovAtel GPS-702-GGG           | Phase center 65.0 mm above base             |           |                        |
 | NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        |           |                        |
 
 1. For all EM models, including most EM2040 (narrow beamwidths / large arrays); need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
-1. Image provided by WHOI (2021 _Atlantis_ EM124 SAT)
+1. Bracket reference point, if applicable; otherwise, alongship position of TX array center and athwartship/vertical positions of RX array center (see Reson spec)
 1. Applanix POS MV v5 manual (Rev. 4, section 2-8 / p. 44)
 1. Seapath [mounting wizard](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target%20in%20setup%20wizard.PNG) indicates offsets to target on housing
+1. Image provided by WHOI (2021 _Atlantis_ EM124 SAT)
+
+
 
 
 # Axis and Sign Conventions
