@@ -1,13 +1,12 @@
 # Overview
-Data quality depends directly on correct configuration of linear and angular offsets between mapping sensors, typically determined through a dedicated survey of the vessel and sensors.  At a minimum, this survey includes locations and angles (meeting manufacturer uncertainty requirements) for the TX and RX arrays, motion sensor(s), and GNSS antennas in a uniform reference frame aligned with the vessel.
+Data quality depends directly on correct configuration of linear and angular offsets between mapping sensors, typically determined through a dedicated survey of the vessel and sensors.  At a minimum, this survey includes locations and angles (meeting manufacturer uncertainty requirements) for the TX and RX arrays, motion sensor(s), and GNSS antennas in a unified reference frame aligned with the vessel.
 
-Many multibeam systems apply these offsets in real-time for beamforming and beemsteering; likewise, other calibration (e.g., 'patch test') results depend directly on these numbers.  Consequently, the data quality issues that arise from incorrect configuration of offsets cannot be fully addressed in post-processing.  
-
-[Add dimensional control topics]
+Many multibeam systems apply these offsets in real-time for beamforming and beemsteering; likewise, other calibration (e.g., 'patch test') results depend directly on these numbers.  Consequently, the data quality issues that arise from incorrect configuration of offsets cannot be fully addressed in post-processing.
 
 # Survey reports
 A single vessel survey report is commonly referenced for the entire service life of a multibeam mapping system.  Keeping this in mind, the costs of a high-quality survey and clear report are small compared to the costs of acquiring and processing reduced-quality data.
 
+## Recommendations
 The MAC developed a set of [recommendations for mapping vessel survey reports](https://github.com/oceanmapping/community/blob/main/MAC%20Survey%20Report%20Recommendations%20v1p0.pdf) based on a wide array of experiences interpreting these documents.  This guide is intended to help the surveyor ensure that their final report can be easily and correctly interpreted by the vessel operator to reduce windows of opportunity for error in translation, as well as serve as a clear foundation for future vessel surveys in the years ahead.
 
 The recommendations address a few common pitfalls:
@@ -18,6 +17,11 @@ The recommendations address a few common pitfalls:
 1. mapping systems are sometimes configured using 'draft' reports before errors are discovered (e.g., when a final report is not available before sea acceptance trials).
 
 The MAC welcomes other user experiences and recommendations related to mapping system survey reports.
+
+## Survey Accuracy
+Manufacturers specify the survey tolerances required to meet sensor performance expectations.
+
+[Add references to survey tolerances]
 
 # System Geometry Review
 The survey report should present offsets for clearly defined points on the vessel (e.g., benchmarks) and sensors (e.g., reference targets) for correct interpretation and configuration of sensor software.
@@ -73,6 +77,10 @@ Sensor reference points are presented below for several common sensors (alphabet
 # Axis and Sign Conventions
 Manufacturers define axis and sign conventions that *must be applied correctly* when interpreting survey reports and configuring software. 
  Misinterpretation of these conventions will cause data quality issues that cannot always be addressed in post-processing.
+
+For example, the Kongsberg reference frame convention is presented below.
+
+![Example of the Kongsberg mapping system reference frame aligned with the vessel.](https://github.com/oceanmapping/community/blob/main/Kongsberg%20reference%20frame%20example.PNG)
 
 Axis and sign conventions are presented below for several hardware manufacturers (alphabetical order).  All units are meters and degrees unless otherwise noted.
 
