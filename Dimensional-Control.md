@@ -59,13 +59,17 @@ Sensor reference points are presented below for several common sensors (alphabet
 ||
 ||
 | **Motion Sensor**             | **Reference Point**                         | **Notes** | **Source**             |
-| Applanix IMU                  | Target on housing                           |           | [Applanix manual<sup>4</sup>](https://github.com/oceanmapping/community/blob/main/Applanix%20IMU%20reference%20target.PNG)
-| Seapath MRU 5+                | Target on housing                           |           | [Seapath manual<sup>5</sup>](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)         |
+| Applanix IMU                  | Target on housing                           |           | [Applanix manual<sup>4</sup>](https://github.com/oceanmapping/community/blob/main/Applanix%20IMU%20reference%20target.PNG)|
+| iXBlue PHINS IMU              | Sensing center                              |           |                         |
+| Seapath MRU 5+                | Target on housing                           |           | [Seapath manual<sup>5</sup>](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)|
 ||
 ||
 | **Antenna**                   | **Reference Point**                         | **Notes** | **Source**             |
+| AeroAntenna                   | Notch 1.90 inch above base                  |           |                        |
 | Trimble GA830                 | Phase center 88.8 mm above base             |           | [Antenna specification](https://github.com/oceanmapping/community/blob/main/Trimble%20GA830%20antenna%20diagram%20L1%200p0885%20m%20above%20bottom.pdf)|
 | NovAtel GNSS-850              | Phase center 51.7 mm above base             |           | [Antenna diagram<sup>3</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
+| NovAtel GPS-702-GGG           | Phase center 65.0 mm above base             |           |                        |
+| NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        |           |                        |
 
 1. Need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
