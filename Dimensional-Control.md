@@ -54,7 +54,10 @@ Sensor reference points are presented below for several common sensors (alphabet
 | Transducer                    | Reference Point                             | Notes     | Source                 |
 |:------------------------------|:--------------------------------------------|:----------|:-----------------------|
 | Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | Kongsberg manual       |
-| Kongsberg EM2040 <sup>2</sup> | PENDING                                     |           | Kongsberg manual       |
+| Kongsberg EM2040 portable<sup>2</sup>| [Pending review]                     |           | Kongsberg manual       |
+| Reson T50                     | Bracket reference point                     |           |                        |
+| Reson 7125                    |                                             |           |                        |
+| Reson 7160 TX/RX arrays       | Center of array face                        |           |                        |
 | Simrad EK80                   | Center of array face                        |           | Simrad manual (?)      |
 ||
 ||
@@ -71,7 +74,7 @@ Sensor reference points are presented below for several common sensors (alphabet
 | NovAtel GPS-702-GGG           | Phase center 65.0 mm above base             |           |                        |
 | NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        |           |                        |
 
-1. Need to verify for arrays with ice protection
+1. For all EM models, including most EM2040 (narrow beamwidths / large arrays); need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
 1. Image provided by WHOI (2021 _Atlantis_ EM124 SAT)
 1. Applanix POS MV v5 manual (Rev. 4, section 2-8 / p. 44)
