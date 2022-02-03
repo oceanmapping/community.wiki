@@ -58,7 +58,7 @@ Manufacturers define sensor reference points that must be interpreted correctly 
 
 As with axis and sign conventions, misinterpretation of these definitions will cause data quality issues that cannot always be addressed in post-processing.
 
-Sensor reference points are presented below for several common sensors (alphabetical order).  All units are meters unless otherwise noted.
+Reference points are presented below for several common sensors (alphabetical order).  All units are meters unless otherwise noted.
 
 **TABLE IN DEVELOPMENT; GitHub-flavored Markdown experts welcome!**
 
