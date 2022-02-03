@@ -69,9 +69,9 @@ Reference points are presented below for several common sensors (alphabetical or
 | Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
 | Kongsberg EM2040 portable     | [Pending review]<sup>2</sup>                |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
 | Norbit                        |                                             |           |                        |
-| Reson T20/T50                 | [Y] of TX and [X,Z] of RX<sup>3</sup>       |           | [Reson manual](https://github.com/oceanmapping/community/blob/main/Reson%20T-Series%20reference%20point.PNG)|
+| Reson T20/T50                 | Sonar ref. point (see manual)<sup>3</sup>   |           | [Reson T-Series manual](https://github.com/oceanmapping/community/blob/main/Reson%20T-Series%20reference%20point.PNG)|
 | Reson 7125                    |                                             |           |                        |
-| Reson 7160 TX/RX arrays       | Center of array face                        |           |                        |
+| Reson 7160                    | Sonar ref. point (see manual)<sup>3</sup>   |           | [Reson 7160 manual](https://github.com/oceanmapping/community/blob/main/Reson%207160%20reference%20point.PNG)|
 | R2Sonic                       |                                             |           |                        |
 | Simrad EK80                   | Center of array face                        |           | Simrad manual (?)      |
 ||
