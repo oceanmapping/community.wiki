@@ -15,7 +15,7 @@ Some important topics for the end-user are presented below:
 # Survey reports
 It is common for a single survey report to be referenced routinely for the entire service life of a multibeam mapping system.  When sensors are moved or replaced, the original survey is used to re-establish the vessel frame and tie in new equipment.
 
-Keeping this in mind, the costs of a high-quality initial survey and clear report are relatively small compared to the ship (and human) time spent acquiring and processing reduced-quality data.  Occasionally it is discovered that a survey must be repeated entirely for mapping system configuration.
+Keeping this in mind, the costs of a high-quality initial survey and clear report are relatively small compared to the ship (and human) time spent acquiring and processing reduced-quality data.  Occasionally it is discovered that a [dry dock survey must be repeated](https://github.com/oceanmapping/community/blob/main/Kongsberg%20survey%20requirements.PNG) for mapping system configuration.
 
 ## Recommendations
 The MAC developed a set of [recommendations for mapping vessel survey reports](https://github.com/oceanmapping/community/blob/main/MAC%20Survey%20Report%20Recommendations%20v1p0.pdf) based on a wide array of experiences interpreting these documents.  This guide is intended to help the surveyor ensure that their final report can be easily and correctly interpreted by the vessel operator to reduce windows of opportunity for error in translation, as well as serve as a clear foundation for future vessel surveys in the years ahead.
