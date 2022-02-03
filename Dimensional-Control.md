@@ -1,7 +1,7 @@
 # Overview
 Data quality depends directly on correct configuration of linear and angular offsets between mapping sensors.
 
-These offsets are typically determined through a professional survey of the vessel and sensors.  At a minimum, this survey includes locations and angles (meeting manufacturer uncertainty requirements) for the TX and RX arrays, motion sensor(s), and GNSS antennas in a unified reference frame aligned with the vessel.  The results are carefully documented in a survey report for error-free interpretation during software setup.
+These offsets are typically determined through a professional survey of the vessel and sensors.  At a minimum, this survey includes an [origin](#origin), locations and angles (meeting manufacturer [accuracy requirements](#survey-accuracy) for [reference points](#reference-points) on the TX and RX arrays, motion sensor(s), and GNSS antennas in a unified reference frame aligned with the vessel.  The results are carefully documented in a [survey report](#survey-reports) for error-free interpretation during software setup.
 
 Many multibeam systems apply these offsets in real-time for beamforming, beemsteering, and Doppler correction, among other critical functions.  Likewise, other calibration (e.g., 'patch test') results depend directly on these numbers.
 
