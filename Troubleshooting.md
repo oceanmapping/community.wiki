@@ -1,5 +1,4 @@
-***DRAFT for a new/better troubleshooting workflow with GitHub **Issues** (see the top menu bar).***
-
+# Overview
 What's more difficult than troubleshooting?
 
 Doing it again (and again) because the hard-won solution wasn't documented or shared.
