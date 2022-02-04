@@ -41,4 +41,5 @@ GitHub has several helpful resources:
 1. [Writing on GitHub](https://docs.github.com/en/github/writing-on-github)
 1. [Using wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
 1. [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-1. Add others you like!
+1. Using [GitHub Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart) for [troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting)
+1. Add other resources you like!
