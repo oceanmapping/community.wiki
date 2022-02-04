@@ -46,6 +46,6 @@ See the [Data Processing](https://github.com/oceanmapping/community/wiki/Multibe
 Data is only as good as it is described. It is recommended to provide an Acquisition or Cruise Report with each survey that details information about the mission, what was completed, what was discovered or achieved. 
 
 ### Examples
-[EX-21-01 Mapping Data Acquisition and Processing Summary Report](https://repository.library.noaa.gov/view/noaa/30738)
-[Ocean Exploration Cooperative Institute Data Management Plan](https://web.uri.edu/oeci/files/2021-02-02_OECI_DMUWG_DMP-Plan.pdf)
+1. [EX-21-01 Mapping Data Acquisition and Processing Summary Report](https://repository.library.noaa.gov/view/noaa/30738)
+1. [Ocean Exploration Cooperative Institute Data Management Plan](https://web.uri.edu/oeci/files/2021-02-02_OECI_DMUWG_DMP-Plan.pdf)
 
