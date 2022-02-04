@@ -1,16 +1,18 @@
 
 [IN DEVELOPMENT]
 
-Geometric calibration (patch testing) is a process of identifying and correcting residual (small) biases in the swath data. This is performed only after all sensor offsets have been surveyed to manufacturer's standards.  [A full review of system geometry and sensor configurations](https://github.com/oceanmapping/community/wiki/Dimensional-control) must be completed before patch testing.
+Geometric calibration (patch testing) is a process of identifying and correcting residual (small) biases in the swath data. This is performed only after all sensor offsets have been surveyed to manufacturer's standards.  [A full review of system geometry and sensor configurations](https://github.com/oceanmapping/community/wiki/Dimensional-control) **must be completed** before patch testing.
 
-It is important to consider [what it is that we are really aligning](http://www.omg.unb.ca/omg/papers/Lect_23_paper_ushc03.pdf) through this process.  The process identifies angular biases that exist between the navigation/attitude system and the echosounder (as observed in the swath data), yet it is not always clear how to handle or apply these in the vessel reference frame.
+It is important to consider [what it is that we are really aligning](http://www.omg.unb.ca/omg/papers/Lect_23_paper_ushc03.pdf) through this process.  Assuming all linear offsets are correct, the process identifies the net effects of angular biases that exist between the navigation/attitude system and the echosounder (as observed in the swath data).  There are different approaches for how to attribute these results, which may depend on the sensor manufacturer's expectations for how these are applied.
 
-Even with highly accurate offset surveys, patch tests typically reveal small (< 1 deg) angular biases.  However, the process may reveal larger issues which must be addressed separately before a meaningful calibration can be completed.  Patch test results larger than 1 degree strongly indicate the need for a review of system geometry and configurations, and possibly the need for a more accurate sensor offset survey.
+Even with highly accurate offset surveys, patch tests typically reveal small (~0.1-0.5 deg) angular biases.  However, the process may reveal larger issues (e.g., latency or linear offset errors) which must be addressed before a meaningful calibration can be completed.  Patch test results larger than 1 degree strongly indicate the need for a review of system geometry and configurations, and possibly the need for a more accurate sensor offset survey.
 
 # MAC Approach
-[Add external resources]
 
-There are several approaches for patch testing.  The approach presented here is typically used by the MAC for deepwater systems with large TX and RX arrays.
+There are several approaches for patch testing:
+1. [QPS: How to calibrate a multibeam echosounder (patch test)](https://confluence.qps.nl/qinsy/latest/en/how-to-calibrate-a-multibeam-echosounder-patch-test-174096793.html)
+
+The approach presented here is typically used by the MAC for deepwater systems with large TX and RX arrays.
 
 This implies a few assumptions about the mapping system reference frame and sensor configuration:
 
