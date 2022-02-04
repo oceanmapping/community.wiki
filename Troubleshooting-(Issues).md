@@ -16,7 +16,7 @@ Troubleshooting topics are broken into three easy steps:
 **Step 1:** [Describe a new Issue](https://github.com/oceanmapping/community/issues) that you are troubleshooting
 1. Create an Issue to invite input from others and use GitHub's tracking features
 1. Tag the Issue with labels (and create new labels as needed) to help others find this topic
-1. See GitHub Issues https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart
+1. See the [GitHub Issues quick guide](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart)
 
 **Step 2:** [Add a solution](#adding-solutions) to this page once an Issue is resolved
 1. Condense the symptoms and solution into a brief section here for easy reference
