@@ -64,30 +64,30 @@ Reference points are presented below for several common sensors (alphabetical or
 
 *It is always recommended to confirm these conventions with the most recent manufacturer documentation.  Sources are linked if publicly available; otherwise, please consult the manufacturer.*
 
-| Transducer                    | Reference Point                             | Notes     | Source                 |
-|:------------------------------|:--------------------------------------------|:----------|:-----------------------|
-| Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
-| Kongsberg EM2040 portable     | [Pending review]<sup>2</sup>                |           | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
-| Norbit                        |                                             |           |                        |
-| Reson T20/T50                 | Sonar ref. point (see manual)<sup>3</sup>   |           | [Reson T-Series manual](https://github.com/oceanmapping/community/blob/main/Reson%20T-Series%20reference%20point.PNG)|
-| Reson 7125                    |                                             |           |                        |
-| Reson 7160                    | Sonar ref. point (see manual)<sup>3</sup>   |           | [Reson 7160 manual](https://github.com/oceanmapping/community/blob/main/Reson%207160%20reference%20point.PNG)|
-| R2Sonic                       | Acoustic centers of TX (horiz.) / RX (vert.)|           | [R2Sonic knowledgebase](https://www.r2sonic.com/how-to-best-use-the-multibeam-echosounder-manual/)|
-| Simrad EK80                   | Center of array face                        |           | Simrad manual (?)      |
+| Transducer                    | Reference Point                             | Source                 |
+|:------------------------------|:--------------------------------------------|:-----------------------|
+| Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
+| Kongsberg EM2040 portable     | [Pending review]<sup>2</sup>                | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
+| Norbit                        |                                             |                        |
+| Reson T20/T50                 | Sonar ref. point (see manual)<sup>3</sup>   | [Reson T-Series manual](https://github.com/oceanmapping/community/blob/main/Reson%20T-Series%20reference%20point.PNG)|
+| Reson 7125                    |                                             |                        |
+| Reson 7160                    | Sonar ref. point (see manual)<sup>3</sup>   | [Reson 7160 manual](https://github.com/oceanmapping/community/blob/main/Reson%207160%20reference%20point.PNG)|
+| R2Sonic                       | Acoustic centers of TX (horiz.) / RX (vert.)| [R2Sonic knowledgebase](https://www.r2sonic.com/how-to-best-use-the-multibeam-echosounder-manual/)|
+| Simrad EK80                   | Center of array face                        | Simrad manual (?)      |
 ||
 ||
-| **Motion Sensor**             | **Reference Point**                         | **Notes** | **Source**             |
-| Applanix IMU                  | Target on housing                           |           | [Applanix manual<sup>4</sup>](https://github.com/oceanmapping/community/blob/main/Applanix%20IMU%20reference%20target.PNG)|
-| iXBlue PHINS IMU              | Sensing center                              |           |                         |
-| Seapath MRU 5+                | Target on housing                           |           | [Seapath manual<sup>5</sup>](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)|
+| **Motion Sensor**             | **Reference Point**                         | **Source**             |
+| Applanix IMU                  | Target on housing                           | [Applanix manual<sup>4</sup>](https://github.com/oceanmapping/community/blob/main/Applanix%20IMU%20reference%20target.PNG)|
+| iXBlue PHINS IMU              | Sensing center                              |                           |
+| Seapath MRU 5+                | Target on housing                           | [Seapath manual<sup>5</sup>](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)|
 ||
 ||
-| **Antenna**                   | **Reference Point**                         | **Notes** | **Source**             |
-| AeroAntenna                   | Notch 1.90 inch above base                  |           |                        |
-| Trimble GA830                 | Phase center 88.8 mm above base             |           | [Antenna specification](https://github.com/oceanmapping/community/blob/main/Trimble%20GA830%20antenna%20diagram%20L1%200p0885%20m%20above%20bottom.pdf)|
-| NovAtel GNSS-850              | Phase center 51.7 mm above base             |           | [Antenna diagram<sup>6</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
-| NovAtel GPS-702-GGG           | Phase center 65.0 mm above base             |           |                        |
-| NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        |           |                        |
+| **Antenna**                   | **Reference Point**                         | **Source**             |
+| AeroAntenna                   | Notch 1.90 inch above base                  |                        |
+| Trimble GA830                 | Phase center 88.8 mm above base             |  [Antenna specification](https://github.com/oceanmapping/community/blob/main/Trimble%20GA830%20antenna%20diagram%20L1%200p0885%20m%20above%20bottom.pdf)|
+| NovAtel GNSS-850              | Phase center 51.7 mm above base             | [Antenna diagram<sup>6</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
+| NovAtel GPS-702-GGG           | Phase center 65.0 mm above base             |                        |
+| NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        |                        |
 
 1. For all EM models, including most EM2040 (narrow beamwidths / large arrays); need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
