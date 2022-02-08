@@ -1,3 +1,5 @@
+**This section does not replace direct technical support from manufacturers.**
+
 # Overview
 What's more difficult than troubleshooting?
 
