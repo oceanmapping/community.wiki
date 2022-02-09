@@ -15,14 +15,16 @@ A wide variety of topics have been suggested by partners in academia, government
 1. [Sound speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) - best practices and recommendations for incorporating sound speed into the multibeam survey
 1. [Data acquisition](https://github.com/oceanmapping/community/wiki/Data-Acquisition) - key requirements and best practices
 1. [Data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - available software and best practices
-1. Performance testing
 1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) - tools to help assess multibeam data quality and performance
 1. Backscatter normalization
 1. Transit mapping
 1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions for acquisition and processing
 
+This list is under active development; suggestions are welcome!
+
 # Other mapping topics
-Links to other system guidance, from the surface through the seabed.
+Resources for other systems, from the surface through the sediments.
+
 ## ADCP Resources
 [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
 
@@ -48,8 +50,9 @@ Subbottom topics
 Below are a few helpful resources to find, manage and evaluate ocean mapping data.
 
 ## Open-Source Data Tools
-1. [Ocean Data Tools](https://github.com/OceanDataTools) - tools for data acquisition, management and event logging, including OpenRVDAS, OpenVDM and Sealog. 
-1. GMRT Tiler - used to evaluate processed data compared to the GMRT grid before submitting--this helps identify issues with sound velocity, etc. so that you can be sure that what you are submitting is suited for archive
+1. [HydrOffice](https://www.hydroffice.org/) - a collaborative research-to-operations framework, including Sound Speed Manager and QC Tools
+1. [Ocean Data Tools](https://github.com/OceanDataTools) - tools for data acquisition, management and event logging, including OpenRVDAS, OpenVDM and Sealog
+1. GMRT Tiler - compare processed data to the GMRT grid to identify issues with sound velocity, etc., and ensure suitability for archive
 
 ## Best Practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
