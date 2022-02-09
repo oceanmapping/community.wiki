@@ -91,7 +91,7 @@ Reference points are presented below for several common sensors (alphabetical or
 ||
 ||
 | **Waterline**                 | **Reference Point**                         | **Source**             |
-| Kongsberg                     | WL from origin **meters positive down**     | Kongsberg manual       |
+| Kongsberg                     | WL from origin **meters positive down**     | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20dimensional%20survey%20requirements%20from%20EM304MKII%20manual.PNG)|
 
 1. For all EM models, including most EM2040 (narrow beamwidths / large arrays); need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
@@ -108,13 +108,11 @@ If survey data are to be referenced to the water level (regardless of later tide
 
 The conventions for measuring and configuring waterline vary, and waterline naturally changes with loading and location around the hull.  For many applications, it is sufficient to estimate waterline using draft marks or sight tubes and converting these into a 'best-fit' water level around the vessel; this yields the waterline offset at the location required by the mapping system.
 
-For instance, Kongsberg multibeam configuration requires the Waterline parameter in **meters, positive down from the mapping system origin**.  The example shows a best-fit line through water level measurements taken from surveyed benchmarks around the hull, yielding the waterline offset of +1.80 m at the mapping system origin.
+For instance, Kongsberg requires the Waterline parameter in **[meters, positive down from the origin](https://github.com/oceanmapping/community/blob/main/Kongsberg%20dimensional%20survey%20requirements%20from%20EM304MKII%20manual.PNG)**.  The example shows a best-fit line through water level measurements taken from surveyed benchmarks around the hull, yielding the waterline offset of +1.80 m at the mapping system origin.
 
 The approach outlined above, translating water levels measured from benchmarks into the mapping system frame, is typically sufficient for deepwater mapping referenced to the water level.  However, shallow water configurations may require more detailed waterline estimates with consideration for dynamic draft (if not referenced to the ellipsoid).
 
 <br clear="right"/>
-
-
 
 # Axis and Sign Conventions
 Manufacturers define axis and sign conventions that *must be applied correctly* when interpreting survey reports and configuring software. 
