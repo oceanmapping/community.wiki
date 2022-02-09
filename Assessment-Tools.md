@@ -6,13 +6,13 @@ Multibeam assessment tools developed by the MAC include:
 1. [BIST Plotter](#bist-plotter)
 1. [File Trimmer](#file-trimmer)
 
-These tools are intended to give users the same plotting and reporting tools used by the MAC for routine performance testing (e.g., sea acceptance trials and quality assurance testing).
+The tools are available as standalone Python apps on the [multibeam_tools_distribution](https://github.com/MBAdv/multibeam_tools_distribution) repository.
 
-The tools are available as standalone Python apps on the [multibeam_tools_distribution](https://github.com/MBAdv/multibeam_tools_distribution) repository. 
+These tools are intended to give users the same plotting and reporting functions used by the MAC for routine performance testing (e.g., sea acceptance trials and quality assurance testing).  Currently, only Kongsberg data formats are supported.
 
-**Hint: Most features in the MAC Assessment Tools include tooltips; just hover over a button, list, or checkbox to get more information!**
+**Hint: Most of the app features include tooltips; just hover over a button, list, or checkbox to get more information!**
 
-Currently, only Kongsberg data formats are supported.
+The source code is available on the [multibeam_tools](https://github.com/MBAdv/multibeam_tools) repository.
 
 # Swath Coverage Plotter
 The swath coverage plotter extracts the outermost soundings (flagged 'valid') and plots these with a variety of filtering and plotting options.  Currently only .all and .kmall are supported.
