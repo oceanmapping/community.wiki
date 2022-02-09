@@ -20,7 +20,7 @@ A wide variety of topics have been suggested by partners in academia, government
 1. Transit mapping
 1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions for acquisition and processing
 
-This list is under active development; suggestions are welcome!
+This list is **under development**; suggestions are welcome!
 
 # Other mapping topics
 Resources for other systems, from the surface through the sediments.
