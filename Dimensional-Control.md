@@ -97,6 +97,19 @@ Reference points are presented below for several common sensors (alphabetical or
 1. Image provided by WHOI (2021 _Atlantis_ EM124 SAT)
 
 
+## Waterline
+If survey data are to be referenced to the water level (regardless of later tide correction), then the waterline on the vessel must be measured and configured appropriately in the mapping system reference frame.
+
+The conventions for measuring and configuring waterline vary, and waterline naturally changes with loading and location around the hull.  For many applications, it is sufficient to estimate waterline using draft marks or sight tubes and converting these into a 'best-fit' water level around the vessel; this yields the waterline offset at the location required by the mapping system.
+
+For instance, Kongsberg multibeam configuration requires the Waterline parameter in meters, positive down from the mapping system origin.  The example below shows a best-fit line through water level measurements taken from surveyed benchmarks around the hull, yielding the waterline offset of ~1.80 m at the mapping system origin.
+
+![Waterline measurements from surveyed benchmarks translated into the mapping system reference frame](https://github.com/oceanmapping/community/blob/main/waterline%20overview%20with%20ship%20small.PNG)
+
+The approach outlined above, translating water levels measured from benchmarks into the mapping system frame, is typically sufficient for deepwater mapping referenced to the water level.  However, shallow water configurations may require more detailed waterline estimates with consideration for dynamic draft (if not referenced to the ellipsoid).
+
+
+
 
 
 # Axis and Sign Conventions
