@@ -20,7 +20,6 @@ A wide variety of topics have been suggested by partners in academia, government
 1. Backscatter normalization
 1. Transit mapping
 1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions for acquisition and processing
-1. Bug trackers
 
 # Other mapping topics
 Links to other system guidance, from the surface through the seabed.
