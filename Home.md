@@ -16,7 +16,7 @@ A wide variety of topics have been suggested by partners in academia, government
 1. [Data acquisition](https://github.com/oceanmapping/community/wiki/Data-Acquisition) - key requirements and best practices
 1. [Data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - available software and best practices
 1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) - tools to help assess multibeam data quality and performance
-1. Backscatter normalization
+1. [Backscatter normalization](https://github.com/oceanmapping/community/wiki/Backscatter-Normalization) - in development
 1. Transit mapping
 1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions for acquisition and processing
 
