@@ -1,29 +1,17 @@
 # Overview
-This is where we talk about cool backscatter.
+There is growing interest in seafloor backscatter information for a variety of purposes.  This section describes some of the methods for correcting systemic biases in the reported reflectivity across the swath to achieve more useful imagery.
 
-# Why do we do this?
-Blah blah blah.
+## Normalization vs. Calibration
+
+# Purposes
+
+## Seafloor characterization
 
 ## Habitat Mapping
-Corals are cool.
 
-## To fill hard drives
-## Just because
-### Reason 1
-### Reason 2
-
-### More stuff
-
-***
-
-# LINKS
-1. **Item 1**
-1. **_Item 2_**
-    1. _Subitem 2B_
-    1. Subitem Not 2B
-        1. SUB SUB Item
-
-# IMAGES!
-![MAC logo](https://github.com/oceanmapping/community/blob/main/MAC%20logo.png)
+# Methods
+## Kongsberg BSCorr adjustment
+### Data collection
+### Processing
 
 
