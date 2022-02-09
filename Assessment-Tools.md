@@ -12,6 +12,8 @@ These tools are intended to give users the same plotting and reporting functions
 
 **Hint: Most of the app features include tooltips; just hover over a button, list, or checkbox to get more information!**
 
+Instructions for data acquisition and processing are presented in the following sections.  Suggestions are welcome for improving the workflow in each application.
+
 The source code is available on the [multibeam_tools](https://github.com/MBAdv/multibeam_tools) repository.
 
 # Swath Coverage Plotter
