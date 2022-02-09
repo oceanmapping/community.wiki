@@ -88,6 +88,10 @@ Reference points are presented below for several common sensors (alphabetical or
 | NovAtel GNSS-850              | Phase center 51.7 mm above base             | [Antenna diagram<sup>6</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
 | NovAtel GPS-702-GGG           | Phase center 65.0 mm above base             |                        |
 | NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        |                        |
+||
+||
+| **Waterline**                 | **Reference Point**                         | **Source**             |
+| Kongsberg                     | WL from origin **meters positive down**     | Kongsberg manual       |
 
 1. For all EM models, including most EM2040 (narrow beamwidths / large arrays); need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
@@ -98,17 +102,17 @@ Reference points are presented below for several common sensors (alphabetical or
 
 
 ## Waterline
+<img align="right" src="https://github.com/oceanmapping/community/blob/main/waterline%20overview%20with%20ship%20small.PNG" alt="Waterline measurements from surveyed benchmarks translated into the mapping system reference frame">
+
 If survey data are to be referenced to the water level (regardless of later tide correction), then the waterline on the vessel must be measured and configured appropriately in the mapping system reference frame.
 
 The conventions for measuring and configuring waterline vary, and waterline naturally changes with loading and location around the hull.  For many applications, it is sufficient to estimate waterline using draft marks or sight tubes and converting these into a 'best-fit' water level around the vessel; this yields the waterline offset at the location required by the mapping system.
 
-For instance, Kongsberg multibeam configuration requires the Waterline parameter in meters, positive down from the mapping system origin.  The example below shows a best-fit line through water level measurements taken from surveyed benchmarks around the hull, yielding the waterline offset of ~1.80 m at the mapping system origin.
-
-![Waterline measurements from surveyed benchmarks translated into the mapping system reference frame](https://github.com/oceanmapping/community/blob/main/waterline%20overview%20with%20ship%20small.PNG)
+For instance, Kongsberg multibeam configuration requires the Waterline parameter in **meters, positive down from the mapping system origin**.  The example shows a best-fit line through water level measurements taken from surveyed benchmarks around the hull, yielding the waterline offset of +1.80 m at the mapping system origin.
 
 The approach outlined above, translating water levels measured from benchmarks into the mapping system frame, is typically sufficient for deepwater mapping referenced to the water level.  However, shallow water configurations may require more detailed waterline estimates with consideration for dynamic draft (if not referenced to the ellipsoid).
 
-
+<br clear="right"/>
 
 
 
