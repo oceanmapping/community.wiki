@@ -10,17 +10,17 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 # Multibeam topics
 A wide variety of topics have been suggested by partners in academia, government, and industry.
 
-1. [Dimensional control](https://github.com/oceanmapping/community/wiki/Dimensional-control) - recommendations for acquiring sensor offsets to enhance system accuracy
-1. [Calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) - how to calibrate the multibeam sonars
-1. [Sound speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) - best practices and recommendations for incorporating sound speed into the multibeam survey
-1. [Data acquisition](https://github.com/oceanmapping/community/wiki/Data-Acquisition) - key requirements and best practices
-1. [Data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - available software and best practices
-1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) - tools to help assess multibeam data quality and performance
-1. [Backscatter normalization](https://github.com/oceanmapping/community/wiki/Backscatter-Normalization) - in development
-1. Transit mapping
-1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions for acquisition and processing
-
 This list is **under development**; suggestions are welcome!
+
+1. [Dimensional control](https://github.com/oceanmapping/community/wiki/Dimensional-control) - sensor offsets and survey info required for system performance
+1. [Calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) - resources for calibrating multibeam sonars
+1. [Sound speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) - recommendations for incorporating sound speed into survey operations
+1. [Data acquisition](https://github.com/oceanmapping/community/wiki/Data-Acquisition) - key requirements and recommendations during acquisition
+1. [Data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - available software and resources for processing
+1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) - tools to help assess multibeam data quality and performance
+1. [Backscatter normalization](https://github.com/oceanmapping/community/wiki/Backscatter-Normalization) - [in development]
+1. Transit mapping - route planning to **map the gaps** (and verify system performance)
+1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions to augment manufacturer support
 
 # Other mapping topics
 Resources for other systems, from the surface through the sediments.
