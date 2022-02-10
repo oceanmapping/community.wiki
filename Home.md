@@ -25,10 +25,12 @@ This list is **under development**; suggestions are welcome!
 # Other mapping topics
 Resources for other systems, from the surface through the sediments.
 
-## ADCP Resources
-[UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
+## Mapping Basics
+1. [Seafloor Mapping Glossary](https://nautiluslive.org/blog/2018/08/10/read-rainbow-seafloor-mapping-glossary)
 
-[UHDAS Presentation at RVTEC 2020](https://www.unols.org/sites/default/files/202010rvt_ap07.pdf)
+## ADCP Resources
+1. [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
+1. [UHDAS Presentation at RVTEC 2020](https://www.unols.org/sites/default/files/202010rvt_ap07.pdf)
 
 ## Midwater Mapping
 1. [What is Water Column Data?](https://storymaps.arcgis.com/stories/e245977def474bdba60952f30576908f)
