@@ -1,12 +1,15 @@
 # Overview
-
+There is growing interest in seafloor backscatter information for a variety of purposes, from hazard detection through habitat mapping.
 
 # Resources
 Research and field operations are rapidly evolving to improve backscatter information and imagery.  This section highlights some of the most recent and relevant resources for users.
 
 ## Research
-1. [GeoHab Backscatter Working Group](https://geohab.org/backscatter-working-group/) - 
+1. [GeoHab Backscatter Working Group (BSWG)](https://geohab.org/backscatter-working-group/)
 1. [Open BackScatter Toolchain (OpenBST)](https://www.hydroffice.org/openbst/main) - open-source processing algorithms
+
+## Best practices
+1. [BSWG Guidelines and Recommendations (May 2015)](https://geohab.org/wp-content/uploads/2018/09/BWSG-REPORT-MAY2015.pdf)
 
 ## Processing guides
 1. Caris
