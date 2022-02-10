@@ -10,6 +10,7 @@ Research and field operations are rapidly evolving to improve backscatter inform
 
 ## Best practices
 1. [BSWG Guidelines and Recommendations (May 2015)](https://geohab.org/wp-content/uploads/2018/09/BWSG-REPORT-MAY2015.pdf)
+1. [Artifact reduction in mosaics](http://ccom.unh.edu/sites/default/files/publications/Us_hydro_2017_-_Masetti_-_Artifact_reduction_in_mosaics.pdf)
 
 ## Processing guides
 1. Caris
