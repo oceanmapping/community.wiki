@@ -20,7 +20,7 @@ This list is **under development**; suggestions are welcome!
 1. [Backscatter processing](https://github.com/oceanmapping/community/wiki/Backscatter-Processing) - guidance for improving backscatter imagery
 1. [Backscatter normalization](https://github.com/oceanmapping/community/wiki/Backscatter-Normalization) - steps for correcting hardware-level biases
 1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) - tools to help assess multibeam data quality and performance
-1. Transit mapping - route planning to **map the gaps** (and verify system performance)
+1. [Transit mapping](https://github.com/oceanmapping/community/wiki/Transit-Mapping) - route planning to **map the gaps** and verify system performance
 1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions to augment manufacturer support
 
 # Other mapping topics
