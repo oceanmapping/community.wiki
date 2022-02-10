@@ -1,4 +1,4 @@
-How to do the things. 
+Options for processing data, from quick grids for ROV dive planning before breakfast to careful post-processing for incorporation into the global compilations.
 
 ##  What Software do I Use?
 There are several options for processing multibeam data. Each option depends on budget, format compatibility, skill level and experience. 
