@@ -11,4 +11,6 @@ This wiki is open to the public for viewing all content, but contributors will b
 Please list your name, affiliation and any specialty topics that serve as a particular field of expertise. Please also note if you are a moderator of a particular page/article/topic.
 
 ### General Contributors
-* Name Here, Some cool place, 
+* Vicki Ferini, Lamont-Doherty Earth Observatory/Columbia University
+* Erin Heffron, Ocean Exploration Trust
+* Thomas Morrow, NOAA Office of Ocean Exploration and Research
