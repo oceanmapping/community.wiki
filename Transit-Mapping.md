@@ -29,9 +29,37 @@ For streamlined compilations for the presence or absence of modern multibeam dat
 ## Gap Filler
 
 # Data acquisition
+## Vessel speed
+Considerations for mapping data quality vs. vessel speed based on RX noise testing, sea state, and scheduling
+
 ## Sonar operation
+Optimizing sonar settings when round-the-clock watchstanding is not possible
+
+Avoiding the most common pitfalls of transit mapping
+
 ## Sound speed
+Setting expectations for acquiring sound speed profiles when needed and relying on atlas data when necessary
 
+Considering the relatively low cost and high impact of sound speed profiles on data quality
 
+# Underway processing
+## Basic checks for data quality
+Frequent and simple checks to catch data quality issues as soon as possible
+
+## Automated processing
+Let the computer do the work!
+
+### Qimera
+### Caris
+
+## Daily products
+Quick and easy processing to show daily progress and check sonar performance
+
+# Post-transit steps
+## Processing
+Minimal data quality standards for contributing to the global grids, and resources to achieve or exceed these
+
+## Data submission
+Show the world that you mapped some gaps!
 
 
