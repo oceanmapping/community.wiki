@@ -9,18 +9,20 @@ Doing it again (and again) because the hard-won solution wasn't documented or sh
 We propose using [GitHub Issues](https://github.com/oceanmapping/community/issues) to document common problems and share solutions.
 
 # GitHub Issues and Solutions
-Troubleshooting topics are broken into three easy steps:
+Troubleshooting topics are broken into three easy steps using GitHub's Issues framework:
 
-**Step 0:** Search for your topic under [Issues](https://github.com/oceanmapping/community/issues) and on this page
-1. Hopefully, someone else has solved this same problem and saved the day
+**Step 0: Search for your topic** under [Issues](https://github.com/oceanmapping/community/issues) and on this page
+1. Perhaps someone has already solved this same problem and saved the day
 1. If not, carry on because your Issue will clearly be useful for the community
 
-**Step 1:** [Describe a new Issue](https://github.com/oceanmapping/community/issues) that you are troubleshooting
-1. Create an Issue to invite input from others and use GitHub's tracking features
+**Step 1: [Describe a new Issue](https://github.com/oceanmapping/community/issues)** that you are troubleshooting
+1. Create an Issue to invite input from others and use GitHub's built-in tracking features
+    1. See the [GitHub Issues quick guide](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart)
+1. Be specific: provide context and describe the _expected_ vs. _observed_ behaviors that you seek to resolve
+    1. Consider the question: [How do I ask a good question?](https://stackoverflow.com/help/how-to-ask)
 1. Tag the Issue with labels (and create new labels as needed) to help others find this topic
-1. See the [GitHub Issues quick guide](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart)
 
-**Step 2:** [Add a solution](#adding-solutions) to this page once an Issue is resolved
+**Step 2: [Add a solution](#adding-solutions)** to this page once an Issue is resolved
 1. Condense the symptoms and solution into a brief section here for easy reference
 1. Close the Issue with a link to this solution page
     1. This preserves the detailed discussions to be re-opened, if needed
