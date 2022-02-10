@@ -2,9 +2,9 @@
 This wiki is open to the public for viewing all content, but contributors will be vetted by the community Admins to ensure that they are qualified to impart expertise, ensuring accuracy and relevance is maintained.
 
 ## Admins
-* Kevin Jerram, UNH CCOM-JHC, Multibeam Advisory Committee
-* Shannon Hoy, NOAA Office of Ocean Exploration and Research
-* Colleen Peters, Saildrone
+* [Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee\
+* [Shannon Hoy](mailto:shannon.hoy@noaa.gov), NOAA Office of Ocean Exploration and Research\
+* [Colleen Peters](mailto:colleen.peters@saildrone.com), Saildrone
 
 # Contributors
 
