@@ -17,8 +17,9 @@ This list is **under development**; suggestions are welcome!
 1. [Sound speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) - recommendations for incorporating sound speed into survey operations
 1. [Data acquisition](https://github.com/oceanmapping/community/wiki/Data-Acquisition) - key requirements and recommendations during acquisition
 1. [Data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - available software and resources for processing
+1. [Backscatter processing](https://github.com/oceanmapping/community/wiki/Backscatter-Processing) - guidance for improving backscatter imagery
+1. [Backscatter normalization](https://github.com/oceanmapping/community/wiki/Backscatter-Normalization) - steps for correcting hardware-level biases
 1. [Assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) - tools to help assess multibeam data quality and performance
-1. [Backscatter normalization](https://github.com/oceanmapping/community/wiki/Backscatter-Normalization) - [in development]
 1. Transit mapping - route planning to **map the gaps** (and verify system performance)
 1. [Troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) - common symptoms and solutions to augment manufacturer support
 
