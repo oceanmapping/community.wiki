@@ -7,6 +7,9 @@ This platform is for sharing your configurations, practices, and 'lessons learne
 # Contributing
 We hope you'll [add your expertise](https://github.com/oceanmapping/community/wiki/Adding-and-Editing-Content) to the conversation and [provide feedback](#contact-us).
 
+## Contribution Guidelines
+Go to this [page](https://github.com/oceanmapping/community/wiki/Contribution-Guidelines) to see who is contributing to this knowledge base, what their specialties are and how we are moderating the site content.
+
 # Multibeam topics
 A wide variety of topics have been suggested by partners in academia, government, and industry.
 
