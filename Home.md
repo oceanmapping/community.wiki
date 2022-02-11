@@ -32,6 +32,13 @@ Resources for other systems, from the surface through the sediments.
 ## Mapping Basics
 1. [Seafloor Mapping Glossary](https://nautiluslive.org/blog/2018/08/10/read-rainbow-seafloor-mapping-glossary)
 
+## Multibeam Advisory Committee
+The NSF-funded [Multibeam Advisory Committee](https://mac.unols.org) was established in 2010 to support vessel operators in the US Academic Research Fleet (USARF) in collecting high-quality multibeam seafloor and water column data.
+
+Typical MAC support follows a [prioritized list of steps](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_example_2021.pdf) to improve and maintain data quality.  These steps are adjusted and adapted for every interaction to address the vessel's science needs within the constraints of ship scheduling and working areas.
+
+While the MAC is funded to support the USARF, its members work with a wide variety of mapping programs and platforms through [UNH CCOM/JHC](https://ccom.unh.edu) and [Columbia University LDEO](https://lamont.columbia.edu/).  It is clear from academic and industrial partners that there are ample opportunities to share and improve these test procedures and [assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) with an aim toward high-quality data collection across the community.
+
 ## ADCP Resources
 1. [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
 1. [UHDAS Presentation at RVTEC 2020](https://www.unols.org/sites/default/files/202010rvt_ap07.pdf)
