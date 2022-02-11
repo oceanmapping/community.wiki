@@ -29,45 +29,52 @@ This list is **under development**; suggestions are welcome!
 # Other mapping topics
 Resources for other systems, from the surface through the sediments.
 
-## Mapping Basics
+## Mapping basics
 1. [Seafloor Mapping Glossary](https://nautiluslive.org/blog/2018/08/10/read-rainbow-seafloor-mapping-glossary) - helpful terms and examples
 1. [Seabed2030](https://seabed2030.org/) - a global effort to map the seafloor in high resolution
 
-## ADCP Resources
+## ADCP resources
 1. [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
 1. [UHDAS Presentation at RVTEC 2020](https://www.unols.org/sites/default/files/202010rvt_ap07.pdf)
 
-## Midwater Mapping
+## Midwater mapping
 1. [What is Water Column Data?](https://storymaps.arcgis.com/stories/e245977def474bdba60952f30576908f)
 1. [Water Column Mapping](http://ccom.unh.edu/theme/water-column-mapping) - UNH overview
 1. [Water Column Sonar Data Viewer](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) - where to find publicly available water column data
 1. Midwater Mapping Working Group
 
-### Fisheries Water Column Sonars
+### Fisheries water column sonars
 Some vessels may also collect data with an EK60 or EK80 system, which can be contributed to the [NOAA Water Column Sonar Data](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) archive. Many fisheries/acoustics groups will use their own MatLab regimes to process the data. Some groups use [Echoview](https://echoview.com/) for target detection and other in-depth analysis. Others, like those looking for seeps or other anomalies, use [Fledermaus Midwater](https://www.qps.nl/fledermaus/). 
 
-#### Open Source Tools for processing EK data
+### Open-source EK data tools
 1. [ESP3](https://github.com/petejan/esp3)
 1. [EchoLab](https://github.com/CI-CMG/pyEcholab/tree/RHT-EK80)
 
-## Subbottom Profiling
+
+## Subbottom profiling
 Subbottom topics
+
+## Positioning
+Positioning topics
+
+### Helpful links
+1. [GPS Visualization](https://ciechanow.ski/gps/)
 
 # Resources
 Below are a few helpful resources to find, manage and evaluate ocean mapping data.
 
-## Open-Source Data Tools
+## Open-source data tools
 1. [HydrOffice](https://www.hydroffice.org/) - a collaborative research-to-operations framework, including Sound Speed Manager and QC Tools
 1. [Ocean Data Tools](https://github.com/OceanDataTools) - tools for data acquisition, management and event logging, including OpenRVDAS, OpenVDM and Sealog
 1. GMRT Tiler - compare processed data to the GMRT grid to identify issues with sound velocity, etc., and ensure suitability for archive
 1. [MB-SYSTEM](https://www.mbari.org/products/research-software/mb-system/) - open source; commonly used for automated / scripted processing of data from AUVs and other vehicles
 
-## Best Practices
+## Best practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
 1. [GEBCO Manual](https://www.gebco.net/data_and_products/gebco_cook_book/)
 1. [NOAA OER Deepwater Exploration Mapping](https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) - reference for NOAA OER mapping operations on the NOAA Ship *Okeanos Explorer*
 
-## Helpful Presentations
+## Helpful presentations
 1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
 1. [Rolling Deck to Repository](https://www.unols.org/sites/default/files/202010rvt_ap04.pdf)
 1. [Open Vessel Data Management](https://www.unols.org/sites/default/files/202010rvt_ap06.pdf)
@@ -78,7 +85,7 @@ The NSF-funded [Multibeam Advisory Committee (MAC)](https://mac.unols.org) was e
 
 While the MAC is funded to support the USARF, its members work with a wide variety of mapping programs and platforms through [UNH CCOM/JHC](https://ccom.unh.edu) and [Columbia University LDEO](https://lamont.columbia.edu/).  The MAC hosts this wiki to share and improve its approach (e.g., test procedures and [assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools)) as just one part of a broader community effort toward high-quality data collection from the sea surface through the sediments.
 
-# Contact Us
+# Contact us
 Please contact us at [omcadmin@ccom.unh.edu](mailto:omcadmin@ccom.unh.edu) with feedback or contributions.
 
 _Banner image from 2021 Saildrone_ Surveyor _EM2040 SAT in San Francisco Bay_
