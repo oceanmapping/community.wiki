@@ -5,7 +5,7 @@ The **Ocean Mapping Community Wiki** is hosted by the [Multibeam Advisory Commit
 This platform is for sharing your helpful resources, practices, and 'lessons learned' with other mappers.
 
 # Contributing
-We hope you'll [add your expertise](https://github.com/oceanmapping/community/wiki/Adding-and-Editing-Content) to the conversation and [provide feedback](#contact-us).
+We hope you'll [add your expertise](https://github.com/oceanmapping/community/wiki/Contributing) to the conversation and [provide feedback](#contact-us).
 
 ## Contribution Guidelines
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contribution-Guidelines) to see who is contributing to this knowledge base, what their specialties are, and how we are moderating the site content.
@@ -79,8 +79,6 @@ The NSF-funded [Multibeam Advisory Committee (MAC)](https://mac.unols.org) was e
 While the MAC is funded to support the USARF, its members work with a wide variety of mapping programs and platforms through [UNH CCOM/JHC](https://ccom.unh.edu) and [Columbia University LDEO](https://lamont.columbia.edu/).  The MAC hosts this wiki to share and improve its approach (e.g., test procedures and [assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools)) as just one part of a broader community effort toward high-quality data collection from the sea surface through the sediments.
 
 # Contact Us
-[Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee\
-[Shannon Hoy](mailto:shannon.hoy@noaa.gov), NOAA Office of Ocean Exploration and Research\
-[Colleen Peters](mailto:colleen.peters@saildrone.com), Saildrone
+Please contact us at [omcadmin@ccom.unh.edu](mailto:omcadmin@ccom.unh.edu) with feedback or contributions.
 
 _Banner image from 2021 Saildrone_ Surveyor _EM2040 SAT in San Francisco Bay_
