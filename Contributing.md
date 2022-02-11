@@ -1,5 +1,5 @@
 # Welcome
-The **Ocean Mapping Community Wiki** is a public resources that will serve students, technicians, and scientists on ships all over the globe - and benefit from their contributions. It is intended to augment other platforms for sharing best practices across the ocean science community.
+The **Ocean Mapping Community Wiki** is a public resource that will serve students, technicians, and scientists on ships all over the globe - and benefit from their contributions. It is intended to augment other platforms for sharing best practices across the ocean science community.
 
 To ensure the accuracy and utility of content, the [Admins](#Admins) encourage community members with relevant experience and expertise to become [Contributors](#Contributors).
 
