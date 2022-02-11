@@ -43,7 +43,7 @@ Resources for other systems, from the surface through the sediments.
 1. Midwater Mapping Working Group
 
 ### Fisheries Water Column Sonars
-Some vessels may also collect data with an EK60 or EK80 system, which can be contributed to the NOAA Water Column Sonar Data archive linked above. Many fisheries/acoustics groups will use their own MatLab regimes to process the data. Some groups use [Echoview](https://echoview.com/) for target detection and other in-depth analysis. Others, like those looking for seeps or other anomalies, use [Fledermaus Midwater](https://www.qps.nl/fledermaus/). 
+Some vessels may also collect data with an EK60 or EK80 system, which can be contributed to the [NOAA Water Column Sonar Data](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) archive. Many fisheries/acoustics groups will use their own MatLab regimes to process the data. Some groups use [Echoview](https://echoview.com/) for target detection and other in-depth analysis. Others, like those looking for seeps or other anomalies, use [Fledermaus Midwater](https://www.qps.nl/fledermaus/). 
 
 #### Open Source Tools for processing EK data
 1. [ESP3](https://github.com/petejan/esp3)
