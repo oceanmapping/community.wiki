@@ -2,13 +2,13 @@
 
 The **Ocean Mapping Community Wiki** is hosted by the [Multibeam Advisory Committee (MAC)](https://mac.unols.org), presenting resources and expertise from the global ocean mapping community, with the aim of improving data quality and uptime for all.
 
-This platform is for sharing your configurations, practices, and 'lessons learned' with other mappers.
+This platform is for sharing your helpful resources, practices, and 'lessons learned' with other mappers.
 
 # Contributing
 We hope you'll [add your expertise](https://github.com/oceanmapping/community/wiki/Adding-and-Editing-Content) to the conversation and [provide feedback](#contact-us).
 
 ## Contribution Guidelines
-Go to this [page](https://github.com/oceanmapping/community/wiki/Contribution-Guidelines) to see who is contributing to this knowledge base, what their specialties are and how we are moderating the site content.
+See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contribution-Guidelines) to see who is contributing to this knowledge base, what their specialties are, and how we are moderating the site content.
 
 # Multibeam topics
 A wide variety of topics have been suggested by partners in academia, government, and industry.
@@ -30,14 +30,13 @@ This list is **under development**; suggestions are welcome!
 Resources for other systems, from the surface through the sediments.
 
 ## Mapping Basics
-1. [Seafloor Mapping Glossary](https://nautiluslive.org/blog/2018/08/10/read-rainbow-seafloor-mapping-glossary)
+1. [Seafloor Mapping Glossary](https://nautiluslive.org/blog/2018/08/10/read-rainbow-seafloor-mapping-glossary) - helpful terms and examples
+1. [Seabed2030](https://seabed2030.org/) - a global effort to map the seafloor in high resolution
 
 ## Multibeam Advisory Committee
-The NSF-funded [Multibeam Advisory Committee](https://mac.unols.org) was established in 2010 to support vessel operators in the US Academic Research Fleet (USARF) in collecting high-quality multibeam seafloor and water column data.
+The NSF-funded [Multibeam Advisory Committee (MAC)](https://mac.unols.org) was established in 2010 to support high-quality multibeam data collection in the U.S. Academic Research Fleet (USARF).  Typical MAC support follows a [prioritized list of steps](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_example_2021.pdf), adapted for each interaction to address the vessel's science needs within the constraints of ship scheduling and working areas.  All reports are publicly available for reference.
 
-Typical MAC support follows a [prioritized list of steps](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_example_2021.pdf) to improve and maintain data quality.  These steps are adjusted and adapted for every interaction to address the vessel's science needs within the constraints of ship scheduling and working areas.
-
-While the MAC is funded to support the USARF, its members work with a wide variety of mapping programs and platforms through [UNH CCOM/JHC](https://ccom.unh.edu) and [Columbia University LDEO](https://lamont.columbia.edu/).  It is clear from academic and industrial partners that there are ample opportunities to share and improve these test procedures and [assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) with an aim toward high-quality data collection across the community.
+While the MAC is funded to support the USARF, its members work with a wide variety of mapping programs and platforms through [UNH CCOM/JHC](https://ccom.unh.edu) and [Columbia University LDEO](https://lamont.columbia.edu/).  The MAC hosts this wiki to share and improve its approach (e.g., test procedures and [assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools)) as just one part of a broader community effort toward high-quality data collection from the sea surface through the sediments.
 
 ## ADCP Resources
 1. [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
