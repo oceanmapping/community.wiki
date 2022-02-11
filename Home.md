@@ -33,11 +33,6 @@ Resources for other systems, from the surface through the sediments.
 1. [Seafloor Mapping Glossary](https://nautiluslive.org/blog/2018/08/10/read-rainbow-seafloor-mapping-glossary) - helpful terms and examples
 1. [Seabed2030](https://seabed2030.org/) - a global effort to map the seafloor in high resolution
 
-## Multibeam Advisory Committee
-The NSF-funded [Multibeam Advisory Committee (MAC)](https://mac.unols.org) was established in 2010 to support high-quality multibeam data collection in the U.S. Academic Research Fleet (USARF).  Typical MAC support follows a [prioritized list of steps](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_example_2021.pdf), adapted for each interaction to address the vessel's science needs within the constraints of ship scheduling and working areas.  All reports are publicly available for reference.
-
-While the MAC is funded to support the USARF, its members work with a wide variety of mapping programs and platforms through [UNH CCOM/JHC](https://ccom.unh.edu) and [Columbia University LDEO](https://lamont.columbia.edu/).  The MAC hosts this wiki to share and improve its approach (e.g., test procedures and [assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools)) as just one part of a broader community effort toward high-quality data collection from the sea surface through the sediments.
-
 ## ADCP Resources
 1. [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
 1. [UHDAS Presentation at RVTEC 2020](https://www.unols.org/sites/default/files/202010rvt_ap07.pdf)
@@ -77,6 +72,11 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [Rolling Deck to Repository](https://www.unols.org/sites/default/files/202010rvt_ap04.pdf)
 1. [Open Vessel Data Management](https://www.unols.org/sites/default/files/202010rvt_ap06.pdf)
 1. [Lessons Learned from a Successful Integration of the EM 304 MKII Variant Multibeam Sonar](https://www.unols.org/sites/default/files/202110RVTap_08.pdf)
+
+## Multibeam Advisory Committee
+The NSF-funded [Multibeam Advisory Committee (MAC)](https://mac.unols.org) was established in 2010 to support high-quality multibeam data collection in the U.S. Academic Research Fleet (USARF).  Typical MAC support follows a [prioritized list of steps](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_example_2021.pdf), adapted for each interaction to address the vessel's science needs within the constraints of ship scheduling and working areas.  All reports are publicly available for reference.
+
+While the MAC is funded to support the USARF, its members work with a wide variety of mapping programs and platforms through [UNH CCOM/JHC](https://ccom.unh.edu) and [Columbia University LDEO](https://lamont.columbia.edu/).  The MAC hosts this wiki to share and improve its approach (e.g., test procedures and [assessment tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools)) as just one part of a broader community effort toward high-quality data collection from the sea surface through the sediments.
 
 # Contact Us
 [Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee\
