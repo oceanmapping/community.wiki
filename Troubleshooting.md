@@ -11,7 +11,7 @@ We propose using [GitHub Issues](https://github.com/oceanmapping/community/issue
 # GitHub Issues and Solutions
 Troubleshooting topics are broken into three easy steps using GitHub's Issues framework:
 
-**Step 0: Search for your topic** under [Issues](https://github.com/oceanmapping/community/issues) and on this page
+**Step 0: [Search for your topic](#searching-existing-issues)** under [Issues](https://github.com/oceanmapping/community/issues) and on this page
 1. Perhaps someone has already solved this same problem and saved the day
 1. If not, carry on because your Issue will clearly be useful for the community
 
@@ -30,6 +30,19 @@ Troubleshooting topics are broken into three easy steps using GitHub's Issues fr
 Even if you already have a solution, please create an Issue so others can see that you've solved it! 
 
 As always, please follow the [GitHub Community Guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines)
+
+# Searching existing Issues
+By default, GitHub shows only **Open** Issues in the search area.
+
+To find existing Issues related to your search:
+1. clear the defaults so that **Open and Closed** Issues are shown
+1. add your own search terms
+ 
+<img src="https://github.com/oceanmapping/community/blob/main/Issues%20filter%20sound%20speed.PNG" width="40%" height="40%">
+
+If an existing issue matches your problem and has been properly labeled, it should show up.
+
+If you find Issues that are related but poorly tagged, please add labels - both to the existing Issue and to the list of labels available for users to apply to improve this search in the future.
 
 # Adding solutions
 Once an Issue is resolved, it is important to condense and clarify the symptoms and solution for quick and easy reference.
