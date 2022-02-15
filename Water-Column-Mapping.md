@@ -1,5 +1,5 @@
 # Overview
-Water column (or midwater) mapping involves recording backscatter information during the propagation time between transmission and seafloor detection.  This enables acoustic imaging of discrete targets (such as fish and plankton) and oceanographic phenomena (such as stratified layers or turbulent mixing).
+Water column (or midwater) mapping involves recording backscatter information during the propagation time between transmission and seafloor detection.  This enables acoustic imaging of discrete targets (such as fish and plankton) and oceanographic phenomena (such as [thermohaline stratification](https://www.nature.com/articles/s41598-017-15486-3), turbulent mixing, [mixed layer depth](https://os.copernicus.org/articles/14/503/2018/), and the [oxic-anoxic interface](https://academic.oup.com/icesjms/article/77/7-8/2814/5952886?login=true)).
 
 Water column logging is possible with practically any sonar, including single-beam, split-beam, and multibeam echounders, as well as subbottom profilers and seismic systems.  Manufacturers provide different levels of support for water column logging and processing.
 
@@ -116,13 +116,24 @@ In addition to the standard fisheries research parameters above, **non-standard 
 ## FM pulse parameters
 New wideband transceiver hardware supports a massive range of CW and FM pulse parameters.  The following table outlines the FM parameters used most commonly, with the understanding that many programs and platforms may have their own set of FM pulses for specific purposes.  This table provides an opportunity to update and discuss these many options.
 
-[Note: seeking input from WC experts on the most common uses for each frequency in FM.  Add other FM parameters that are important!]
+[Note: examples below from WC research aboard SVEA; seeking input from WC experts on additional FM params of interest.]
 
-| Frequency             | Pulse length | Pulse form | Power | Purposes                                    | Sphere   |
-|:----------------------|:-------------|:-----------|:------|:--------------------------------------------|:---------|
-| 15-25 kHz<sup>1</sup> | 8 ms         | FM         | 2000 W | Seeps / thermohaline structure / deepwater | 64 mm Cu |
-1. [Acoustic mapping of thermohaline staircases in the Arctic Ocean](https://www.nature.com/articles/s41598-017-15486-3)
+| Frequency | Pulse length | Pulse form<sup>1</sup> | Power  | Ramping        | Purposes       | Sphere    |
+|:------------|:-----------|:-----------------------|:-------|----------------|:---------------|:----------|
+| 32-45 kHz   |[pending]   | LFM Up                 | Max    | Fast           | WC structure   | [pending] |
+| 45-90 kHz   | [pending]  | LFM Up                 | Max    | Fast           | WC structure   | [pending] |
+| 95-140 kHz  | 1 ms       | LFM Up                 | Max    | Fast           | WC structure   | [pending] |
+| 160-250 kHz | 1 ms       | LFM Up                 | Max    | Fast           | WC structure   | 25 mm WC<sup>2</sup> |
+| 275-450 kHz | 1 ms       | LFM Up                 | Max    | Fast           | WC structure   | 25 mm WC<sup>2</sup> |
+1. LFM = linear frequency modulation; Up or Down describes direction of frequency change; Up or Down calibrations are separate
+1. WC = tungsten carbide
+
+25 mm Tungsten Carbide used but not recommended for all systems
+
+## Warnings
+Some systems are not authorized or recommended for FM use (e.g., ES18-11 transducer) as these frequency ranges may cause damage.  In some cases, FM use is recommended only after reducing power from 2000 W to 1000 W.  Seek guidance from Kongsberg / Simrad for FM limitations with specific hardware.
 
 Questions:
 1. What FM params are becoming standard for fisheries?
 1. How does sweep direction impact these choices?
+    1. Must make sure upsweep or downsweep
