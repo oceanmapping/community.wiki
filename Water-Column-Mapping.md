@@ -1,9 +1,11 @@
 # Overview
-Water column (or midwater) mapping involves recording backscatter information during the propagation time between transmission and seafloor detection.  This enables acoustic imaging of discrete targets (such as fish and plankton) and oceanographic phenomena (such as [thermohaline stratification](https://www.nature.com/articles/s41598-017-15486-3), turbulent mixing, [mixed layer depth](https://os.copernicus.org/articles/14/503/2018/), and the [oxic-anoxic interface](https://academic.oup.com/icesjms/article/77/7-8/2814/5952886?login=true)).
+Water column (or midwater) mapping involves recording backscatter information during the propagation time between transmission and seafloor detection.  
 
-Water column logging is possible with practically any sonar, including single-beam, split-beam, and multibeam echounders, as well as subbottom profilers and seismic systems.  Manufacturers provide different levels of support for water column logging and processing.
+This recording capacity enables acoustic imaging of discrete targets (such as fish and plankton) and oceanographic phenomena (such as [thermohaline stratification](https://www.nature.com/articles/s41598-017-15486-3), turbulent mixing, [mixed layer depth](https://os.copernicus.org/articles/14/503/2018/), and the [oxic-anoxic interface](https://academic.oup.com/icesjms/article/77/7-8/2814/5952886?login=true)).
 
-Recent advances in hardware and software have opened up a wide array of transmission capabilities (and related logging options), vastly improving range resolution and frequency-response discrimination among targets.
+Water column logging is possible with practically any sonar, including single-beam, split-beam, and multibeam echounders, as well as subbottom profilers and seismic systems.  This is a continually developing field, with manufacturers providing different levels of support for water column logging, processing, and visualization.  Acoustic target strength calibration methods are available for some but not all of these systems. 
+
+Recent advances in hardware have opened up a [wide array of transmission capabilities](https://www.ices.dk/sites/pub/Publication%20Reports/Cooperative%20Research%20Report%20(CRR)/CRR336.pdf) (and related logging options), vastly improving range resolution and frequency-response discrimination among targets.
 
 This section is intended to help users consider their options for data acquisition, calibration, and processing to push these new boundaries of water column mapping while supporting meaningful comparison with historic datasets.
 
@@ -15,7 +17,7 @@ Water column backscatter data can be acquired with a variety of systems, each wi
 
 ## EK80
 
-## Data purposes
+## Parameters and purposes
 Discussion and examples of typical acquisition settings and their purposes.
 
 Advantages and tradeoffs of acquisition settings:
