@@ -38,19 +38,13 @@ Resources for other systems, from the surface through the sediments.
 1. [UHDAS Presentation at RVTEC 2020](https://www.unols.org/sites/default/files/202010rvt_ap07.pdf)
 
 ## Midwater mapping
-**Note:** sections below will be merged into the [Water Column Mapping](https://github.com/oceanmapping/community/wiki/Water-Column-Mapping) page.
+See the [Water Column Mapping](https://github.com/oceanmapping/community/wiki/Water-Column-Mapping) page for more information.
 
+Quick links:
 1. [What is Water Column Data?](https://storymaps.arcgis.com/stories/e245977def474bdba60952f30576908f)
 1. [Water Column Mapping](http://ccom.unh.edu/theme/water-column-mapping) - UNH overview
-1. [Water Column Sonar Data Viewer](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) - where to find publicly available water column data
+1. [Water Column Sonar Data Viewer](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) - find publicly available water column data
 1. Midwater Mapping Working Group
-
-### Fisheries water column sonars
-Some vessels may also collect data with an EK60 or EK80 system, which can be contributed to the [NOAA Water Column Sonar Data](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) archive. Many fisheries/acoustics groups will use their own MatLab regimes to process the data. Some groups use [Echoview](https://echoview.com/) for target detection and other in-depth analysis. Others, like those looking for seeps or other anomalies, use [Fledermaus Midwater](https://www.qps.nl/fledermaus/). 
-
-### Open-source EK data tools
-1. [ESP3](https://github.com/petejan/esp3)
-1. [EchoLab](https://github.com/CI-CMG/pyEcholab/tree/RHT-EK80)
 
 ## Subbottom profiling
 Subbottom topics
