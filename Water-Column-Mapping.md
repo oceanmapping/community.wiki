@@ -40,9 +40,23 @@ Water column sonars provide a wide range of transmission options and log receive
 There are [various strategies for synchronizing sonars](https://www.unols.org/sites/default/files/201910rvt_breakout10_ekfmtradeoffs.pdf) to manage these interference issues, and each must be considered carefully to maintain data quality and achieve ping rates suitable for the mission.
 
 # Data processing
-## FM Midwater
-## ESP3
-## EchoLab
+Water column data processing options vary widely, reflecting the many uses of the data and the ongoing development of new visualization tools.
+
+While many fisheries/acoustics groups use their own MATLAB regimes to process EK data, commercial software developers continue to integrate water column visualization and target detection into 'standard' ocean mapping workflows.
+
+## EK60/80 processing
+Several packages are available for processing EK .raw files:
+1. [ESP3](https://github.com/petejan/esp3)
+1. [EchoLab](https://github.com/CI-CMG/pyEcholab/tree/RHT-EK80)
+1. [Echoview](https://echoview.com/)
+
+[Seeking WC expert input on additional options, strengths / tradeoffs of each package, etc.]
+
+## Multibeam processing
+Multibeam water column data is typically processed with special modules built into larger bathymetry processing packages: 
+1. CARIS HIPS/SIPS - bathymetry and WC processing
+1. QPS FM Midwater - dedicated WC processing
+1. QPS Qimera - bathymetry and WC processing
 
 # Data management
 Water column data rates can far exceed other typical data streams during a cruise.  This section provides some examples of how plan and manage the data flow and storage.
