@@ -432,7 +432,7 @@ EM122 | EM712
 
 
 ### RX Noise vs. azimuth
-Plotting RX Noise levels versus azimuth (relative to prevailing swell) can illustrate hull-specific trends related to swell impact and bubble sweep along the hull.  
+Plotting RX Noise levels versus azimuth (relative to prevailing swell) can illustrate hull-specific trends related to swell impact and bubble sweep along the hull.  These tests are usually collected in 45-degree increments (or smaller, if interested), starting heading 'into the seas' and continuing clockwise (positive heading changes) until back on the original course.
 
 For example, the EM124 azimuth-noise data below were collected on two different ships.  Ship 1 shows higher noise levels heading into the swell (azimuths 0 and 315, with swell on the bow and starboard bow) and Ship 2 shows higher noise levels with swell astern (azimuth ~165).
 
@@ -480,6 +480,7 @@ The SIS 4 logging procedure is similar for testing against speed, azimuth, or an
     1. Click the BIST button of interest
     1. Wait for the BIST to complete
     1. Repeat for desired number of BISTs for this speed / condition / parameter of interest
+    1. SAVE the BIST text file
 
 1. If running AutoBIST:
     1. Run the autoBIST_EMXXX_RXnoise.wsf file by double-clicking (just once!)
@@ -487,6 +488,11 @@ The SIS 4 logging procedure is similar for testing against speed, azimuth, or an
     1. The autoBIST script will conduct 10-20 BISTs and log the results to a text file in the same directory
     1. Close the command window only after ‘Connection to host is lost’ is displayed
     1. Repeat with the autoBIST_EMXXX_RXspectrum.wsf file if needed for troubleshooting a particular source of interference
+
+1. Append the test parameter to the file name, formatted as expected for the BIST Plotter:
+    1. **Speed test**: add speed to end of filename as "_08kt.txt"
+    1. **Azimuth test**: add ship heading as "_045.txt" or "_045T.txt"
+        1. Identify the test heading into the seas, e.g.,  "045_into_seas.txt"
 
 1. Repeat steps 1-5 for next speed, heading, or machinery lineup of interest
 
@@ -501,6 +507,8 @@ The SIS 5 logging procedure is similar for testing against speed, azimuth, or an
 1. Clear all BISTs
 1. Secure transmission for all acoustic systems (EM, EK, SBP, ADCP, USBL, DVL, bridge sounder, etc.)
 1. Clear all / stop logging all BISTs
+
+For RX noise vs. SPEED
 1. Slow the ship to the lowest speed allowable under the sea state (drifting if possible)
 1. Start continuous logging for the RX Noise Level BIST
     1. Add RX Noise Spectrum only if necessary for troubleshooting a particular source of interference
@@ -508,16 +516,29 @@ The SIS 5 logging procedure is similar for testing against speed, azimuth, or an
 1. **Very slowly** bring the ship up to the maximum speed allowable
     1. Ensure at least 10 tests within each one-knot speed interval (e.g., a test over 0-12 kts should include *at least* 120 BISTs)
     1. Note any changes in propulsion modes (times, speeds, engine lineups, pitch, etc., as necessary to characterize changes in the noise results)
-
 1. The gentle acceleration process may take 5-10 minutes, depending on how quickly the BISTs are completed
-1. The more gradual the acceleration, the more closely each test resembles a ‘steady state’ speed test
-1. Stop logging and save the continuous BIST results to a text file using a descriptive file name
+    1. The more gradual the acceleration, the more closely each test resembles a ‘steady state’ speed test
+1. Stop logging (toggle 'continuous tests' off) and SAVE
+1. Ensure the speed series file name has a suitably descriptive file name, e.g., "_2-10kts_into_1m_seas.txt" or "_0-14kts_calm.txt"
+1. Clear old BISTs after verifying BIST file contents in a text editor
 
-### Decelerating test
-If time allows:
+If time allows, after the gently accelerating RX Noise vs. speed test:
 1. Clear all BISTs
 1. Start continuous logging while the vessel very slowly decelerates back to drifting
 1. Stop logging and save the second batch of continuous BISTs
+
+For RX noise vs. AZIMUTH
+1. Bring the vessel to the azimuth of interest
+    1. This is usually pointing 'into the seas' (azimuth = 0)
+1. Wait for confirmation from the bridge that the vessel is steady
+1. Start continuous logging for the RX Noise Level BIST
+1. Log for at least 5 minutes, keeping speed and azimuth constant
+1. Stop logging (toggle 'continuous tests' off) and SAVE 
+1. Add ship heading as "_045.txt" or "_045T.txt"
+    1. Identify the test heading into the seas, e.g.,  "045_into_seas.txt"
+1. Clear old BISTs after verifying BIST file contents in a text editor
+1. Repeat for all azimuths in 45-degree increments (or desired step size) until the vessel is pointing back into the seas
+
 
 ### Transient vs. steady state
 Some vessels exhibit **significantly higher** noise levels under even the slightest acceleration (e.g., +1 kt/minute) compared to the 'steady state' speed-noise trends that are of interest for selecting a survey speed.
