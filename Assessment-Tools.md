@@ -419,7 +419,9 @@ This is also especially helpful for establishing noise levels **before and after
 1. detect new sources of interference
 1. track the flow-noise impacts of biofouling and hull cleaning
 
-See RX Noise logging instructions for [SIS 4](#sis-4-rx-noise-logging) and [SIS 5](#sis-5-rx-noise-logging).
+There are a variety of test types and logging approaches, due in part to the differences between SIS 4 and SIS 5.  The test types are described in general with examples.
+
+Step-by-step logging instructions are provided for [SIS 4](#sis-4-rx-noise-logging) and [SIS 5](#sis-5-rx-noise-logging).  **These steps have been consolidated to avoid repetition, and may need clarification for each test type.**
 
 ### RX Noise vs. speed
 Plotting RX Noise levels versus speed can provide baseline (drifting, or dead in water) noise levels and the subsequent impacts of machinery and flow noise.
@@ -449,8 +451,11 @@ For instance, the prevailing seas are arriving on the port quarter of the vessel
 <img src="https://github.com/oceanmapping/community/blob/main/BIST%20plotter%20RX%20Noise%20vs%20Azimuth%20directions.PNG" height="600">
 
 ### RX Noise vs. other parameters
-RX Noise data can be collected to assess other parameters (see parameter drop-down menu in the BIST Plotter).
+RX Noise data can be collected to assess other parameters, and the BIST Plotter provides some support for standard test parameters that can be appended to the file names (see parameter drop-down menu in the BIST Plotter for examples and tool tips).
 
+Test parameters not directly supported by the BIST Plotter (i.e., listed in the drop-down menu) may still be examined by logging individual BIST files for each parameter of interest.  These files may include multiple BISTs, but each file should represent a unique parameter or configuration and the user will need to ensure good note-taking for each BIST file.
+
+If the BIST plotter does not support a particular test parameter, the BIST files may still be plotted individually for comparison (e.g., with custom system information or plot titles).  Please reach out to the MAC with requests (and examples) for other test parameters.
 
 ## SIS 4 RX Noise Logging
 RX Noise logging in SIS 4 can be done through manual logging or with an AutoBIST script.
@@ -471,6 +476,8 @@ After the scripts are updated/confirmed with the TRU IP address(es), follow the 
 
 ### Logging procedure
 The SIS 4 logging procedure is similar for testing against speed, azimuth, or any other parameter.
+
+Note the magnitude and direction of currents, as these can be applied in the BIST Plotter to adjust speed over ground (SOG) to speed through water (STW).  For instance, a test series *into a 1-kt current* can be plotted as [SOG parsed from SIS 4 BIST filename] + 1 kt [entered in plotter] = [STW on plot axis].
 
 1. Clear all BISTs
 1. Secure transmission for all acoustic systems (EM, EK, SBP, ADCP, USBL, DVL, bridge sounder, etc.)
@@ -503,6 +510,8 @@ The RX Noise Level test is sufficient for general characterization of the noise 
 
 ### Logging procedure
 The SIS 5 logging procedure is similar for testing against speed, azimuth, or any other parameter.
+
+Note the magnitude and direction of currents, as these can be applied in the BIST Plotter to adjust speed over ground (SOG) to speed through water (STW).  For instance, a test series *into a 1-kt current* can be plotted as [SOG parsed from the SIS 5 BIST file] + 1 kt [entered in plotter] = [STW on plot axis].
 
 1. Clear all BISTs
 1. Secure transmission for all acoustic systems (EM, EK, SBP, ADCP, USBL, DVL, bridge sounder, etc.)
