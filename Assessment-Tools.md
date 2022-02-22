@@ -412,11 +412,11 @@ See RX Noise logging instructions for [SIS 4](#sis-4-rx-noise-logging) and [SIS 
 ### RX Noise vs. speed
 Plotting RX Noise levels versus speed can provide baseline (drifting, or dead in water) noise levels and the subsequent impacts of machinery and flow noise.
 
-EM122 and EM712 speed-noise data below illustrate different susceptibilities of each system to machinery and flow noise.  In this case, the mapper might choose to cap survey speeds at 10 kt to avoid a 10+ dB increase in noise levels perceived by the EM122.
+EM122 and EM712 speed-noise data below illustrate different susceptibilities of each system to machinery and flow noise.  In this case, the mapper might choose to cap survey speeds at 10 kt (or better yet, 8 kt) to avoid significant (10+ dB) increases in noise levels that could reduce EM122 data quality.
 
 EM122 RX noise level vs. speed | EM710 RX noise level vs. speed
 :-------------------------:|:-------------------------:
-![](https://github.com/oceanmapping/community/blob/main/EM122%20RX%20noise%20vs%20speed%20example%20small.png)  |  ![](https://github.com/oceanmapping/community/blob/main/EM710%20RX%20noise%20vs%20speed%20example%20small.png)
+![](https://github.com/oceanmapping/community/blob/main/EM122%20RX%20noise%20vs%20speed%20example%20small.png)  |![](https://github.com/oceanmapping/community/blob/main/EM710%20RX%20noise%20vs%20speed%20example%20small.png)
 
 
 ### RX Noise vs. azimuth
@@ -424,10 +424,11 @@ Plotting RX Noise levels versus azimuth (relative to prevailing swell) can illus
 
 For example, the EM124 azimuth-noise data below were collected on two different ships; the first shows higher noise levels heading into the swell (azimuths 0 and 315, with swell on the bow and starboard bow) and the second shows higher noise levels with swell on the stern (azimuth 180).
 
-[ADD PLOTS]
+![EM124 RX Noise Level vs ship azimuth relative to the swell direction](https://github.com/oceanmapping/community/blob/main/EM124%20RX%20noise%20vs%20azimuth%20example%20small.png)
 
 ### RX Noise vs. other parameters
 How to collect and plot RX noise vs. other parameters
+
 
 ## SIS 4 RX Noise Logging
 ### Manual logging
