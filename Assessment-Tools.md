@@ -21,7 +21,6 @@ The swath coverage plotter extracts the outermost soundings (flagged 'valid') an
 
 ![Swath coverage plotter example](https://github.com/oceanmapping/community/blob/main/08_04_MAC_Tools_swath_coverage_plotter_EX_EM304_SAT_vs_2018-19_EM302_updated.PNG)
 
-
 ## Purpose
 Swath coverage testing is intended to illustrate the maximum coverage achieved by a given multibeam system over a wide range of depths.  The depth range of interest spans from the shallowest typical operating depth for the vessel down to the practical swath extinction limit (e.g., where the system may no longer track the seafloor, generally governed by attenuation of the transmitted signal, [noise levels](#rx-noise-level) perceived by the multibeam, and reflectivity of the seafloor).
 
@@ -313,32 +312,45 @@ The Built-In Self-Test (BIST) plotter currently supports three types of testing:
 1. [RX Channels](#tx-and-rx-channels)
 1. [RX Noise Level](#rx-noise-level)
 
-![BIST Plotter test types](https://github.com/oceanmapping/community/blob/main/08_08_MAC_Tools_BIST_plotter_updated.png)
+<img src="https://github.com/oceanmapping/community/blob/main/08_08_MAC_Tools_BIST_plotter_updated.png" height="600">
+
+[Collecting BISTs](#collecting-bists) describes BIST logging in general, whereas specific acquisition steps for each test type are detailed in their respective sections.
+
+Likewise, [Plotting BISTs](#plotting-bists) provides an overview of plotting steps; the individual test sections include more details.
 
 ## Collecting BISTs
 The BIST menu is accessed through the Installation Parameters.
 
 SIS 4 | SIS 5
 :-------------------------:|:-------------------------:
-![](https://github.com/oceanmapping/community/blob/main/BIST%20menu%20SIS%204%20small.png) | ![](https://github.com/oceanmapping/community/blob/main/BIST%20menu%20SIS%205%20small.png)
+<img src="https://github.com/oceanmapping/community/blob/main/BIST%20menu%20SIS%204%20small.png" height="600">|<img src="https://github.com/oceanmapping/community/blob/main/BIST%20menu%20SIS%205%20small.png" height="600">
 
-Be aware of certain features / limitations for [SIS 4](#sis-4) and [SIS 5](#sis-5) and consult each test section for recommendations on acquisition.
+Be aware of certain features / limitations for [SIS 4](#sis-4) and [SIS 5](#sis-5) and consult each test section below for recommendations on acquisition.
 
+1. When collecting BISTs for plotting, make sure to **Clear** all previous BISTs with the **Clear BIST** button.
 1. BISTs can be run individually or with the **Run All BISTs** option.
-    1. **Run All BISTs** after system startup and prior to survey
-1. When collecting BISTs for plotting, make sure to **Clear** any previous BISTs beforehand.
+    1. For instance, it is good practice to **Run All BISTs** after system startup and prior to survey
 1. **Save** the results to text files with a logical naming scheme, such as _YYYYMMDD_hhmm_BIST_Vessel_EM999_TestType.txt_.
     1.  Tests are usually saved by default in sisdata\common\bist
+        1. There may be multiple *sisdata* directories, each with different purposes!
 
 
 ### SIS 4
-SIS 4 does not support continuous logging; however, multiple BISTs (clicking the test button for each run) may be saved to a single text file.  For collecting repeat series of RX Noise and RX Spectrum BISTs in SIS 4, please contact the MAC for an AutoBIST script. 
+SIS 4 supports one test at a time, which is sufficient for [TX and RX Channels](#tx-and-rx-channels).
 
-SIS 4 does not log TX Channels in the BIST text output. (SIS 4 TX Channels collection)[#sis-4-tx-channels-logging) describes how to log SIS 4 TX Channel data to a text file for plotting.
+For [RX Noise](#rx-noise-level) testing, it is often desirable to have multiple BISTs for each speed or vessel parameter.  This requires clicking the test button for each run, after which all tests may be saved to a single text file.  [For collecting repeat series of 10-20 RX Noise and RX Spectrum BISTs in SIS 4, please contact the MAC for an AutoBIST script.]
+
+#### Warnings
+SIS 4 does not log TX Channels in the BIST text output. [SIS 4 TX Channels collection](#sis-4-tx-channels-logging) describes how to log SIS 4 TX Channel data to a text file for plotting.
 
 
 ### SIS 5
-SIS 5 provides a Continuous Logging option that is particularly useful for [RX Noise](#rx-noise-level) testing; this option is not typically used for TX or RX Channels.  Note that extended continuous logging will progressively slow down the BIST repetition rate and should be ended before the system freezes. 
+SIS 5 provides a "continuous tests" option (toggle button) that is particularly useful for [RX Noise](#rx-noise-level) testing.  
+
+This option is not typically used for [TX or RX Channels](#tx-and-rx-channels).
+
+#### Warnings
+Prolonged continuous logging will progressively slow down the BIST repetition rate and should be ended before the system freezes. 
 
 SIS 5 logs the last digits of the PU IP address (e.g., '60') as the 'serial number' in the file name.  The plotter will attempt to parse the PU serial number from other fields in the file.  If that fails, the serial number can be manually entered under System Information in the plotter app.
 
@@ -347,7 +359,7 @@ SIS 5 logs the last digits of the PU IP address (e.g., '60') as the 'serial numb
 
 The [BIST Plotter](https://github.com/MBAdv/multibeam_tools_distribution) is used to plot individual TX and RX Channels BISTs as well as histories (e.g., from batches of BISTs stored in sisdata\common\bist or similar).
 
-Hint: Most features in the MAC Assessment Tools include tooltips; just hover over a button, list, or checkbox to get more information!
+**Hint: Most features in the MAC Assessment Tools include tooltips; just hover over a button, list, or checkbox to get more information!**
 
 1. Select Files
     1. Under the Files tab, use the **Add Files** or **Add Directory** buttons to load BIST text files
@@ -437,43 +449,88 @@ For instance, the prevailing seas are arriving on the port quarter of the vessel
 <img src="https://github.com/oceanmapping/community/blob/main/BIST%20plotter%20RX%20Noise%20vs%20Azimuth%20directions.PNG" height="600">
 
 ### RX Noise vs. other parameters
-How to collect and plot RX noise vs. other parameters
+RX Noise data can be collected to assess other parameters (see parameter drop-down menu in the BIST Plotter).
 
 
 ## SIS 4 RX Noise Logging
+RX Noise logging in SIS 4 can be done through manual logging or with an AutoBIST script.
+
 ### Manual logging
 Any number of BISTs can be run and logged sequentially to a single file.  Make sure to **Clear** all previous BISTs, then run each test and wait for it to complete before starting the next one.  When finished, click **Save** and include the test speed
 
 ### AutoBIST
 The MAC can provide an ‘autoBIST’ Windows script file (originally created by Ashton Flinders) to run 10-20 RX Noise and 10-20 RX Spectrum tests and log the results to a BIST text file; these results can be reviewed in text form and plotted with the BIST Plotter app.  Please [contact the MAC](mailto:mac-help@unols.org) for these scripts.
 
-There is one .wsf file for RX Noise and one .wsf file for RX Spectrum.  These scripts open a command window, telnet into the TRU, request the appropriate BISTS, and log the results to a text file created in the same folder as the .wsf file.  It is imperative that no other keys or buttons are clicked while the autoBIST Windows script files are running, as any interruption will interfere with the telnet session and make the text file unreadable for plotting by the MAC.  The command window can be closed only after ‘Connection to host is lost’ is displayed.
+There is one .wsf file for RX Noise and one .wsf file for RX Spectrum.  These scripts open a command window, telnet into the TRU, request the appropriate BISTS, and log the results to a text file created in the same folder as the .wsf file.
 
-Before running the autoBIST scripts, first open each .wsf file in a text editor and update/ensure the correct IP address for the Kongsberg TRU in line ~29.  There should be a unique set of autoBIST_RXnoise.wsf and autoBIST_RXspectrum.wsf for each Kongsberg EM system on board; these should be maintained on different machines running SIS to reduce opportunity for confusion between echosounders when logging BIST text files.
+**It is imperative that no other keys or buttons are clicked while the autoBIST Windows script files are running**, as any interruption will interfere with the telnet session and make the text file unreadable for plotting.  The command window can be closed only after ‘Connection to host is lost’ is displayed.
 
-
+Before running the autoBIST scripts, first open each .wsf file in a text editor (right-click, "Open with...") and update/ensure the correct IP address for the Kongsberg TRU in line ~29.  There should be a unique set of autoBIST_RXnoise.wsf and autoBIST_RXspectrum.wsf for each Kongsberg EM system on board.  These should be maintained on different machines running SIS to reduce opportunity for confusion between echosounders when logging BIST text files.
 
 After the scripts are updated/confirmed with the TRU IP address(es), follow the steps below for each test:
 
-Secure transmission for all acoustic systems (EM, EK, SBP, ADCP, USBL, DVL, bridge sounder, etc.)
+### Logging procedure
+The SIS 4 logging procedure is similar for testing against speed, azimuth, or any other parameter.
 
-Bring the vessel up to steady-state operation under the conditions of interest for this test (e.g., speed, heading, and machinery lineup); wait for confirmation from the bridge that the vessel is steady
+1. Clear all BISTs
+1. Secure transmission for all acoustic systems (EM, EK, SBP, ADCP, USBL, DVL, bridge sounder, etc.)
+1. Bring the vessel up to steady-state operation under the conditions of interest for this test (speed, heading, and machinery lineup)
+1. Wait for confirmation from the bridge that the vessel is steady
+1. If manually logging:
+    1. Click the BIST button of interest
+    1. Wait for the BIST to complete
+    1. Repeat for desired number of BISTs for this speed / condition / parameter of interest
 
-Run the autoBIST_EMXXX_RXnoise.wsf file by double-clicking (just once!)
+1. If running AutoBIST:
+    1. Run the autoBIST_EMXXX_RXnoise.wsf file by double-clicking (just once!)
+    1. DO NOT CLICK/PRESS ANY OTHER KEYS OR BUTTONS WHILE AUTOBIST IS RUNNING
+    1. The autoBIST script will conduct 10-20 BISTs and log the results to a text file in the same directory
+    1. Close the command window only after ‘Connection to host is lost’ is displayed
+    1. Repeat with the autoBIST_EMXXX_RXspectrum.wsf file if needed for troubleshooting a particular source of interference
 
-DO NOT CLICK/PRESS ANY OTHER KEYS OR BUTTONS WHILE AUTOBIST IS RUNNING
-
-The autoBIST script will conduct 10-20 BISTs and log the results to a text file in the same directory
-
-Close the command window only after ‘Connection to host is lost’ is displayed
-
-Repeat steps 3-6 with the autoBIST_EMXXX_RXspectrum.wsf file
-
-Repeat steps 1-7 for next speed, heading, or machinery lineup of interest.
-
+1. Repeat steps 1-5 for next speed, heading, or machinery lineup of interest
 
 ## SIS 5 RX Noise Logging
+SIS 5 supports continuous logging of BISTs, which allows a somewhat simpler approach to assessing noise levels across a wide range of parameters.
 
+The RX Noise Level test is sufficient for general characterization of the noise trends, and RX Noise Spectrum can be added for testing specific sources of interference if any are identified.  RX Noise Level and RX Noise Spectrum can be run continuously and simultaneously, at the expense of lower repetition rates for each test and fewer tests of each type in the BIST text file.
+
+### Logging procedure
+The SIS 5 logging procedure is similar for testing against speed, azimuth, or any other parameter.
+
+1. Clear all BISTs
+1. Secure transmission for all acoustic systems (EM, EK, SBP, ADCP, USBL, DVL, bridge sounder, etc.)
+1. Clear all / stop logging all BISTs
+1. Slow the ship to the lowest speed allowable under the sea state (drifting if possible)
+1. Start continuous logging for the RX Noise Level BIST
+    1. Add RX Noise Spectrum only if necessary for troubleshooting a particular source of interference
+    1. Results will be logged (with speed in SIS 5 for non-EM2040 models) to a new BIST text file
+1. **Very slowly** bring the ship up to the maximum speed allowable
+    1. Ensure at least 10 tests within each one-knot speed interval (e.g., a test over 0-12 kts should include *at least* 120 BISTs)
+    1. Note any changes in propulsion modes (times, speeds, engine lineups, pitch, etc., as necessary to characterize changes in the noise results)
+
+1. The gentle acceleration process may take 5-10 minutes, depending on how quickly the BISTs are completed
+1. The more gradual the acceleration, the more closely each test resembles a ‘steady state’ speed test
+1. Stop logging and save the continuous BIST results to a text file using a descriptive file name
+
+### Decelerating test
+If time allows:
+1. Clear all BISTs
+1. Start continuous logging while the vessel very slowly decelerates back to drifting
+1. Stop logging and save the second batch of continuous BISTs
+
+### Transient vs. steady state
+Some vessels exhibit **significantly higher** noise levels under even the slightest acceleration (e.g., +1 kt/minute) compared to the 'steady state' speed-noise trends that are of interest for selecting a survey speed.
+
+The advantages of collecting gently accelerating and decelerating BIST series are to:
+1. provide a continuous record from drifting to full speed (and back)
+1. examine any differences between the two series, as a proxy for potential differences from 'steady state' operation
+
+However, if the slowly accelerating series is significantly higher amplitude than the decelerating series, then it is likely that neither closely represents noise trends for 'steady state' survey speeds.
+
+In this case, it is more helpful to collect BISTs in a series of steady-state tests similar to the SIS 4 approach (i.e., settling at discrete speeds, using SIS 5 continuous logging for batches of 20+ tests at each speed, saving, and clearing between batches).
+
+*Note: this approach needs testing with the BIST Plotter.  Specifically, the plotter should pull speed from the SIS 5 BIST format (for all models except EM2040) and simply concatenate the tests across all files.  If speed is not available in the SIS 5 format (e.g., EM2040), then it will have to be appended to the file name for each speed test batch, and the BIST Plotter will parse and apply that speed for all tests in that file (i.e., like SIS 4).*
 
 ## SIS 4 TX Channels Logging
 
