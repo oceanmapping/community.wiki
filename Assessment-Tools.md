@@ -412,19 +412,29 @@ See RX Noise logging instructions for [SIS 4](#sis-4-rx-noise-logging) and [SIS 
 ### RX Noise vs. speed
 Plotting RX Noise levels versus speed can provide baseline (drifting, or dead in water) noise levels and the subsequent impacts of machinery and flow noise.
 
-EM122 and EM712 speed-noise data below illustrate different susceptibilities of each system to machinery and flow noise.  In this case, the mapper might choose to cap survey speeds at 10 kt (or better yet, 8 kt) to avoid significant (10+ dB) increases in noise levels that could reduce EM122 data quality.
+EM122 and EM710 speed-noise data below illustrate different susceptibilities of each system to machinery and flow noise.  In this case, the mapper might choose to cap survey speeds at 10 kt (or better yet, 8 kt) to avoid significant (10+ dB) increases in perceived noise levels that could reduce EM122 data quality.
 
-EM122 RX noise level vs. speed | EM710 RX noise level vs. speed
+EM122 | EM712
 :-------------------------:|:-------------------------:
-![](https://github.com/oceanmapping/community/blob/main/EM122%20RX%20noise%20vs%20speed%20example%20small.png)  |![](https://github.com/oceanmapping/community/blob/main/EM710%20RX%20noise%20vs%20speed%20example%20small.png)
+<img src="https://github.com/oceanmapping/community/blob/main/EM122%20RX%20noise%20vs%20speed%20example%20small.png" height="600">|<img src="https://github.com/oceanmapping/community/blob/main/EM710%20RX%20noise%20vs%20speed%20example%20small.png" height="600">
 
 
 ### RX Noise vs. azimuth
-Plotting RX Noise levels versus azimuth (relative to prevailing swell) can illustrate hull-specific trends related to swell impact and bubble sweep along the hull.  In these plots, azimuth is the heading of the ship relative to the prevailing swell; 0 = on the bow, 45 = swell on the port bow, 90 = swell on the port side, etc.).
+Plotting RX Noise levels versus azimuth (relative to prevailing swell) can illustrate hull-specific trends related to swell impact and bubble sweep along the hull.  
 
-For example, the EM124 azimuth-noise data below were collected on two different ships; the first shows higher noise levels heading into the swell (azimuths 0 and 315, with swell on the bow and starboard bow) and the second shows higher noise levels with swell on the stern (azimuth 180).
+For example, the EM124 azimuth-noise data below were collected on two different ships.  Ship 1 shows higher noise levels heading into the swell (azimuths 0 and 315, with swell on the bow and starboard bow) and Ship 2 shows higher noise levels with swell astern (azimuth ~165).
 
-<img src="https://github.com/oceanmapping/community/blob/main/EM124%20RX%20noise%20vs%20azimuth%20example%20small.png" height="600"> <img src="https://github.com/oceanmapping/community/blob/main/BIST%20plotter%20RX%20Noise%20vs%20Azimuth%20directions.PNG" height="600">
+Ship 1 | Ship 2
+:-------------------------:|:-------------------------:
+<img src="https://github.com/oceanmapping/community/blob/main/EM124%20RX%20noise%20vs%20azimuth%20example%20small.png" height="600">|<img src="https://github.com/oceanmapping/community/blob/main/RX_noise_vs_azimuth_EM124_SN_10006_20201020_10-14_kHz_25p0-340p0_deg_azimuth_ascending_jet.png" height="600">
+
+Because the swell can come from any direction, the true heading is irrelevant for assessing hull-specific behaviors in different orientations and sea states.
+
+For this assessment, orientation is presented as hull azimuth **relative to the prevailing swell**, following the same compass direction used for heading.  Azimuth is 0 when the swell is on the bow ('into the seas'), 45 with swell arriving on the port bow, 90 with swell arriving on the port side, etc.
+
+For instance, the prevailing seas are arriving on the port quarter of the vessel shown below; this would correspond to an azimuth of 135 for the purposes of measuring RX Noise versus swell direction.
+
+<img src="https://github.com/oceanmapping/community/blob/main/BIST%20plotter%20RX%20Noise%20vs%20Azimuth%20directions.PNG" height="600">
 
 ### RX Noise vs. other parameters
 How to collect and plot RX noise vs. other parameters
