@@ -424,9 +424,7 @@ Plotting RX Noise levels versus azimuth (relative to prevailing swell) can illus
 
 For example, the EM124 azimuth-noise data below were collected on two different ships; the first shows higher noise levels heading into the swell (azimuths 0 and 315, with swell on the bow and starboard bow) and the second shows higher noise levels with swell on the stern (azimuth 180).
 
-<img src="https://github.com/oceanmapping/community/blob/main/EM124%20RX%20noise%20vs%20azimuth%20example%20small.png" height="600">
-
-<img src="https://github.com/oceanmapping/community/blob/main/BIST%20plotter%20RX%20Noise%20vs%20Azimuth%20directions.PNG" height="600">
+<img src="https://github.com/oceanmapping/community/blob/main/EM124%20RX%20noise%20vs%20azimuth%20example%20small.png" height="600"> <img src="https://github.com/oceanmapping/community/blob/main/BIST%20plotter%20RX%20Noise%20vs%20Azimuth%20directions.PNG" height="600">
 
 ### RX Noise vs. other parameters
 How to collect and plot RX noise vs. other parameters
