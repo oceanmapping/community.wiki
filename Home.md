@@ -61,7 +61,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 ## Open-source data tools
 1. [HydrOffice](https://www.hydroffice.org/) - a collaborative research-to-operations framework, including Sound Speed Manager and QC Tools
 1. [Ocean Data Tools](https://github.com/OceanDataTools) - tools for data acquisition, management and event logging, including OpenRVDAS, OpenVDM and Sealog
-1. GMRT Tiler - compare processed data to the GMRT grid to identify issues with sound velocity, etc., and ensure suitability for archive
+1. [GMRT](https://www.gmrt.org/about/) Tiler - compare processed data to the GMRT grid to identify issues with sound velocity, etc., and ensure suitability for archive
 1. [MB-SYSTEM](https://www.mbari.org/products/research-software/mb-system/) - open source; commonly used for automated / scripted processing of data from AUVs and other vehicles
 
 ## Best practices
