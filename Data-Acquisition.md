@@ -1,6 +1,6 @@
 How to run a survey!
 
-Add / modify topics as needed.
+Add / modify topics as needed. This page is not going to be a one-size-fits-all SOP--as different platforms have different systems, survey requirements, etc. the following are meant to be a best-practice guide. 
 
 # Planning
 Where do you want to survey?
@@ -25,11 +25,28 @@ Links to data repositories and planning resources
 1. [Mapshaper](https://mapshaper.org/) - quick conversions of line planning file formats
 
 ## Coverage
-Assessing expected coverage and time estimates
+How much coverage do I need? 
+
+Coverage is typically specified in the Cruise/Mission Plan. In deeper water, during exploration operations, 30-50% is common. In the inshore environment, where tides, currents and sound speed are widely variable, more overlap is generally encouraged--for the purpose of making nautical charts, 200% coverage (100% overlap) is required. 
+
+If available, it is helpful to use a table or swath curve from the multibeam manufacturer to estimate how much coverage you should expect in a given depth. If one is not available (some companies hesitate to publish these as there are so many factors that contribute to swath width), then you may build one with your own data for future reference. This will allow you to see the expected swath for a given depth, pick an overlap percentage and then calculate the recommended line spacing. 
+
+![Example Swath Coverage](https://github.com/oceanmapping/community/blob/main/Example%20swath%20coverage.png)
+
+Once you have compiled data for your system on your platform, you can create a handy visual diagram for reference by all mappers.
+
+[Insert Charlie's sweet Okeanos coverage graphic]
 
 # Acquisition
 ## Sound speed
 See the [Sound Speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) page for all the nerdy details! 
+
+It is imperative to collect sound velocity while conducting a survey. There are several different tools, many of which are described on the [Sound Speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) page. 
+1. While offshore, working in the deep ocean, 4 profiles per day are common. XBTs and UCTDs are helpful because you can conduct a profile while underway, not having to stop mapping. 
+1. While inshore, you may need significantly more--which is why moving vessel profilers are common on hydrographic survey ships/launches. They do not require the vessel to stop. 
+1. While working offshore, but in a dynamic environment (e.g Columbia River, Chesapeake Bay, Gulf Stream), you may need to conduct profiles as much as once per hour or two. 
+
+It is important to monitor the data as it is coming in--the Kongsberg SIS software allows the user to see when there is "too great" a difference between the probe and the recent profile, which is very helpful to signal that a new cast is needed. It is also important to examine the data as it is being collected (where practicable!) to ensure that there are no significant velocity artifacts. By collecting lots of profiles, you then have the option to select different profiles (e.g. nearest in time or distance) in post-processing, according to whichever profile reduces artifacts the most. 
 
 ## Runtime parameters
 Recommended settings for typical surveys
