@@ -49,15 +49,31 @@ It is imperative to collect sound velocity while conducting a survey. There are 
 It is important to monitor the data as it is coming in--the Kongsberg SIS software allows the user to see when there is "too great" a difference between the probe and the recent profile, which is very helpful to signal that a new cast is needed. It is also important to examine the data as it is being collected (where practicable!) to ensure that there are no significant velocity artifacts. By collecting lots of profiles, you then have the option to select different profiles (e.g. nearest in time or distance) in post-processing, according to whichever profile reduces artifacts the most. 
 
 ## Runtime parameters
-Recommended settings for typical surveys
+Recommended settings for typical surveys will depend on the systems that are being run. It is generally recommended to start with a 'baseline' or 'automatic' setup for the particular system, then dial it in according to the depth, weather conditions, substrate, etc. 
 
 ## Watchstanding
-Duties, checklists, things for watchstanders to... watch...
+Number ONE is to WATCH the acquisition of data. Do not try to do too many things at once! It is highly recommended to have two separate people (when feasible) for acquisition and processing. If you get distracted, you can easily leave holidays in the data, miss logging cues, or completing regular system checks. The number one most important thing is to collect high quality data--processing always comes second. 
+
+It is important to either log your settings periodically, or provide a review of the settings during a watch handover. If you change the min/max depth, for example, and the next person doesn't notice, a holiday can be left in the survey which will take additional time to fill in. 
+
+Many vessels have developed watch-standing checklists. This is very helpful to lay out the specific things that need to be checked periodically. This not only helps you remember what to do, but is helpful in training new surveyors. 
+
+It is also helpful to log changes to the acquisition settings, observations in the acquisition screen, SVP casts, etc. Anything that a processor might need to know if they see anything questionable in the data. 
 
 # Processing
 Recommendations for minimum required processing effort underway to ensure data quality
 
 See the [Data Processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) page for further details on processing practices. 
+
+In general, you want to do enough processing to verify that what you are seeing in acquisition is reflected in processing. Some examples include:
+1. No holidays 
+1. No gaps between lines
+1. Sound velocity alignment
+1. No major navigation/motion issues
+1. Data density is as expected
+1. No major or concerning outliers (which may be related to acquisition settings such as filters)
+
+Some vessels will perform other operations and require products to select locations for deploying other equipment. See the [Data Processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) page for suggestions. 
 
 ## Metadata
 Data is only as good as it is described. It is recommended to provide an Acquisition or Cruise Report with each survey that details information about the mission, what was completed, what was discovered or achieved. 
