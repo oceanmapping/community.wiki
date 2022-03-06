@@ -1,7 +1,7 @@
 # Welcome
 The **Ocean Mapping Community Wiki** is a public resource that will serve students, technicians, and scientists on ships all over the globe - and benefit from their contributions. It is intended to augment other platforms for sharing best practices across the ocean science community.
 
-To ensure the accuracy and utility of content, the [Admins](#Admins) encourage community members with relevant experience and expertise to become [Contributors](#Contributors).
+To ensure the accuracy and utility of content, contributors must be first verified by the [Admins](#Admins) prior to adding content. We encourage community members with relevant experience and expertise to become [Contributors](#Contributors). The [Admins](#Admins) will also monitor new content for accuracy.
 
 # Contribution Guidelines
 The [Contribution Guidelines](https://github.com/oceanmapping/community/blob/main/contributing.md) provide details on how to add and edit content.
