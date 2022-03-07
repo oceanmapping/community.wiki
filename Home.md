@@ -7,7 +7,6 @@ This platform is for sharing your helpful resources, practices, and 'lessons lea
 # Contributing
 We hope you'll [add your expertise](https://github.com/oceanmapping/community/wiki/Contributing) to the conversation and [provide feedback](#contact-us).
 
-## Contribution Guidelines
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing to this knowledge base and how we are moderating the site content.
 
 # Multibeam topics
