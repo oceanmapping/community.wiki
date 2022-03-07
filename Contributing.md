@@ -14,7 +14,7 @@ The topics below are high priority for development; some may have placeholders o
 Sections can start small and snowball, so reach out if you'd like to contribute!
 
 1. Recommendations for [backscatter processing](https://github.com/oceanmapping/community/wiki/Backscatter-Processing): tips, tricks, workflows, processing guides...
-1. [Multibeam data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - what's on your mind?
+1. [Bathymetry processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - what's on your mind?
     1. Guidelines for gridding approaches / expectations for data quality
     1. When to worry about IHO compliance / relevance
     1. Approaches for 'fixing' 'bad data'
