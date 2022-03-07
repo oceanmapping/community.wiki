@@ -8,6 +8,30 @@ The [Contribution Guidelines](https://github.com/oceanmapping/community/blob/mai
 
 [These sections may be restored as wiki articles, pending discussion / user feedback!] 
 
+# Wish list
+The topics below are high priority for development; some may have placeholders or suggestions for content.
+
+Sections can start small and snowball, so reach out if you'd like to contribute!
+
+1. Recommendations for [backscatter processing](https://github.com/oceanmapping/community/wiki/Backscatter-Processing): tips, tricks, workflows, processing guides...
+1. [Multibeam data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - what's on your mind?
+    1. Guidelines for gridding approaches / expectations for data quality
+    1. When to worry about IHO compliance / relevance
+    1. Approaches for 'fixing' 'bad data'
+1. Expanding the GitHub Issues base with [troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting) examples from more users
+1. [Multibeam data acquisition](https://github.com/oceanmapping/community/wiki/Data-Acquisition) recommendations
+    1. Synchronization - when is it needed?
+        1. Grid chart of system combinations, color-coded by interference (present / not present / uncertain)
+1. [Water column mapping](https://github.com/oceanmapping/community/wiki/Water-Column-Mapping) resources
+    1. Target strength (sphere) calibration guides
+        1. When, why, and how to do these?
+        1. Table of spheres required for each frequency range
+1. Amazing data examples!
+    1. Every page --> highlight exciting data examples / new and unexpected uses for mapping systems
+1. Recommendations on how to improve the wiki workflow
+    1. What are the roadblocks to accessing / requesting / contributing helpful information?
+1. GitHub experts - reach out with recommendations on how to better use this space!
+
 # Users
 ## Admins
 Please contact us at [omcadmin@ccom.unh.edu](mailto:omcadmin@ccom.unh.edu) to provide feedback or become a contributor.
