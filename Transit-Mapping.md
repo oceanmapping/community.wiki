@@ -10,6 +10,7 @@ There are several reasons to collect transit mapping data:
 1. Contribute to the global grids, especially in areas without modern multibeam data
 1. Verify sonar performance through [opportunistic testing](https://github.com/oceanmapping/community/wiki/Assessment-Tools) with minimal impact on science mission scheduling
 1. Build experience with a vessel's specific mapping systems (and their effects on each other) in a low-risk environment
+1. Opportunistically document changes in seafloor that may have occured
 
 Typical constraints during transits include:
 1. limited availability (or over-scheduling) of marine technicians and experienced multibeam operators
@@ -24,9 +25,11 @@ For broader data searches, see [Finding existing data](https://github.com/oceanm
 [NEEDS ATTN]
 For streamlined compilations for the presence or absence of modern multibeam data, consider the following resources:
 1. [GEBCO data products](https://www.gebco.net/data_and_products/)
+2. [GMRT mask coverage](https://www.gmrt.org/)
 
 
 # Route planning
+## GeoMapApp
 ## GEBCO 
 ## Gap Filler
 
@@ -40,7 +43,7 @@ Optimizing sonar settings when round-the-clock watchstanding is not possible
 Avoiding the most common pitfalls of transit mapping
 
 ## Sound speed
-Setting expectations for acquiring sound speed profiles when needed and relying on atlas data when necessary
+Setting expectations for acquiring sound speed profiles when needed and relying on atlas data when necessary. Sound speed corrections can be performed in post-processing and concerns about inadequate monitoring of sound speed during acquisition should not deter opportunistic mapping opportunities during transits.
 
 Considering the relatively low cost and high impact of sound speed profiles on data quality
 
