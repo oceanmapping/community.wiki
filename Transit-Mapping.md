@@ -1,6 +1,8 @@
 # Overview
 Vessels in transit routinely cross unmapped (or poorly mapped) regions of the planet.  Transits offer important opportunities to **map the gaps** and verify sonar performance prior to science missions.
 
+Whenever possible, it is helpful to run the mapping systems and collect data for these purposes.  Details of the processing and archiving can be addressed after acquisition, if they have not been considered yet, but none of this is possible without the raw data!
+
 This section provides resources for collecting high-quality transit mapping data with limited personnel or experience on board.
 
 # Purposes
