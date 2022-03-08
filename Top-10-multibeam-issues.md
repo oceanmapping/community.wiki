@@ -1,4 +1,4 @@
-The MAC, technicians, and colleagues tend to encounter several common factors that limit data quality across a wide variety of platforms.
+The MAC, technicians, and colleagues encounter several common factors that limit data quality across a wide variety of platforms.
 
 <img src="https://github.com/oceanmapping/community/blob/main/this%20is%20why%20we%20cant%20have%20nice%20pings.PNG" width="50%" height="50%">
 
