@@ -30,7 +30,6 @@ Resources for other systems, from the surface through the sediments.
 
 ## Mapping basics
 1. [Seafloor Mapping Glossary](https://nautiluslive.org/blog/2018/08/10/read-rainbow-seafloor-mapping-glossary) - helpful terms and examples
-1. [Seabed2030](https://seabed2030.org/) - a global effort to map the seafloor in high resolution
 
 ## ADCP resources
 1. [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
