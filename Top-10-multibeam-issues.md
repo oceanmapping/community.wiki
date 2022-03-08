@@ -48,13 +48,15 @@ Here are a few examples of issues that severely impacted data quality and took a
 1. Array orientation in sensor setup (incorrect rotation)
     1. Some systems allow 180-deg rotations of the arrays to fit various configurations
     1. Incorrect 'rotation' in the sensor configuration (i.e., array heading) can be applied at the flick of a toggle button
-    1. Incorrect 'rotation' of either array can lead to fundamental mismatches between the pulse forms transmitted at ping time and expected during RX
-    1. The net results are wildly inaccurate soundings (or no bottom detections); often less severe with CW sectors and extremely severe where FM is used
+    1. Incorrect 'rotation' of either array can lead to fundamental mismatches between the pulse forms transmitted at ping time and expected during the RX cycle
+    1. The net results are wildly inaccurate soundings (or no bottom detections at all)
+    1. These symptoms are often less severe with CW sectors and extremely severe where FM is used (a telltale sign of incorrect array rotation!)
     1. Array installations must be documented with pictures showing the cable orientations (and module numbers) to confirm setup in the software
 
 1. Array module order (cabling out of sequence)
     1. Some arrays are made of multiple modules which must be installed in a particular order
-    1. Cabling the modules out of order leads to fundamental beamforming errors (TX, RX, or both!)
+    1. Installing or cabling the modules out of order leads to fundamental beamforming errors (TX, RX, or both!)
     1. When TX modules are cabled out of order, there is a risk of the radiated TX beampattern deviating severely from the intended shape and amplitude
-    1. The net results are poor bottom detection, scattered distributions of soundings, and mistracking (especially on slopes)
+    1. The net results are poor bottom detection, scattered distributions of soundings, and mistracking
+    1. Mistracking is sometimes more clearly evident on slopes, where TX sidelobes ahead or behind the main lobe are providing stronger returns
 
