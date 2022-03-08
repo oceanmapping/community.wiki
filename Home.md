@@ -64,7 +64,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 
 ## Best practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
-1. [GEBCO Manual](https://www.gebco.net/data_and_products/gebco_cook_book/)
+1. [IHO-IO GEBCO Cookbook](https://www.gebco.net/data_and_products/gebco_cook_book/)
 1. [NOAA OER Deepwater Exploration Mapping](https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) - reference for NOAA OER mapping operations on the NOAA Ship *Okeanos Explorer*
 
 ## Helpful presentations and papers
