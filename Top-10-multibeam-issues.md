@@ -11,6 +11,7 @@ In no particular order, here are ten common complications to consider when plann
     1. See [Sound Speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) and [SmartMap](https://www.hydroffice.org/smartmap/)
 1. **Higher noise levels** due to biofouling on the arrays and hull
     1. Run pre- and post-shipyard [RX Noise tests](https://github.com/oceanmapping/community/wiki/Assessment-Tools#rx-noise-level) to examine this
+    1. For Kongsberg systems, see the [Transducer Cleaning, Fairing, and Painting Procedure](https://github.com/oceanmapping/community/blob/main/Transducer%20Cleaning%2C%20Fairing%20and%20Painting%20Rev%202.pdf)
 1. **Inappropriate runtime parameters**
     1. The depth gates mean business!
 1.  **Infrequent calibrations**
@@ -30,4 +31,30 @@ In no particular order, here are ten common complications to consider when plann
     1. It takes longer to identify issues when the systems are not operated routinely
     1. When issues do arise, they are under more 'critical' circumstances and become 'emergencies' 
     1. Opportunistic testing and transit mapping helps to maintain operator familiarity and catch problems early
+1. **Outdated software and firmware**
+    1. Over the 10+ year hardware lifespan, manufacturers routinely release software and firmware updates to fix real issues with operation
+    1. While some of these might be simple user interface updates, some address fundamental errors in TX or RX processes
+    1. Keeping systems up to date can improve data quality (e.g., reduce outliers, provide new warnings to users) and protect hardware health (e.g., adjust duty cycles or power limits)
+
+# Uncommon multibeam issues
+Here are a few examples of issues that severely impacted data quality and took a while to sort out, partially because they may are not common problems.
+
+1. Transducer anti-fouling paint (over-application)
+    1. If an array is painted, it **must follow the manufacturer spec**
+    1. Adding mass (paint) to the transducer can drastically change its frequency response
+    1. This reduces TX power and RX sensitivity, while increasing acoustic attenuation
+    1. The net results are **very poor coverage and accuracy** for the incorrectly painted arrays
+
+1. Array orientation in sensor setup (incorrect rotation)
+    1. Some systems allow 180-deg rotations of the arrays to fit various configurations
+    1. Incorrect 'rotation' in the sensor configuration (i.e., array heading) can be applied at the flick of a toggle button
+    1. Incorrect 'rotation' of either array can lead to fundamental mismatches between the pulse forms transmitted at ping time and expected during RX
+    1. The net results are wildly inaccurate soundings (or no bottom detections); often less severe with CW sectors and extremely severe where FM is used
+    1. Array installations must be documented with pictures showing the cable orientations (and module numbers) to confirm setup in the software
+
+1. Array module order (cabling out of sequence)
+    1. Some arrays are made of multiple modules which must be installed in a particular order
+    1. Cabling the modules out of order leads to fundamental beamforming errors (TX, RX, or both!)
+    1. When TX modules are cabled out of order, there is a risk of the radiated TX beampattern deviating severely from the intended shape and amplitude
+    1. The net results are poor bottom detection, scattered distributions of soundings, and mistracking (especially on slopes)
 
