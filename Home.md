@@ -69,11 +69,11 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 
 ## Helpful presentations and papers
 1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
-1. [Rolling Deck to Repository Overview](https://www.unols.org/sites/default/files/202010rvt_ap04.pdf) - Carbotte et al., 2020
-1. [Open Vessel Data Management](https://www.unols.org/sites/default/files/202010rvt_ap06.pdf)
+1. [Rolling Deck to Repository Overview](https://www.unols.org/sites/default/files/202010rvt_ap04.pdf) -  2020 RVTEC
+1. [Open Vessel Data Management](https://www.unols.org/sites/default/files/202010rvt_ap06.pdf) - 2020 RVTEC
 1. [Lessons Learned from a Successful Integration of the EM 304 MKII Variant Multibeam Sonar](https://www.unols.org/sites/default/files/202110RVTap_08.pdf)
 1. [Ocean Exploration in a Data-Rich World](https://github.com/oceanmapping/community/blob/main/Ferrini-Peters_2022NOEF_Whitepaper_2-1-22.pdf) - white paper from 2022 National Ocean Exploration Forum
-1. [Exploring the use of Sound Speed Profiles...](https://github.com/oceanmapping/community/blob/main/Drennon_OSM2022.pdf) - Fixing sound speed problems to make data fit for purpose and exploring water column characteristics
+1. [Exploring the use of Sound Speed Profiles...](https://github.com/oceanmapping/community/blob/main/Drennon_OSM2022.pdf) - 2022 Ocean Sciences
 
 ## Multibeam Advisory Committee
 The NSF-funded [Multibeam Advisory Committee (MAC)](https://mac.unols.org) was established in 2010 to support high-quality multibeam data collection in the U.S. Academic Research Fleet (USARF).  Typical MAC support follows a [prioritized list of steps](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_example_2021.pdf), adapted for each interaction to address the vessel's science needs within the constraints of ship scheduling and working areas.  All reports are publicly available for reference.
