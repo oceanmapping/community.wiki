@@ -6,6 +6,7 @@ Multibeam assessment tools developed by the MAC include:
 1. [BIST Plotter](#bist-plotter)
 1. [File Trimmer](#file-trimmer)
 
+## Distribution
 The standalone Python apps are available through several avenues for different users:
 
 1. **Typical users**: each app is packaged with all libraries and zipped for easy download on [Google Drive](https://drive.google.com/drive/folders/1i6765f_Ga6J33L5kWuED7sVCuwf7q-fR?usp=sharing).
@@ -17,6 +18,7 @@ The standalone Python apps are available through several avenues for different u
 
 1. **Python folks**: source code is available in the [multibeam_tools](https://github.com/MBAdv/multibeam_tools) repository.
 
+## Using the tools
 These tools are intended to give users the same plotting and reporting functions used by the MAC for routine performance testing (e.g., sea acceptance trials and quality assurance testing).  Currently, only Kongsberg data formats are supported.
 
 **Hint: Most of the app features include tooltips; just hover over a button, list, or checkbox to get more information!**
