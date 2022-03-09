@@ -66,6 +66,8 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - repository for ocean science SOPs from around the world
 1. [IHO-IO GEBCO Cookbook](https://www.gebco.net/data_and_products/gebco_cook_book/) - technical reference manual focused on how to build grids
 1. [NOAA OER Deepwater Exploration Mapping](https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) - reference for NOAA OER mapping operations on the NOAA Ship *Okeanos Explorer*
+1. [Australian Multibeam Guidelines 2.0](https://www.gebco.net/data_and_products/gebco_cook_book/) - technical reference manual focused on how to build grids
+
 
 ## Helpful presentations and papers
 1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
