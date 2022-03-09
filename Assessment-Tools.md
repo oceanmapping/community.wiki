@@ -6,7 +6,16 @@ Multibeam assessment tools developed by the MAC include:
 1. [BIST Plotter](#bist-plotter)
 1. [File Trimmer](#file-trimmer)
 
-The tools are available as standalone Python apps on the [multibeam_tools_distribution](https://github.com/MBAdv/multibeam_tools_distribution) repository.
+The standalone Python apps are available through several avenues for different users:
+
+1. **Typical users**: each app is packaged with all libraries and zipped for easy download on [Google Drive](https://drive.google.com/drive/folders/1i6765f_Ga6J33L5kWuED7sVCuwf7q-fR?usp=sharing).
+    1. Just download, unzip, and run the .exe (similar to Sound Speed Manager).
+    1. The zipped packages are not available through GitHub due to file size limits.
+
+1. **GitHub users**: apps and libraries are packaged in the [multibeam_tools_distribution](https://github.com/MBAdv/multibeam_tools_distribution) repository.
+    1. Due to GitHub's file size limits, these are not zipped and may be more cumbersome to download for normal use.
+
+1. **Python folks**: source code is available in the [multibeam_tools](https://github.com/MBAdv/multibeam_tools) repository.
 
 These tools are intended to give users the same plotting and reporting functions used by the MAC for routine performance testing (e.g., sea acceptance trials and quality assurance testing).  Currently, only Kongsberg data formats are supported.
 
@@ -14,7 +23,6 @@ These tools are intended to give users the same plotting and reporting functions
 
 Instructions for data acquisition and processing are presented in the following sections.  Suggestions are welcome for improving the workflow in each application.
 
-The source code is available on the [multibeam_tools](https://github.com/MBAdv/multibeam_tools) repository.
 
 # Swath Coverage Plotter
 The swath coverage plotter extracts the outermost soundings (flagged 'valid') and plots these with a variety of filtering and plotting options.  Currently only .all and .kmall are supported.
