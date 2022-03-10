@@ -32,6 +32,15 @@ Sections can start small and snowball, so reach out if you'd like to contribute!
     1. What are the roadblocks to accessing / requesting / contributing helpful information?
 1. GitHub experts - reach out with recommendations on how to better use this space!
 
+# Support
+Helpful resources from GitHub and others:
+1. [Writing on GitHub](https://docs.github.com/en/github/writing-on-github)
+1. [Using wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis)
+1. [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+1. Using [GitHub Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/quickstart) for [troubleshooting](https://github.com/oceanmapping/community/wiki/Troubleshooting)
+1. [Resizing images](https://gist.github.com/MichaelPolla/a65ac84286ab523603e64549f9850223) in articles
+1. Add other resources you like!
+
 # Users
 ## Admins
 Please contact us at [omcadmin@ccom.unh.edu](mailto:omcadmin@ccom.unh.edu) to provide feedback or become a contributor.
