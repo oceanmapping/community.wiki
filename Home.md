@@ -78,6 +78,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [Ocean Exploration in a Data-Rich World](https://github.com/oceanmapping/community/blob/main/Ferrini-Peters_2022NOEF_Whitepaper_2-1-22.pdf) - white paper from 2022 National Ocean Exploration Forum
 1. [Exploring the use of Sound Speed Profiles...](https://github.com/oceanmapping/community/blob/main/Drennon_OSM2022.pdf) - 2022 Ocean Sciences
 1. [Calibration of Acoustic Instruments](https://repository.oceanbestpractices.org/handle/11329/626) - Summarizes fundamental sonar theory and details calibration methods.
+1. [Multibeam Sonar Theory of Operation](https://www3.mbari.org/data/mbsystem/sonarfunction/SeaBeamMultibeamTheoryOperation.pdf) - a clear overview of sonar concepts (multibeam and sidescan)
 
 ## Multibeam Advisory Committee
 The NSF-funded [Multibeam Advisory Committee (MAC)](https://mac.unols.org) was established in 2010 to support high-quality multibeam data collection in the U.S. Academic Research Fleet (USARF).  Typical MAC support follows a [prioritized list of steps](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_example_2021.pdf), adapted for each interaction to address the vessel's science needs within the constraints of ship scheduling and working areas.  All reports are publicly available for reference.
