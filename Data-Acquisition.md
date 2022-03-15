@@ -12,17 +12,17 @@ Links to data repositories and planning resources
 1. [GEBCO](https://download.gebco.net/) - download grids with or without satellite altimetry mask
 1. [Seabed2030](https://seabed2030.org/) - a global effort to map the seafloor in high resolution
 1. [IHO Data Centre for Digital Bathymetry](https://www.ncei.noaa.gov/maps/iho_dcdb/) - find out where industry and other non-public data exists
-1. [NCEI Bathymetry Viewer](https://www.ncei.noaa.gov/maps/bathymetry/) - most of the data in this mosaic is not processed--user beware
-1. [EMODnet Bathymetry](https://www.emodnet-bathymetry.eu/data-products) - data for the European region; can also find out where non-public data exists and make inquiries for access
-1. [SCUFN](https://www.gebco.net/about_us/committees_and_groups/scufn/) - how to determine if a feature has already been named, or to submit a name for a new seafloor feature!
+1. [NCEI Bathymetry Viewer](https://www.ncei.noaa.gov/maps/bathymetry/) - most of the data in this mosaic is not processed - user beware
+1. [EMODnet Bathymetry](https://www.emodnet-bathymetry.eu/data-products) - European data; can also find out where non-public data exists and request access
+1. [SCUFN](https://www.gebco.net/about_us/committees_and_groups/scufn/) - find a seafloor feature name, or submit a name for a new seafloor feature!
 
 ## Planning tools
 1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels)
-1. [GMRT Map Tool](https://www.gmrt.org/GMRTMapTool/) - helpful for locating/downloading background data for planning maps, Fledermaus visualizations, etc. 
+1. [GMRT Map Tool](https://www.gmrt.org/GMRTMapTool/) - select subsets of GMRT data for download in a variety of formats 
 1. [SmartMap](https://www.hydroffice.org/smartmap/) - sound speed forecasting and line planning web service  
-1. [Coordinate Systems](https://epsg.io/) - find the espg code for a given coordinate system (useful for QPS, ESRI, etc.) 
+1. [Coordinate Systems](https://epsg.io/) - find the EPSG code for a given coordinate system (useful for QPS, ESRI, etc.) 
 1. [Coordinate Conversion](http://rcn.montana.edu/resources/converter.aspx) - handy for converting between geographic and UTM for single points
-1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - a library of web map applications for background data products, also available to integrate with ESRI Arc Pro/Online
+1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - web map apps for CCOM-related data products; also available to integrate with ESRI Arc Pro/Online
 1. [Mapshaper](https://mapshaper.org/) - quick conversions of line planning file formats
 
 ## Coverage
