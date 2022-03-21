@@ -1,6 +1,8 @@
 # Overview
 [IN DEVELOPMENT]
 
+[Patch Test Overview](https://oceanexplorer.noaa.gov/okeanos/explorations/ex1301/patchtest-poster.pdf)
+
 Geometric calibration (patch testing) is a process of identifying and correcting residual (small) biases in the swath data. This is performed only after all sensor offsets have been surveyed and configured to manufacturers' standards.  [A full review of system geometry and sensor configurations](https://github.com/oceanmapping/community/wiki/Dimensional-control) **must be completed** before patch testing.
 
 It is important to consider [what it is that we are really aligning](http://www.omg.unb.ca/omg/papers/Lect_23_paper_ushc03.pdf) through this process.  Assuming all linear offsets are correct, the process help to identify position latency and the net effects of angular biases that exist between the navigation/attitude system and the echosounder (as observed in the swath data).  It does not account for attitude latency.  There are different approaches for how to attribute these results, which may depend on the sensor manufacturer's expectations for how these are applied.
