@@ -1,5 +1,5 @@
 # Overview
-Data quality depends directly on correct configuration of linear and angular offsets between mapping sensors.
+Data quality depends directly on correct configuration of the linear and angular offsets between mapping sensors.
 
 These offsets are typically determined through a professional survey of the vessel and sensors.  At a minimum, this survey includes an [origin](#origin), locations and angles (meeting manufacturer [accuracy requirements](#survey-accuracy) for [reference points](#reference-points) on the TX and RX arrays, motion sensor(s), and GNSS antennas in a unified reference frame aligned with the vessel.  The results are carefully documented in a [survey report](#survey-reports) for error-free interpretation during software setup.
 
