@@ -80,6 +80,19 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [Calibration of Acoustic Instruments](https://repository.oceanbestpractices.org/handle/11329/626) - Summarizes fundamental sonar theory and details calibration methods.
 1. [Multibeam Sonar Theory of Operation](https://www3.mbari.org/data/mbsystem/sonarfunction/SeaBeamMultibeamTheoryOperation.pdf) - a clear overview of sonar concepts (multibeam and sidescan)
 
+## Why map the ocean?
+Most of this wiki focuses on _how_ to map the watery [71% of our planet](https://www.nationalgeographic.org/encyclopedia/ocean/).  Here are a few examples of _why_.
+
+Beyond the critical role of [safety of navigation](https://oceanservice.noaa.gov/navigation/marinenav/), ocean mapping is important for a wide array of reasons:
+
+1. confirming [plate tectonics](https://marietharp.ldeo.columbia.edu/about-marie-tharp) and [ancient oceans](https://blogs.egu.eu/geolog/2017/09/14/mapping-ancient-oceans/)
+1. understanding [ocean circulation and climate](https://www.science.org/content/article/undersea-mountains-stir-currents-critical-earth-s-climate)
+1. studying [historic tsunamis and present risks](https://www.usgs.gov/centers/pcmsc/could-it-happen-here)
+1. managing [fisheries and food sources](https://oceanwealth.org/ecosystem-services/fisheries/)
+1. tracking [sources of greenhouse gases](https://www.csmonitor.com/Science/2015/1017/Climate-change-Why-methane-gas-is-leaking-from-the-ocean-floor)
+1. routing [global submarine cables](https://www.submarinecablemap.com/)
+1. catching up to maps of [our moon](https://www.google.com/moon/) and [Mars](https://www.google.com/mars/)
+
 ## Multibeam Advisory Committee
 The NSF-funded [Multibeam Advisory Committee (MAC)](https://mac.unols.org) was established in 2010 to support high-quality multibeam data collection in the U.S. Academic Research Fleet (USARF).  Typical MAC support follows a [prioritized list of steps](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_example_2021.pdf), adapted for each interaction to address the vessel's science needs within the constraints of ship scheduling and working areas.  All reports are publicly available for reference.
 
