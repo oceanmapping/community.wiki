@@ -70,6 +70,36 @@ EM and SIS topics
 ### Missing RX sectors / RX card reseating
 
 ## SIS software
+### BIST Failures
+Ideally, Built-In Self-Tests (BISTs) are run prior to data collection and throughout a mapping mission to ensure full functionality.  BIST failures often point to real complications of the mapping system and deserve immediate attention prior to data collection.
+
+However, some tests are known to fail reliably under particular conditions (and should be repeated under the 'right' conditions).  Some tests report 'failures' only because they are not yet fully supported in SIS (and can be safely ignored until future versions).
+
+Common causes of BIST failures are noted in the table below for SIS 4 and SIS 5.  (Tests marked 'NA' are not available in that SIS version.)
+
+| BIST Failure       | SIS 4         | SIS 5         |
+|--------------------|---------------|---------------|
+| BSP Test           |               | NA            |
+| TX36 Test          |               | NA            |
+| RX32 Test          |               | NA            |
+| TRU Power Test     |               | NA            |
+| TX Power Test      |               | NA            |
+| RX32-BSP Link      |               | NA            |
+| RX Channels        |               |               |
+| TX Channels        | Shallow water | Shallow water |
+| RX Noise Level     | Shallow water | Shallow water |
+| RX Noise Spectrum  | Shallow water | Shallow water |
+| CPU Test           |               |               |
+| Software Date/Ver. | Need restart after update | Need restart after update |
+| System Information |               |               |
+| RX-CBMF Link       | NA            | Failed ethernet cable |
+| CBMF-CPU Link      | NA            |               |
+| RX Unit Test       | NA            |               |
+| TX Unit Test       | NA            |               |
+| CBMF Test          | NA            |               |
+| CPU Test           | NA            |               |
+
+
 ### Gridding engine crashes
 
 ## Swath artifacts
