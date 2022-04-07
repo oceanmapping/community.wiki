@@ -77,29 +77,31 @@ However, some tests are known to fail reliably under particular conditions (and 
 
 Common causes of BIST failures are noted in the table below for SIS 4 and SIS 5.  These represent failures (and remedies) from actual field experience and provide some context for troubleshooting with Kongsberg, as warranted. (Tests marked 'NA' are not available in that SIS version.)
 
-| BIST Failure       | SIS 4                     | SIS 5                     |
-|--------------------|:-------------------------:|:-------------------------:|
-| BSP Test           |                           | *NA*                      |
-| TX36 Test          |                           | *NA*                      |
-| RX32 Test          |                           | *NA*                      |
-| TRU Power Test     |                           | *NA*                      |
-| TX Power Test      |                           | *NA*                      |
-| RX32-BSP Link      |                           | *NA*                      |
-| RX Channels        |                           |                           |
-| TX Channels        | Shallow water<sup>1</sup> | Shallow water<sup>1</sup> |
-| RX Noise Level     | Shallow water<sup>1</sup> | Shallow water<sup>1</sup> |
-| RX Noise Spectrum  | Shallow water<sup>1</sup> | Shallow water<sup>1</sup> |
-| CPU Test           |                           |                           |
-| Software Date/Ver. | Need restart after update | Need restart after update |
-| System Information |                           |                           |
-| RX-CBMF Link       | *NA*                      | Failed ethernet cable     |
-| CBMF-CPU Link      | *NA*                      |                           |
-| RX Unit Test       | *NA*                      |                           |
-| TX Unit Test       | *NA*                      |                           |
-| CBMF Test          | *NA*                      |                           |
-| CPU Test           | *NA*                      |                           |
+| BIST Failure           | SIS 4                     | SIS 5                     |
+|------------------------|:-------------------------:|:-------------------------:|
+| BSP Test               |                           | *NA*                      |
+| TX36 Test              |                           | *NA*                      |
+| RX32 Test              |                           | *NA*                      |
+| TRU Power Test         |                           | *NA*                      |
+| TX Power Test          |                           | *NA*                      |
+| RX32-BSP Link          |                           | *NA*                      |
+| RX Channels            |                           |                           |
+| TX Channels            | Shallow water<sup>1</sup> | Shallow water<sup>1</sup> |
+| RX Noise Level         | Shallow water<sup>1</sup> | Shallow water<sup>1</sup> |
+| RX Noise Spectrum      | Shallow water<sup>1</sup> | Shallow water<sup>1</sup> |
+| CPU Test               |                           |                           |
+| Software Date/Ver.     | Need restart after update | Need restart after update |
+| System Information     |                           |                           |
+| RX-CBMF Link           | *NA*                      | Failed ethernet cable     |
+| RX-CPU Link            | *NA*                      | May not be supported<sup>2</sup>|
+| CBMF-CPU Link          | *NA*                      |                           |
+| RX Unit Test           | *NA*                      |                           |
+| TX Unit Test           | *NA*                      |                           |
+| CBMF Test              | *NA*                      |                           |
+| CPU Test               | *NA*                      |                           |
 
 1. Systems that pass these tests in deep water (e.g., <200 m) have sometimes been observed to fail in shallow water (e.g., dockside in <50 m).  Anecdotally, this has been the case for lower-frequency systems (EM12X, EM30X). For noise-related tests, failure may be related to reverberation in shallow water and/or additional noise sources in (typically shallow) harbors during pre-departure / post-arrival testing.
+1. Not supported on EM712 running SIS 5.6; possibly not supported on other model / SIS combinations
 
 ### Gridding engine crashes
 
