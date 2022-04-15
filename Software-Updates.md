@@ -16,17 +16,12 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## CARIS
 ## Edgetech
 ## iXBlue
-## R2Sonic
 ## Kongsberg
 ## NORBIT
 ## QPS
-## Reson
 ## R2Sonic
+## Reson
 ## Seabird
 ## Seapath
 ## Sippican
 ## Turo
-
-
-
-
