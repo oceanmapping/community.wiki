@@ -1,0 +1,26 @@
+It is good practice to keep software and firmware updated as manufacturers release new versions.  These updates can help your mapping program to avoid problems that other users have faced.  When problems do arise, technical support will typically suggest updating to the latest versions, anyway, before troubleshooting can begin in earnest.
+
+# Resources
+This section highlights resources for updating software/firmware on common mapping systems, ancillary equipment, and processing packages (organized by manufacturer or trade name).
+
+**This page is not intended to replace or duplicate manufacturer guidance.**
+
+## Applanix
+## CARIS
+## Edgetech
+## iXBlue
+## Reson (Teledyne)
+## R2Sonic
+## Kongsberg
+## NORBIT
+## QPS
+## Reson
+## R2Sonic
+## Seabird
+## Seapath
+## Sippican
+## Turo
+
+
+
+
