@@ -20,8 +20,10 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## NORBIT
 ## QPS
 ## R2Sonic
+## RDI
 ## Reson
 ## Seabird
 ## Seapath
+## Simrad
 ## Sippican
 ## Turo
