@@ -10,6 +10,9 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 **This page is not intended to replace or duplicate manufacturer guidance.**
 
 ## Applanix
+1. [General Support](https://www.applanix.com/contact.htm#support)
+1. [Product EOL Tables](https://www.applanix.com/support/eol-tables.htm)
+
 ## CARIS
 ## Edgetech
 ## iXBlue
