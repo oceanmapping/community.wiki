@@ -16,7 +16,6 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## CARIS
 ## Edgetech
 ## iXBlue
-## Reson (Teledyne)
 ## R2Sonic
 ## Kongsberg
 ## NORBIT
