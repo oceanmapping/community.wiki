@@ -21,6 +21,7 @@ This list is **under development**; suggestions are welcome!
 
 1. [Dimensional control](https://github.com/oceanmapping/community/wiki/Dimensional-control) - sensor offsets and survey info required for system performance
 1. [Calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) - resources for calibrating multibeam sonars
+1. SAT/QAT approaches - sea acceptance trials (SAT) and quality assurance testing (QAT) 
 1. [Sound speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) - recommendations for incorporating sound speed into survey operations
 1. [Data acquisition](https://github.com/oceanmapping/community/wiki/Data-Acquisition) - key requirements and recommendations during acquisition
 1. [Data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - available software and resources for processing
@@ -42,9 +43,7 @@ Resources for other systems, from the surface through the sediments.
 
 ## Midwater mapping
 See the [Water Column Mapping](https://github.com/oceanmapping/community/wiki/Water-Column-Mapping) page for more information.
-1. [Calibration of Acoustic Instruments](https://repository.oceanbestpractices.org/handle/11329/626) - Detailed information for how to perform sphere calibrations.
-
-Quick links:
+1. [Calibration of Acoustic Instruments](https://repository.oceanbestpractices.org/handle/11329/626) - how to perform TS sphere calibrations
 1. [What is Water Column Data?](https://storymaps.arcgis.com/stories/e245977def474bdba60952f30576908f) - NOAA overview and outreach
 1. [Water Column Sonar Data Viewer](https://www.ngdc.noaa.gov/maps/water_column_sonar/index.html) - find publicly available water column data
 1. [Water Column Mapping](http://ccom.unh.edu/theme/water-column-mapping) - UNH overview
