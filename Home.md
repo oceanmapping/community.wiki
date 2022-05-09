@@ -21,7 +21,7 @@ This list is **under development**; suggestions are welcome!
 
 1. [Dimensional control](https://github.com/oceanmapping/community/wiki/Dimensional-control) - sensor offsets and survey info required for system performance
 1. [Calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) - resources for calibrating multibeam sonars
-1. SAT/QAT approaches - sea acceptance trials (SAT) and quality assurance testing (QAT) 
+1. [SAT/QAT approaches](https://github.com/oceanmapping/community/wiki/Sea-Acceptance-Testing) - sea acceptance trials (SAT) and quality assurance testing (QAT) 
 1. [Sound speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) - recommendations for incorporating sound speed into survey operations
 1. [Data acquisition](https://github.com/oceanmapping/community/wiki/Data-Acquisition) - key requirements and recommendations during acquisition
 1. [Data processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - available software and resources for processing
