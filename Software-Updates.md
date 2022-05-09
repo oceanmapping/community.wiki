@@ -16,7 +16,16 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## CARIS
 ## Edgetech
 ## iXBlue
+
 ## Kongsberg
+1. [Documents and Downloads](https://www.kongsberg.com/maritime/support/document-and-downloads/software-downloads/)
+    1. EM and SIS software are under Restricted Downloads and require login with email address and HASP ID 
+
+Customer support:
+1. [Kongsberg Maritime - General](https://www.kongsberg.com/maritime/support/) - Search topics and find contact information
+1. [KM-Support App (iPhone/Android)](https://www.kongsberg.com/maritime/support/km-support-app/) - Quickly connect to support engineers
+1. [US - Kongsberg Underwater Technology, LLC](https://www.kongsberg.com/maritime/contact/our-offices/united-states-seattle-underwater-llc/) - US sales and support based in Lynnwood, WA
+
 ## NORBIT
 ## QPS
 ## R2Sonic
@@ -25,5 +34,8 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## Seabird
 ## Seapath
 ## Simrad
+1. [Current EK80 software and release notes](https://www.kongsberg.com/maritime/products/ocean-science/ocean-science/es_scientific/ek80/ek80sw/)
+    1. Download links are handled through your Simrad representative or Simrad Dealer Club
+
 ## Sippican
 ## Turo
