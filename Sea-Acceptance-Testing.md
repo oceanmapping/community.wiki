@@ -15,7 +15,7 @@ The procedures vary by system, but generally include many of the separate test t
 # Quality Assurance Testing
 After the SAT is completed, the testing process can be repeated with routine Quality Assurance Testing (QAT) to verify performance (and more rapidly fix problems) throughout the service life of the mapping system.
 
-Many ships conduct QATs at least once per year (e.g., at the start of the field season) to ensure full expected performance before data collection.  Likewise, many contracts or science missions request or require some form of testing (e.g., patch test) beforehand to meet expectation.
+Many ships conduct QATs at least once per year (e.g., at the start of the field season) to ensure full expected performance before data collection.  Likewise, many contracts or science missions request or require some form of testing (e.g., patch test) beforehand to meet expectations.
 
 Whereas SATs are typically planned immediately upon delivery of the new system, QATs can be planned opportunistically over the course of a season to take advantage of transits and 'proven' test sites near the vessel's science mission working areas.
 
