@@ -1,13 +1,21 @@
 # Overview
 [IN DEVELOPMENT]
 
-[Patch Test Overview](https://oceanexplorer.noaa.gov/okeanos/explorations/ex1301/patchtest-poster.pdf)
+Geometric calibration ([patch testing](https://oceanexplorer.noaa.gov/okeanos/explorations/ex1301/patchtest-poster.pdf)) is a process of identifying and correcting residual (small) biases in the swath data. This is performed only after all sensor offsets have been installed, surveyed, and configured to manufacturers' standards, including antenna calibration for the navigation system.
 
-Geometric calibration (patch testing) is a process of identifying and correcting residual (small) biases in the swath data. This is performed only after all sensor offsets have been surveyed and configured to manufacturers' standards.  [A full review of system geometry and sensor configurations](https://github.com/oceanmapping/community/wiki/Dimensional-control) **must be completed** before patch testing.
+# Pre-Patch Test
+Several steps **must be completed** before patch testing:
 
+1. [A full review of system geometry and sensor configurations](https://github.com/oceanmapping/community/wiki/Dimensional-control)
+
+1. Calibration of the navigation system's GNSS antenna baseline
+    1. [Applanix POS MV GAMS procedure](https://github.com/oceanmapping/community/blob/main/POS%20MV_GAMS%20instructions.pdf) (at sea; 10-60 minutes) 
+    1. Seapath GNSS Calibration Wizard (dockside; 2 hrs; see manual)
+
+# Scope
 It is important to consider [what it is that we are really aligning](http://www.omg.unb.ca/omg/papers/Lect_23_paper_ushc03.pdf) through this process.  Assuming all linear offsets are correct, the process help to identify position latency and the net effects of angular biases that exist between the navigation/attitude system and the echosounder (as observed in the swath data).  It does not account for attitude latency.  There are different approaches for how to attribute these results, which may depend on the sensor manufacturer's expectations for how these are applied.
 
-Even with highly accurate offset surveys, patch tests typically reveal small (~0.1-0.5 deg) angular biases.  However, the process may reveal larger issues (e.g., latency or linear offset errors) which must be addressed before a meaningful calibration can be completed.  Patch test results larger than 1 degree strongly indicate the need for a review of system geometry and configurations, and possibly the need for a more accurate sensor offset survey.
+Even with highly accurate offset surveys, patch tests typically reveal small (<0.5 deg) angular biases.  However, the process may reveal larger issues (e.g., latency or linear offset errors) which must be addressed before a meaningful calibration can be completed.  Patch test results larger than 1 degree strongly indicate the need for a review of system geometry and configurations, and possibly the need for a more accurate sensor offset survey.
 
 # Approaches
 A comprehensive foundation for multibeam calibration is presented in [Godin (1998)](http://www2.unb.ca/gge/Pubs/TR190.pdf).
