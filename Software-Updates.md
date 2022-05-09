@@ -18,8 +18,9 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## iXBlue
 
 ## Kongsberg
-1. [Documents and Downloads](https://www.kongsberg.com/maritime/support/document-and-downloads/software-downloads/)
-    1. EM and SIS software are under Restricted Downloads and require login with email address and HASP ID 
+1. [EM News and Updates](https://www.kongsberg.com/maritime/products/ocean-science/mapping-systems/multibeam-echo-sounders/em-news-updates/#technicalInformation) - Be the first to know about EM updates!
+1. [Documents and Downloads](https://www.kongsberg.com/maritime/support/document-and-downloads/software-downloads/) - Note that EM and SIS software require login 
+
 
 Customer support:
 1. [Kongsberg Maritime - General](https://www.kongsberg.com/maritime/support/) - Search topics and find contact information
