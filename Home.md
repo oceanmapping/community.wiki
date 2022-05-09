@@ -13,6 +13,7 @@ See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki
 1. Added a [Wishlist](https://github.com/oceanmapping/community/wiki/Contributing#wish-list) for priority topics - chime in!
 1. Started a [Software Updates](https://github.com/oceanmapping/community/wiki/Software-Updates) page to easily find the latest versions of common mapping software
 1. Added an informal list of [Top 10 Multibeam Issues](https://github.com/oceanmapping/community/wiki/Top-10-multibeam-issues) to highlight some of the most common complications (and fixes!)
+1. Made a new page for [Sea Acceptance Testing](https://github.com/oceanmapping/community/wiki/Sea-Acceptance-Testing) (and Quality Assurance Testing) to discuss approaches and expectations
 
 # Multibeam topics
 A wide variety of topics have been suggested by partners in academia, government, and industry.
