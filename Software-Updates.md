@@ -18,6 +18,8 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## iXBlue
 
 ## Kongsberg
+SIS 5 users with latest-generation EM124/304/712/2040 systems are strongly urged to update to v5.9.3 and verify current firmware with Kongsberg support.  Recent testing with Saildrone in spring 2022 suggests a significant reduction of outliers for the EM304 and EM2040 with these updates.
+
 1. [Documents and Downloads](https://www.kongsberg.com/maritime/support/document-and-downloads/software-downloads/) - Note that EM and SIS software require login 
 
 
