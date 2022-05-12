@@ -3,6 +3,8 @@ Following the factory acceptance testing (FAT) and harbor acceptance testing (HA
 
 The SAT is critical to ensure full functionality (e.g., fulfilling contract and user expectations) and establish baseline performance (e.g., for planning surveys and identifying issues).  The procedures vary by system, but generally include many of the separate test types described throughout the wiki, including:
 
+**NOTE: links to sub-sections (e.g., the Noise Testing sub-section on the Assessment Tools page) do not open correctly when clicked from this list.  However, the same URL opens correctly when pasted into a new browser window.  Checking into it...**
+
 1. [Hardware health documentation](https://github.com/oceanmapping/community/wiki/Assessment-Tools#bist-plotter)
 1. [Software/firmware updates](https://github.com/oceanmapping/community/wiki/Software-Updates)
 1. [Configuration review](https://github.com/oceanmapping/community/wiki/Dimensional-Control)
