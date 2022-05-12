@@ -7,6 +7,8 @@ The SAT is critical to ensure full functionality (e.g., fulfilling contract and 
 1. [Software/firmware updates](https://github.com/oceanmapping/community/wiki/Software-Updates)
 1. [Configuration review](https://github.com/oceanmapping/community/wiki/Dimensional-Control)
 1. [Noise testing](https://github.com/oceanmapping/community/wiki/Assessment-Tools#rx-noise-level)
+1. [Antenna baseline calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)#pre-patch-test)
+1. [Patch testing](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test))
 1. [Swath coverage](https://github.com/oceanmapping/community/wiki/Assessment-Tools#swath-coverage-plotter)
 1. [Swath accuracy](https://github.com/oceanmapping/community/wiki/Assessment-Tools#swath-accuracy-plotter)
 1. [Backscatter normalization](https://github.com/oceanmapping/community/wiki/Backscatter-Normalization)
