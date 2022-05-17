@@ -1,10 +1,10 @@
 # Overview
 Multibeam assessment tools developed by the MAC include:
 
-1. [Swath Coverage Plotter](#swath-coverage-plotter)
-1. [Swath Accuracy Plotter](#swath-accuracy-plotter)
-1. [BIST Plotter](#bist-plotter)
-1. [File Trimmer](#file-trimmer)
+1. [Swath Coverage Plotter](#swath-coverage-plotter) v0.2.2
+1. [Swath Accuracy Plotter](#swath-accuracy-plotter) v0.1.0
+1. [BIST Plotter](#bist-plotter) v0.2.1
+1. [File Trimmer](#file-trimmer) v0.1.5
 
 ## Distribution
 The standalone Python apps are available through several avenues for different users:
