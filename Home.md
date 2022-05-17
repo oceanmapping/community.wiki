@@ -10,6 +10,7 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing to this knowledge base and how we are moderating the site content.
 
 ## Recently updated
+1. The [Swath Coverage Plotter](https://github.com/oceanmapping/community/wiki/Assessment-Tools) now tracks acquisition settings - scan whole cruises to find out when your offsets changed...
 1. Added a [Wishlist](https://github.com/oceanmapping/community/wiki/Contributing#wish-list) for priority topics - chime in!
 1. Started a [Software Updates](https://github.com/oceanmapping/community/wiki/Software-Updates) page to easily find the latest versions of common mapping software
 1. Added an informal list of [Top 10 Multibeam Issues](https://github.com/oceanmapping/community/wiki/Top-10-multibeam-issues) to highlight some of the most common complications (and fixes!)
