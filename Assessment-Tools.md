@@ -151,6 +151,41 @@ The swath coverage plotter calculates data rates based on a running average of t
 
 ![Difference between attitude datagram timestamp and MRU sample time](https://github.com/oceanmapping/community/blob/main/RR_EM124_SAT_system_then_ZDA_time_diff_small.png)
 
+## Acquisition parameters
+The Swath Coverage Plotter (v0.2.2) includes basic parsing and searching options for runtime and installation parameters.  Many of these parameters are parsed and used for coverage plotting (e.g., coloring by depth mode) as well as waterline reference adjustments that may be necessary during coverage processing.  The parameters are now presented in chronological order under the **Parameters** tab, starting with the initial state and listing any subsequent changes detected in the loaded files.  Basic parameter search options are available under the **Search** tab.
+
+![Acquisition parameter tracking and search options in the Swath Coverage Plotter (v0.2.2)](https://github.com/oceanmapping/community/blob/main/parameter%20tracking%20-%20swath%20coverage%20plotter%20options.jpg)
+
+### Scanning parameters
+An option to **Scan Params Only** was added to parse ping information but skip all sounding data.  This allows users to more quickly review runtime and installation parameters in large datasets without parsing or plotting the coverage, if this is not needed.  For instance, the user can select **Add Directory** (and optionally **Include Subfolders**, below) to look for specific parameter changes.  Scanning parameters only is typically on the order of 10X faster than parsing, sorting, and plotting all coverage data (depending on ping rates and data format).
+
+![The user may add directories and include subfolders, if desired, to load batches of files from an entire cruise or season](https://github.com/oceanmapping/community/blob/main/parameter%20tracking%20-%20select%20directory.PNG)
+
+### Searching parameters
+The user may select parameters of interest, choose criteria for searching the data set for times with matching parameters, and click **Update Search** to add the results to the search log.
+
+Only parameters that are **checked** will be included in the search.  If no parameters are checked, then all parameters shown are included by default.
+
+There are two general ways to focus the search for particular acquisition settings:
+
+1. **All vs. specific settings**
+    1. Default: Each parameter can be set to 'All' in order to return **all changes** in that parameter (e.g., every time Swath Angles are modified).
+    1. Alternative: Select specific settings to match for each parameter (e.g., find when the Pulse Form was changed to 'FM' and ignore when it was changed to 'CW' or 'Mixed').
+
+1. **Matching method**
+    1. The user can select whether 'ANY' or 'ALL' criteria must be satisfied during the search, as shown in the examples below.
+
+**ANY Parameter Matches** The default option is to return the time(s) that ANY of the selected parameters and criteria match (e.g., a matching Depth Mode OR a matching Installation Parameter of interest).  The search example shown below returns ANY changes detected in any of the selected parameter(s).  In this case, the user is looking for **every change** to the Waterline offset exclusively (however, multiple parameters can be selected).
+
+![Example of searching for ANY time a change is made to the Waterline installation parameter](https://github.com/oceanmapping/community/blob/main/parameter%20tracking%20-%20waterline%20change%20history%20example.PNG)
+
+**ALL Parameters Match** Alternatively, the user may search more specifically for when ALL criteria are satisfied (e.g., Depth Mode is Deep and Swath Angles are less than 60 degrees, as shown in the example below).
+
+![Example of searching for times when ALL parameters match the user criteria (in this case, for Depth Mode and Swath Angles)](https://github.com/oceanmapping/community/blob/main/parameter%20tracking%20-%20depth%20mode%20and%20angle%20criteria%20example.PNG)
+
+### Saving results
+The **Parameters** tab shows the search history and prints the output in the same format for each iteration.  The window can be printed to a text file using the **Save Search Log** button and providing an appropriate file name.
+
 # Swath Accuracy Plotter
 The swath accuracy plotter compares soundings in a single-pass survey file to a trusted bathymetric reference surface.  Differences between 'crossline' soundings and the reference grid are plotted as depth biases in meters (m) or as percentages of water depth (%WD).  The mean and standard deviation of these differences are calculated in 1-degree bins across the swath to examine trends.
 
