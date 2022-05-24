@@ -24,6 +24,7 @@ There are several concise resources for modern patch test methods:
 1. [QPS: How to calibrate a multibeam echosounder (patch test)](https://confluence.qps.nl/qinsy/latest/en/how-to-calibrate-a-multibeam-echosounder-patch-test-174096793.html)
 1. [References to be added]
 
+## Assumptions
 The approach presented here is typically used by the MAC for deepwater systems with large TX and RX arrays.
 
 This implies a few assumptions about the mapping system reference frame and sensor configuration:
@@ -37,7 +38,8 @@ This implies a few assumptions about the mapping system reference frame and sens
     1. GNSS antenna X, Y, Z
 1. Translation of sensor output is acceptable with careful review
     1. For instance, a Seapath Monitoring Point must match the navigation input location expected in SIS
-    
+
+## Interpretations    
 Under these assumptions, the patch test results are interpreted as follows:
 
 1. Results represent the residual misalignment between the echosounder arrays and attitude source
@@ -51,6 +53,7 @@ Under these assumptions, the patch test results are interpreted as follows:
     1. This distinguishes patch test results separately from array angles in the multibeam configuration
     1. This maintains consistent motion sensor configuration based on the survey report 
 
+## Exceptions
 Note there are cases in which the motion sensor offsets are known more confidently than the array offsets (e.g., retractable keel systems where raising/lowering is not repeatable to <0.01 deg).  In these cases, patch test results *might* be attributed to array misalignment in the mapping frame, summed with the nominal offset survey results, and applied in the multibeam software.  This may be a case-by-case consideration of the confidence in each sensor's offsets.
 
 
