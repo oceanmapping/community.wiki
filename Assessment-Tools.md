@@ -414,24 +414,24 @@ The [BIST Plotter](https://github.com/MBAdv/multibeam_tools_distribution) offers
 
 1. Select Files
     1. Under the Files tab, use the **Add Files** or **Add Directory** buttons to load BIST text files
-    1. The **Add Directory** option will include subdirectories if this option is checked
+    1. The **Add Directory** option will include all subdirectories if this option (checkbox) is checked
     1. The Activity Log will show which BIST types are detected in each file
     1. Non-BIST text files (e.g., PU Parameters) will be ignored
 
 1. Select **Test Type**
-    1. Under the **Plot** tab, select the test type:
+    1. Under the **Plot** tab, select the desired test type:
         1. TX Channels
         1. RX Channels
         1. RX Noise Level
             1. See [RX Noise test parameters](#rx-noise-level) for plotting against speed, azimuth, or user-defined parameters
 
     1. Click **Select BISTs** to automatically review the test types available in all files and highlight those including the desired test type
-        1. The Activity Log will 
         1. If none of the loaded files include the selected test type, then no files will be highlighted and the Activity Log will note that no files are available for this BIST type
         1. Test files can be manually selected or de-selected as needed
 
 1. Update Parameters
     1. Check the EM model and serial number under **System Information** and update as needed
+    1. **System Information** fields will turn red for missing or conflicting values
     1. Some BIST formats may not include this information, and will need to be manually entered
     1. Vessel name and cruise are not logged in BISTs and are not used for BIST plotting
 
