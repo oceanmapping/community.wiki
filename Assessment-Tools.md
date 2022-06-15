@@ -357,11 +357,11 @@ The Built-In Self-Test (BIST) plotter currently supports three types of testing:
 1. [RX Channels](#tx-and-rx-channels)
 1. [RX Noise Level](#rx-noise-level)
 
-<img src="https://github.com/oceanmapping/community/blob/main/08_08_MAC_Tools_BIST_plotter_updated.png" height="600">
-
 [Collecting BISTs](#collecting-bists) describes BIST logging in general, whereas specific acquisition steps for each test type are detailed in their respective sections.
 
 Likewise, [Plotting BISTs](#plotting-bists) provides an overview of plotting steps; the individual test sections include more details.
+
+<img src="https://github.com/oceanmapping/community/blob/main/08_08_MAC_Tools_BIST_plotter_updated.png" height="600">
 
 ## Collecting BISTs
 The BIST menu is accessed through the Installation Parameters.
@@ -404,7 +404,11 @@ SIS 5 logs the last digits of the PU IP address (e.g., '60') as the 'serial numb
 
 ## Plotting BISTs
 
-The [BIST Plotter](https://github.com/MBAdv/multibeam_tools_distribution) is used to plot individual TX and RX Channels BISTs as well as histories (e.g., from batches of BISTs stored in sisdata\common\bist or similar).
+The [BIST Plotter](https://github.com/MBAdv/multibeam_tools_distribution) offers a few approaches for visualizing BIST data:
+1. TX and RX Channels BISTs
+    1. Individual tests (e.g., from a SAT or pre-cruise check)
+    1. BIST histories (e.g., from batches of BISTs stored in sisdata\common\bist or similar)
+1. RX Noise versus speed, azimuth, or other test parameter
 
 **Hint: Most features in the MAC Assessment Tools include tooltips; just hover over a button, list, or checkbox to get more information!**
 
@@ -439,12 +443,9 @@ The [BIST Plotter](https://github.com/MBAdv/multibeam_tools_distribution) is use
 
 
 ## TX and RX Channels
-TX Channels and RX Channels data can be used as **proxies** for hardware health, such as identifying and tracking channels with high impedance (open circuit) or low impedance (short circuit).
+TX Channels and RX Channels data can be used as **proxies** for hardware health, such as identifying and tracking channels with abnormally high impedance (open circuit) or low impedance (short circuit).  These BISTs are NOT a substitute for direct impedance analyses of transducer elements, which may reveal other modes of degradation outside the scope of TX and RX Channels BISTs.
 
 These tests can be particularly helpful in troubleshooting the source of impedance anomalies (e.g., high or low values moving with a card that is relocated in the TRU or remaining associated with a particular module / cable).
-
-### Collecting TX Channels
-Note that TX Channels tests have been observed to fail in 'shallow' water (e.g., in port).  In this case, the test should be repeated in 'deep' water (e.g., >500 m).
 
 Example TX Channels plots for a single test and history of tests (2014-19) for one system are shown below. These plots illustrate increasing numbers of element failures over time, despite consistent average impedance trends for the ‘good’ elements. (This TX array was replaced after 11 years in service.)
 
@@ -452,6 +453,13 @@ TX Channels BIST | TX Channels history
 :-------------------------:|:-------------------------:
 ![](https://github.com/oceanmapping/community/blob/main/BIST%20TX%20Channels%20example%20small.png) | ![](https://github.com/oceanmapping/community/blob/main/BIST%20TX%20Channels%20history%20example%20small.png)
 
+Note that TX Channels tests have been observed to fail in 'shallow' water (e.g., in port).  In this case, the test should be repeated in 'deep' water (e.g., >500 m).
+
+### SIS 4 TX Channels Logging
+TX Channels tests can be run from the SIS BIST menu, but results are not logged to the text output.  Experienced users can follow the [SIS 4 TX Channels Logging](https://github.com/oceanmapping/community/blob/main/Instructions%20for%20Kongsberg%20EM%20Multibeam%20Echosounder%20TX%20Channels%20Testing.pdf) instructions to record these tests from a telnet session.
+
+### SIS 5 TX Channels Logging
+TX Channels tests can be run and logged from the SIS 5 BIST menu.
 
 ## RX Noise Level
 RX Noise Level BISTs can be used to track noise trends across a variety of parameters.
@@ -608,48 +616,6 @@ However, if the slowly accelerating series is significantly higher amplitude tha
 In this case, it is more helpful to collect BISTs in a series of steady-state tests similar to the SIS 4 approach (i.e., settling at discrete speeds, using SIS 5 continuous logging for batches of 20+ tests at each speed, saving, and clearing between batches).
 
 *Note: this approach needs testing with the BIST Plotter.  Specifically, the plotter should pull speed from the SIS 5 BIST format (for all models except EM2040) and simply concatenate the tests across all files.  If speed is not available in the SIS 5 format (e.g., EM2040), then it will have to be appended to the file name for each speed test batch, and the BIST Plotter will parse and apply that speed for all tests in that file (i.e., like SIS 4).*
-
-## SIS 4 TX Channels Logging
-
-**_WARNING: This procedure involves a telnet session into the TRU and, given the potential consequences in that environment, should be performed only by experienced operators of Kongsberg systems.  The procedure below includes exporting the PU Parameters file ahead of the telnet session for restoration if necessary._**
-
-The routine suite of BISTs run at the start of every survey (‘Run All BISTs’) includes the TX Channels test but does not record the results in the output file.  The steps outlined below will run the TX Channels test and record the results to a text file which can be examined with the [BIST Plotter](#bist-plotter) app.
-
-High impedance or low voltage is an indicator of element failure, some of which may be due to manufacturing defects and some of which may result from cycling of the elements through normal use.
-
-1. Ensure TRU is ON
-1. Open SIS, scan for echosounders, and load the appropriate echosounder
-1. Ensure pinging is stopped
-1. Export PU Parameters file
-    1. File 🡪 Export PU Parameters 🡪 Save to ...\sisdata\common\pu_param
-    1. Use a consistent file naming strategy including the date or cruise name
-1. Open the command prompt
-    1. Start 🡪 type ‘cmd’ and hit ENTER 
-1. Type ‘telnet –f TX_channels_BIST_[date in YYYYMMDD].txt [TRU IP address]’ and hit ENTER
-    1. Typical TRU IP addresses:
-        1. EM122 and EM302: 157.237.14.60
-        1. EM710: 157.237.2.71
-1. Type ‘bist’ and hit ENTER
-    1. Note: disregard any interruptions of ‘P40 – update parameter’ and keep typing
-    1. Next: keep track of which test has been requested/completed
-1. Type ‘30’ (i.e., for TX channels slot 1-5) and hit ENTER
-    1. Do not touch any other keys
-    1. Wait for the BIST to finish
-    1. Continue only after the BIST menu pops up
-    1. **Repeat a. through c. during each of the remaining tests**
-    1. **The number of TX Channels tests available in the BIST menu will depend on the number of TX modules**
-    1. **Ensure that all tests are run in order**
-1. Type ‘31’ and hit ENTER (i.e., slot 6-10)
-1. Type ‘32’ and hit ENTER (i.e., slot 11-15)
-1. Type ‘33’ and hit ENTER (i.e., slot 16-20)
-1. Type ‘34’ and hit ENTER (i.e., slot 21-24)
-1. If the BIST menu includes additional TX Channels tests (beyond test number ‘34’ or slot 24), then complete those tests in order, as above, before continuing
-1. Type ‘-1’ and hit ENTER to quit
-1. Close the command prompt or type ‘exit’ and hit ENTER
-1. Move the output text file from C: to a suitable BIST directory (e.g., ...\sisdata\common\bist)
-
-
-
 
 
 # File Trimmer
