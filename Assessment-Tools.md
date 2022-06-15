@@ -383,10 +383,12 @@ Be aware of certain features / limitations for [SIS 4](#sis-4) and [SIS 5](#sis-
 ### SIS 4
 SIS 4 supports one test at a time, which is sufficient for [TX and RX Channels](#tx-and-rx-channels).
 
-For [RX Noise](#rx-noise-level) testing, it is often desirable to have multiple BISTs for each speed or vessel parameter.  This requires clicking the test button for each run, after which all tests may be saved to a single text file.  [For collecting repeat series of 10-20 RX Noise and RX Spectrum BISTs in SIS 4, please contact the MAC for an AutoBIST script.]
+For [RX Noise](#rx-noise-level) testing, it is often desirable to have multiple BISTs for each speed or vessel parameter.  This requires clicking the test button for each run, after which all tests may be saved to a single text file.  Make sure to clear all BISTs in the SIS menu after saving the text file to avoid appending multiple test series to each successive text output.
+
+[For collecting repeat series of 10-20 RX Noise and RX Spectrum BISTs in SIS 4, please contact the MAC for an AutoBIST script.]
 
 #### Warnings
-SIS 4 does not log TX Channels in the BIST text output. [SIS 4 TX Channels collection](#sis-4-tx-channels-logging) describes how to log SIS 4 TX Channel data to a text file for plotting.
+SIS 4 does not log TX Channels in the BIST text output. SIS 4 will run the TX Channels test, but the results are not logged.  [SIS 4 TX Channels collection](#sis-4-tx-channels-logging) describes how to log SIS 4 TX Channel data to a text file for plotting.
 
 
 ### SIS 5
