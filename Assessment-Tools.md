@@ -1,5 +1,5 @@
 # Overview
-Multibeam assessment tools developed by the MAC include:
+Multibeam assessment tools described here include:
 
 1. [Swath Coverage Plotter](#swath-coverage-plotter) v0.2.2
 1. [Swath Accuracy Plotter](#swath-accuracy-plotter) v0.1.0
