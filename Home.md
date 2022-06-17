@@ -2,7 +2,7 @@
 
 The **Ocean Mapping Community Wiki** is hosted by the [Multibeam Advisory Committee (MAC)](https://mac.unols.org). This is a collaborative space to share resources and expertise from the global ocean mapping community, with the aim of improving data quality for all. 
 
-The value of this wiki depends on community involvement, so please share your helpful resources, best practices, and 'lessons learned.' You can provide content and resources by becoming a contributor, or join the public [discussions](https://github.com/oceanmapping/community/discussions) and [troubleshooting](https://github.com/oceanmapping/community/issues) forums. 
+The value of this wiki depends on community involvement.  Your helpful resources, best practices, and 'lessons learned' are welcome! Get involved by becoming a contributor or joining the public [discussions](https://github.com/oceanmapping/community/discussions) and [troubleshooting](https://github.com/oceanmapping/community/issues) forums.
 
 # Contributing
 We hope you'll [add your expertise](https://github.com/oceanmapping/community/wiki/Contributing) to the conversation and [provide feedback](#contact-us).
