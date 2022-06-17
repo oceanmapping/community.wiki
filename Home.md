@@ -7,7 +7,7 @@ The value of this wiki depends on community involvement.  Your helpful resources
 # Contributing
 We hope you'll [add your expertise](https://github.com/oceanmapping/community/wiki/Contributing) to the conversation and [provide feedback](#contact-us).
 
-See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing to this knowledge base and how we are moderating the site content.
+See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
 1. [Sound Speed Manager](https://www.hydroffice.org/soundspeed/) now supports World Ocean Atlas 2018!
