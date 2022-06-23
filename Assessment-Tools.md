@@ -1,7 +1,7 @@
 # Overview
 Multibeam assessment tools described here include:
 
-1. [Swath Coverage Plotter](#swath-coverage-plotter) v0.2.2
+1. [Swath Coverage Plotter](#swath-coverage-plotter) v0.2.3
 1. [Swath Accuracy Plotter](#swath-accuracy-plotter) v0.1.0
 1. [BIST Plotter](#bist-plotter) v0.2.1
 1. [File Trimmer](#file-trimmer) v0.1.5
@@ -9,7 +9,7 @@ Multibeam assessment tools described here include:
 ## Distribution
 The standalone Python apps are available through several avenues for different users:
 
-1. **Typical users**: each app is packaged with all libraries and zipped for easy download on [Google Drive](https://drive.google.com/drive/folders/1i6765f_Ga6J33L5kWuED7sVCuwf7q-fR?usp=sharing).
+1. **Typical users**: each app is packaged with all libraries and zipped for easy download on [Google Drive](https://drive.google.com/drive/folders/1i6765f_Ga6J33L5kWuED7sVCuwf7q-fR?usp=sharing) (with [version notes](https://docs.google.com/document/d/18XU4z0LjhTxsW8WDP8iiTGI03OooAcq_qZrLkN11Yto/edit#heading=h.gc51zfpr1aug)).
     1. Just download, unzip, and run the .exe (similar to Sound Speed Manager).
     1. The zipped packages are not available through GitHub due to file size limits.
 
