@@ -635,11 +635,23 @@ Reducing file sizes and increasing data transfer speeds can be critical for effe
 Depending on ping rate and datagram types being logged, users operating in deep water (several thousand m) have achieved nearly 90% reductions in file sizes by trimming and zipping files for transfer.
 
 ## Warnings
-The File Trimmer has several precautions built in to prevent accidentally writing over the original raw data. These include preventing output to the source location and providing warnings when the original file name must be maintained.  *However, there are always ways to overwrite the original raw data.*
+The File Trimmer has several precautions built in to prevent accidentally writing over the original raw data.
+
+These precautions include:
+1. Requiring a different output directory
+    1. Preventing output to the 'source' location
+    1. Skipping any 'source' files found with the same name in the output location
+1. Requiring the user to explicitly allow overwriting existing files with the same name,
+1. Warning the user when the original file name must be maintained (but not allowing the overwrite option)
+
+*Despite these barriers, there are always creative ways to overwrite the original raw data.*
 
 **It is ultimately up to the user to select output file naming schemes and locations that protect the original raw data.**
 
-The user must anticipate whether the remote processing project on shore will ultimately reference the raw data after download from the ship in port.  If so, the project's source file names (typically) must match exactly, as only the file location and not the file name can be updated (e.g., 'Find New File Location' in Qimera).  The File Trimmer can preserve the original file names in order to support this approach, with certain other precautions in place, and assuming the user is protecting the raw data.
+## Keeping source file names
+The user must anticipate whether the remote processing project on shore will ultimately reference the raw data after download from the ship in port.  If so, the project's source file names (typically) must match exactly, as only the file location and not the file name can be updated (e.g., 'Find New File Location' in Qimera).
+
+The File Trimmer can preserve the original file names in order to support this approach, with certain other precautions in place, and assuming the user is protecting the raw data.  See the pop-up windows that appear when the 'Keep source filename' option is checked.
 
 ## .KMALL conversion
 The File Trimmer currently supports .all (SIS 4) file format only.
@@ -647,3 +659,32 @@ The File Trimmer currently supports .all (SIS 4) file format only.
 SIS 5 users can convert .kmall files to .all with the conversion app provided by Kongsberg, and then run the converted .all files through the File Trimmer for a significant reduction.
 
 Note that, at present, a processing project developed on shore with converted and trimmed *.all* files **cannot** be re-pointed toward the original *.kmall* files.
+
+## Output Directory
+To avoid writing over the input files, the user must select an output directory that is different from the source directory.  The Trim Files and Concatenate Files buttons will be disabled until an output directory is specified.
+
+![Set the output directory for trimmed or concatenated files.](https://github.com/oceanmapping/community/blob/main/file%20trimmer%20set%20output%20folder.PNG)
+
+## Trimming files
+To trim .all files:
+1. Add files or a source directory
+1. Select the output directory
+1. Select and advanced options, if desired
+    1. The pop-up windows will describe the tradeoffs of each option
+1. Select Trim Files; all loaded files will be processed
+1. Review the trimmed files in your selected output folder
+
+## Concatenating files
+The File Trimmer includes an option to Concatenate Files (.all and .kmall).  This is especially helpful when files have been incremented or split at an inconvenient time during acquisition, such as in the middle of a calibration file (e.g., processing calibration data may be easier with a single file for each pass).
+
+To concatenate .all or .kmall files:
+1. Add files or a source directory
+1. Select the output directory
+1. Select the files to be concatenated
+    1. Note: files must be highlighted to be concatenated
+    1. Files should be sequential, incremented in SIS during acquisition with no time gaps
+    1. Files with time gaps between them should not be concatenated!
+1. The pop-up window will indicate the new unique file name for output, including file numbers and date / time range.
+    1. It is assumed that files are sequential, and will be ordered by file name (e.g., default file numbering scheme by SIS: NNNN_YYYYMMDD_hhmmss_...)
+
+![The concatenated output file name will include the input file numbers and time range.](https://github.com/oceanmapping/community/blob/main/file%20trimmer%20check%20output%20file%20name.PNG)
