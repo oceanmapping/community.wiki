@@ -353,7 +353,7 @@ For instance, the raw crossline files may include outliers that would be readily
 1. Depth difference from the reference grid (meters or %WD)
 1. Backscatter (reflectivity as recorded in the raw file; remove very high or low values)
 
-It is recommended that crossline files are acquired with consistent runtime parameters.  However, tf multiple depth modes are detected in a crossline, the user may filter  according the available modes (e.g., if a 
+It is recommended that crossline files are acquired with consistent runtime parameters.  However, if multiple depth modes are detected in a crossline, the user may filter among the available modes detected in the files.
 
 ## Saving
 After filtering and adjusting the ancillary plot parameters (title, optional text, etc.), the accuracy result plots can be saved using the Save Plot button.  Reference surface and tide plots can be saved with the 'Save' (hard disk) icon on each plot tab.  Future development will include automatic plot exports and archiving the accuracy results for comparison across systems and platforms.
