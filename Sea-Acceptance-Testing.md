@@ -25,7 +25,7 @@ Many ships conduct QATs at least once per year (e.g., at the start of the field 
 Whereas SATs are typically planned immediately upon delivery of the new system, QATs can be planned opportunistically over the course of a season to take advantage of transits and 'proven' test sites near the vessel's science mission working areas.
 
 # MAC approach
-The MAC generally starts with a 'standard' [SAT/QAT checklist](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_template_v1p1.pdf) that is modified for each vessel's testing priorities, schedules, and operating areas.
+The MAC generally starts with a 'standard' [SAT/QAT checklist](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_template_v1p2.pdf) that is modified for each vessel's testing priorities, schedules, and operating areas.
 
 This checklist provides a collaborative document for ship and MAC personnel to discuss pre-departure testing, the at-sea order of operations, and follow-up for reporting.  It is provided here as an example 'starting point' for prioritizing the order of SAT and QAT activities for UNOLS vessels, and can be expanded or trimmed to address the needs of other programs.
 
