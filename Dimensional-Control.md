@@ -84,8 +84,10 @@ Reference points are presented below for several common sensors (alphabetical or
 ||
 | **Antenna**                   | **Reference Point**                         | **Source**             |
 | AeroAntenna                   | Notch 1.90 inch above base                  |                        |
+| Trimble (AeroAntenna) AT1675-540-TS         | Phase center 57.75 mm above base            | [Antenna specification](https://trimbletools.com/cgi-bin/Antenna.ini/display_antenna?antenna=TRM+AT1675-540TS)|
 | Trimble GA830                 | Phase center 88.8 mm above base             |  [Antenna specification](https://github.com/oceanmapping/community/blob/main/Trimble%20GA830%20antenna%20diagram%20L1%200p0885%20m%20above%20bottom.pdf)|
 | NovAtel GNSS-850              | Phase center 51.7 mm above base             | [Antenna diagram<sup>6</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
+| NovAtel GPS-702-GG            | Phase center 66.0 mm (L1) above base        | NovAtel GPS-702/701 User Guide | 
 | NovAtel GPS-702-GGG           | Phase center 65.0 mm above base             |                        |
 | NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        |                        |
 ||
