@@ -89,7 +89,7 @@ Reference points are presented below for several common sensors (alphabetical or
 | NovAtel GNSS-850              | Phase center 51.7 mm above base             | [Antenna diagram<sup>6</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
 | NovAtel GPS-702-GG            | Phase center 66.0 mm (L1) above base        | NovAtel GPS-702/701 User Guide | 
 | NovAtel GPS-702-GGG           | Phase center 65.0 mm above base             |                        |
-| NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        |                        |
+| NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        | [Antenna specification](https://hexagondownloads.blob.core.windows.net/public/Novatel/assets/Documents/Papers/GPS-713-GGGL-N-GPS-713-GGG-N-GM-14915135-UG/GPS-713-GGGL-N-GPS-713-GGG-N-GM-14915135-UG.pdf)|
 ||
 ||
 | **Waterline**                 | **Reference Point**                         | **Source**             |
