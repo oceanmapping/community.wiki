@@ -11,7 +11,7 @@ Some important topics for the end-user are presented below:
 1. [Survey reports](#survey-reports)
 1. [Reference points](#reference-points)
 1. [Axis and sign conventions](#axis-and-sign-conventions)
-1. [Waterline calculations](##waterline)
+1. [Waterline calculations](#waterline)
 
 # Survey reports
 It is common for a single survey report to be referenced routinely for the entire service life of a multibeam mapping system.  When sensors are moved or replaced, the original survey is used to re-establish the vessel frame and tie in new equipment.
