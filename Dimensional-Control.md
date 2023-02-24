@@ -11,6 +11,7 @@ Some important topics for the end-user are presented below:
 1. [Survey reports](#survey-reports)
 1. [Reference points](#reference-points)
 1. [Axis and sign conventions](#axis-and-sign-conventions)
+1. [Waterline calculations](##waterline)
 
 # Survey reports
 It is common for a single survey report to be referenced routinely for the entire service life of a multibeam mapping system.  When sensors are moved or replaced, the original survey is used to re-establish the vessel frame and tie in new equipment.
@@ -115,6 +116,15 @@ For instance, Kongsberg requires the Waterline parameter in **[meters, positive 
 The approach outlined above, translating water levels measured from benchmarks into the mapping system frame, is typically sufficient for deepwater mapping referenced to the water level.  However, shallow water configurations may require more detailed waterline estimates with consideration for dynamic draft (if not referenced to the ellipsoid).
 
 <br clear="right"/>
+
+### Waterline worksheet
+The MAC has developed a waterline worksheet intended for Kongsberg installations.  This Google Sheet is available for others to use (and provide feedback).
+
+1. Make a copy of the (read-only) [waterline worksheet](https://docs.google.com/spreadsheets/d/1u2iNHIe9Ym3_rTUtTnIpMAJAwHDCbawl3wy2h5d3x_U/edit?usp=sharing)
+1. Follow the instructions to update each field in green with offsets, reference points, and draft readings
+1. Configure the WL result in SIS under Installation Parameters --> Transducer Setup.
+
+![Overview of MAC waterline worksheet](https://github.com/oceanmapping/community/blob/main/MAC%20Kongsberg%20Waterline%20Worksheet%20example%2020230223.PNG)
 
 # Axis and Sign Conventions
 Manufacturers define axis and sign conventions that *must be applied correctly* when interpreting survey reports and configuring software. 
