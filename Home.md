@@ -13,7 +13,8 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
-1. Added the [Community Announcements and Awareness](https://github.com/oceanmapping/community/discussions/categories/community-announcements-and-awareness) section under Discussions
+1. Help out your navigators with the [ECDIS Converter](https://github.com/oceanmapping/community/wiki/Assessment-Tools#ecdis-converter) for survey line plans
+1. Share non-commercial news under the [Community Announcements and Awareness](https://github.com/oceanmapping/community/discussions/categories/community-announcements-and-awareness) section
 1. Concatenate files in the [File Trimmer](https://github.com/oceanmapping/community/wiki/Assessment-Tools) (e.g., for patch test processing)
 1. [Sound Speed Manager](https://www.hydroffice.org/soundspeed/) now supports World Ocean Atlas 2018!
 1. The [Swath Coverage Plotter](https://github.com/oceanmapping/community/wiki/Assessment-Tools) now tracks changes in multibeam settings and offsets
