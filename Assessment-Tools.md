@@ -5,6 +5,7 @@ Multibeam assessment tools described here include:
 1. [Swath Accuracy Plotter](#swath-accuracy-plotter) v0.1.0
 1. [BIST Plotter](#bist-plotter) v0.2.1
 1. [File Trimmer](#file-trimmer) v0.1.5
+1. [ECDIS Converter](#ecdis-converter) v0.0.0
 
 ## Distribution
 The standalone Python apps are available through several avenues for different users:
@@ -688,3 +689,35 @@ To concatenate .all or .kmall files:
     1. It is assumed that files are sequential, and will be ordered by file name (e.g., default file numbering scheme by SIS: NNNN_YYYYMMDD_hhmmss_...)
 
 ![The concatenated output file name will include the input file numbers and time range.](https://github.com/oceanmapping/community/blob/main/file%20trimmer%20check%20output%20file%20name.PNG)
+
+# ECDIS Converter
+The ECDIS Converter loads waypoint text files and exports ECDIS .lst files for easier ingestion into ships' navigation systems.  This can reduce the time, effort, and opportunity for error in transcribing scientists' waypoints into the bridge officers' preferred formats.
+
+***This application is in development and does not provide any verification for correctness of the converted waypoints.  Users are responsible for checking .lst output files for agreement with expectations and safety of navigation.  If in doubt, convert the waypoints manually or with other software.***
+
+![ECDIS Converter app example with various waypoint formats loaded](https://github.com/oceanmapping/community/blob/main/ECDIS%20converter%20overview.PNG)
+
+## Waypoint text file input
+The ECDIS Converter expects the following input .txt format:
+1. One waypoint per line with a consistent format
+1. DD.DDD or DD MM.MMM format (+/-, no hemisphere label)
+1. Order is [optional_label], lat, lon
+1. Space-, tab-, or comma-delimited
+1. Labels should not includes spaces or special characters
+
+## Converting to ECDIS format
+To export ECDIS .lst files:
+1. Add waypoint text files or a source directory
+1. Select the output directory, if desired
+    1. If an output directory is not selected, each .lst export will be written to its corresponding input location
+1. By default, any existing .lst files with the same name will be skipped to avoid overwriting
+    1. Select 'Overwrite files' to overwrite existing .lst files, if desired
+1. Select 'Convert Files' to convert all loaded .txt files to .lst
+1. Check the activity log to review any warnings or skipped files
+1. Review the waypoints in the ECDIS software to verify correct interpretation
+    1. ***Users are responsible for safety of navigation in all circumstances***
+
+## Feedback
+Please provide feedback to mac-help@unols.org if you encounter (format-compatible) text file inputs that do not parse correctly or find .lst export files that do not load properly into a vessel's ECDIS system.
+
+
