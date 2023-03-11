@@ -3,7 +3,7 @@ Multibeam assessment tools described here include:
 
 1. [Swath Coverage Plotter](#swath-coverage-plotter) v0.2.3
 1. [Swath Accuracy Plotter](#swath-accuracy-plotter) v0.1.0
-1. [BIST Plotter](#bist-plotter) v0.2.1
+1. [BIST Plotter](#bist-plotter) v0.2.2
 1. [File Trimmer](#file-trimmer) v0.1.5
 1. [ECDIS Converter](#ecdis-converter) v0.0.0
 
@@ -414,9 +414,11 @@ SIS 5 logs the last digits of the PU IP address (e.g., '60') as the 'serial numb
 
 The [BIST Plotter](https://github.com/MBAdv/multibeam_tools_distribution) offers a few approaches for visualizing BIST data:
 1. TX and RX Channels BISTs
-    1. Individual tests (e.g., from a SAT or pre-cruise check)
+    1. Individual tests (e.g., from a SAT or pre-cruise check)*
     1. BIST histories (e.g., from batches of BISTs stored in sisdata\common\bist or similar)
 1. RX Noise versus speed, azimuth, or other test parameter
+
+*Note: v0.2.2 can support multiple RX Channels tests per text file, but only one TX Channels test per text file (future development); in the meantime, if the plotter fails with multiple TX Channels in a single file, then copy them into separate text files for processing.
 
 **Hint: Most features in the MAC Assessment Tools include tooltips; just hover over a button, list, or checkbox to get more information!**
 
