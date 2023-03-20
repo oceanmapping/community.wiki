@@ -9,8 +9,10 @@ Several steps **must be completed** before patch testing:
 1. [A full review of system geometry and sensor configurations](https://github.com/oceanmapping/community/wiki/Dimensional-control)
 
 1. Calibration of the navigation system's GNSS antenna baseline
-    1. [Applanix POS MV GAMS procedure](https://github.com/oceanmapping/community/blob/main/POS%20MV_GAMS%20instructions.pdf) (at sea; 10-60 minutes) 
+    1. [Applanix POS MV GAMS procedure](https://github.com/oceanmapping/community/blob/main/POS%20MV_GAMS%20instructions.pdf) (at sea; 10-60 minutes)
     1. Seapath GNSS Calibration Wizard (dockside; 2 hrs; see manual)
+
+Applanix has put together an [installation and survey](https://www.applanix.com/news/case-study-a-2-sea/) story that illustrates several important points to consider _for any navigation system_.
 
 # Scope
 It is important to consider [what it is that we are really aligning](http://www.omg.unb.ca/omg/papers/Lect_23_paper_ushc03.pdf) through this process.  Assuming all linear offsets are correct, the process help to identify position latency and the net effects of angular biases that exist between the navigation/attitude system and the echosounder (as observed in the swath data).  It does not account for attitude latency.  There are different approaches for how to attribute these results, which may depend on the sensor manufacturer's expectations for how these are applied.
