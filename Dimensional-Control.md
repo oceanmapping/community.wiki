@@ -98,7 +98,7 @@ Reference points are presented below for several common sensors (alphabetical or
 ||
 ||
 | **PPS Output**                | **Edge Configuration**                      | **Source**             |
-| Applanix POS MV               | Falling edge                                |                        |
+| Applanix POS MV               | Falling edge                                | [Applanix manual](https://github.com/oceanmapping/community/blob/main/Applanix_POS_MV_v5_PPS_falling_edge.PNG)|
 | Seapath                       | Rising edge                                 | [Seapath 320 manual](https://github.com/oceanmapping/community/blob/main/Seapath_320_PPS_rising_edge.PNG)|
 
 1. For all EM models, including most EM2040 (narrow beamwidths / large arrays); need to verify for arrays with ice protection
