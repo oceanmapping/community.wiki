@@ -104,7 +104,7 @@ Reference points are presented below for several common sensors (alphabetical or
 1. Image provided by WHOI (2021 _Atlantis_ EM124 SAT)
 
 
-## Waterline
+# Waterline
 <img align="right" src="https://github.com/oceanmapping/community/blob/main/waterline%20overview%20with%20ship%20small.PNG" alt="Waterline measurements from surveyed benchmarks translated into the mapping system reference frame">
 
 If survey data are to be referenced to the water level (regardless of later tide correction), then the waterline on the vessel must be measured and configured appropriately in the mapping system reference frame.
@@ -117,7 +117,7 @@ The approach outlined above, translating water levels measured from benchmarks i
 
 <br clear="right"/>
 
-### Waterline worksheet
+## Waterline worksheet
 The MAC has developed a waterline worksheet intended for Kongsberg installations.  This Google Sheet is available for others to use (and provide feedback).
 
 1. Make a copy of the (read-only) [waterline worksheet](https://docs.google.com/spreadsheets/d/1u2iNHIe9Ym3_rTUtTnIpMAJAwHDCbawl3wy2h5d3x_U/edit?usp=sharing)
