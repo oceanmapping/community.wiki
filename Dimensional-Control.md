@@ -95,6 +95,11 @@ Reference points are presented below for several common sensors (alphabetical or
 ||
 | **Waterline**                 | **Reference Point**                         | **Source**             |
 | Kongsberg                     | WL from origin **meters positive down**     | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20dimensional%20survey%20requirements%20from%20EM304MKII%20manual.PNG)|
+||
+||
+| **PPS Output**                | **Edge Configuration**                      | **Source**             |
+| Applanix POS MV               | Falling edge                                |                        |
+| Seapath                       | Rising edge                                 | [Seapath 320 manual](https://github.com/oceanmapping/community/blob/main/Seapath_320_PPS_rising_edge.PNG)|
 
 1. For all EM models, including most EM2040 (narrow beamwidths / large arrays); need to verify for arrays with ice protection
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
