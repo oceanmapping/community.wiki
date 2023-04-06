@@ -693,7 +693,13 @@ To concatenate .all or .kmall files:
 ![The concatenated output file name will include the input file numbers and time range.](https://github.com/oceanmapping/community/blob/main/file%20trimmer%20check%20output%20file%20name.PNG)
 
 # ECDIS Converter
-The ECDIS Converter loads waypoint text files and exports ECDIS .lst files for easier ingestion into ships' navigation systems.  This can reduce the time, effort, and opportunity for error in transcribing scientists' waypoints into the bridge officers' preferred formats.
+The ECDIS Converter loads waypoint text files and exports several formats for easier ingestion into ships' navigation systems.  This can reduce the time, effort, and opportunity for error in transcribing scientists' waypoints into the bridge officers' preferred formats.
+
+Exports (as of v0.0.3) include:
+1. ECDIS .lst and .csv formats (based on R/V Atlantis templates)
+1. SIS .asciiplan format
+1. DDD, DMM, and DMS .txt formats using labels from input files (or numbers if no labels found)
+1. DDD, DMM, and DMS .txt formats using letters for labels (preferred by some users)
 
 ***This application is in development and does not provide any verification for correctness of the converted waypoints.  Users are responsible for checking .lst output files for agreement with expectations and safety of navigation.  If in doubt, convert the waypoints manually or with other software.***
 
