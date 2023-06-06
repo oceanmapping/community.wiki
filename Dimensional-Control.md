@@ -143,16 +143,19 @@ Axis and sign conventions are presented below for several hardware manufacturers
 
 *It is always recommended to confirm these conventions with the most recent manufacturer documentation.  Sources are linked if publicly available; otherwise, please consult the manufacturer.*
 
-| System               | +X  | +Y   | +Z   |  +Roll  | +Pitch   | +Heading| +Heave         | +Waterline       | Source    |
-|----------------------|-----|------|------|---------|----------|---------|----------------|------------------|-----------|
-|**Applanix**          | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | DOWN           | N/A              | POS MV V5 Guide (Rev. 4) secs. 2-31, 5-8|
-|**iXBlue**<sup>1</sup>| FWD | PORT | UP   | PORT UP | BOW DOWN | COMPASS | N/A<sup>4</sup>| N/A              | PHINS Manual (Rev. Q) pp. 42-45 |
-|**Kongsberg**         | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | N/A<sup>4</sup>| DOWN<sup>5</sup> | [EM Installation Manual](https://www.kongsberg.com/globalassets/maritime/km-products/product-documents/427620_em304_installation_manual_en.pdf) p. 140 |
-|**Reson**<sup>2</sup> | STBD| FWD  | UP   | PORT UP | BOW UP   | COMPASS | N/A<sup>4</sup>| UP<sup>6</sup>   | [Teledyne PDS](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Teledyne%20PDS%20User%20Manual.pdf) p. 117, [Calibration](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Multibeam%20Calibration.pdf) p. 20 |
-|**Seapath**           | FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | DOWN           | N/A              | [MRU 5+ Installation Manual (Rev. 8) pp. 33, 146](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20axis%20and%20sign%20conventions.PNG) |
-|**Simrad**<sup>3</sup>| FWD | STBD | DOWN | PORT UP | BOW UP   | COMPASS | N/A<sup>4</sup>| DOWN<sup>7</sup> | [EK80 Manual](https://www.simrad.online/ek80/ref_en/default.htm), Transducer Installation |
-|**Caris HIPS/SIPS**   | STBD| FWD  | DOWN | PORT UP | BOW UP   | COMPASS | pending        | pending          | [Caris HIPS/SIPS v8.1 manual](https://github.com/oceanmapping/community/blob/main/Caris%20axis%20and%20sign%20conventions.PNG)|
-|**QPS Qimera**        | FWD | STBD | UP   | PORT UP | BOW UP   | COMPASS | DOWN           | Draft and HADR<sup>8</sup> | [Qimera v2.5 manual](https://qpssoftware.scrollhelp.site/qimera/2.5/qimera-vessel-editor)|
+| **System**       |**+X**|**+Y**|**+Z**|**+Roll**|**+Pitch**|**+Heading**|**+Heave**|**+Waterline**| **Source** |
+|:-----------------|:-----|:-----|:-----|:--------|:---------|:-----------|:---------|:-------------|:-----------|
+|Applanix          | FWD  | STBD | DOWN | PORT UP | BOW UP   | COMPASS    | DOWN           | N/A              | POS MV V5 Guide (Rev. 4) secs. 2-31, 5-8|
+|iXBlue<sup>1</sup>| FWD  | PORT | UP   | PORT UP | BOW DOWN | COMPASS    | N/A<sup>4</sup>| N/A              | PHINS Manual (Rev. Q) pp. 42-45 |
+|Kongsberg         | FWD  | STBD | DOWN | PORT UP | BOW UP   | COMPASS    | N/A<sup>4</sup>| DOWN<sup>5</sup> | [EM Installation Manual](https://www.kongsberg.com/globalassets/maritime/km-products/product-documents/427620_em304_installation_manual_en.pdf) p. 140 |
+|Reson<sup>2</sup> | STBD | FWD  | UP   | PORT UP | BOW UP   | COMPASS    | N/A<sup>4</sup>| UP<sup>6</sup>   | [Teledyne PDS](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Teledyne%20PDS%20User%20Manual.pdf) p. 117, [Calibration](http://www.teledynemarine.com/Lists/Downloads/PDS%20leaflets%20and%20manuels/PDS%20Manuals/Multibeam%20Calibration.pdf) p. 20 |
+|Seapath           | FWD  | STBD | DOWN | PORT UP | BOW UP   | COMPASS    | DOWN           | N/A              | [MRU 5+ Installation Manual (Rev. 8) pp. 33, 146](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20axis%20and%20sign%20conventions.PNG) |
+|Simrad<sup>3</sup>| FWD  | STBD | DOWN | PORT UP | BOW UP   | COMPASS    | N/A<sup>4</sup>| DOWN<sup>7</sup> | [EK80 Manual](https://www.simrad.online/ek80/ref_en/default.htm), Transducer Installation |
+||
+||
+| **Software**     |**+X**|**+Y**|**+Z**|**+Roll**|**+Pitch**|**+Heading**|**+Heave**|**+Waterline**| **Source** |
+|Caris HIPS/SIPS   | STBD | FWD  | DOWN | PORT UP | BOW UP   | COMPASS    | (needed) | (needed)     | [Caris HIPS/SIPS v8.1 manual](https://github.com/oceanmapping/community/blob/main/Caris%20axis%20and%20sign%20conventions.PNG)|
+|QPS Qimera        | FWD  | STBD | UP   | PORT UP | BOW UP   | COMPASS    | DOWN     | Draft and HADR<sup>8</sup>| [Qimera v2.5 manual](https://qpssoftware.scrollhelp.site/qimera/2.5/qimera-vessel-editor)|
 
 1. iXBlue alongship (X), athwartship (Y), and vertical (Z) axes are named '1', '2', and '3', respectively.
 1. Reson conventions may differ between models and documents (e.g., T50 dual-head drawings are +X forward, +Y starboard, Z+ down)
