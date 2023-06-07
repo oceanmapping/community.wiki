@@ -16,7 +16,8 @@ Links to data repositories and planning resources
 1. [Seabed2030](https://seabed2030.org/) - a global effort to map the seafloor in high resolution
 1. [IHO Data Centre for Digital Bathymetry](https://www.ncei.noaa.gov/maps/iho_dcdb/) - find out where industry and other non-public data exists
 1. [NCEI Bathymetry Viewer](https://www.ncei.noaa.gov/maps/bathymetry/) - most of the data in this mosaic is not processed - user beware
-1. [EMODnet Bathymetry](https://www.emodnet-bathymetry.eu/data-products) - European data; can also find out where non-public data exists and request access
+1. [EMODnet Bathymetry](https://www.emodnet-bathymetry.eu/data-products) - European data portal, including access requests for non-public data
+1. [AusSeabed Data Portal](https://www.ausseabed.gov.au/data) - Australian marine data resources, including national compilations and regional surveys 
 1. [SCUFN](https://www.gebco.net/about_us/committees_and_groups/scufn/) - find a seafloor feature name, or submit a name for a new seafloor feature!
 
 ## Planning surveys
