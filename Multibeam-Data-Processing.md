@@ -1,7 +1,7 @@
-Options for processing data, from quick grids for ROV dive planning before breakfast to careful post-processing for incorporation into the global compilations.
+Options for checking and processing multibeam data, from quick grids for ROV dive planning before breakfast to careful post-processing for incorporation into the global compilations.
 
-# Software
-There are several options for processing multibeam data; come of the most common packages are listed below in alphabetical order.  The selection of a processing package depends on budget, format compatibility, skill level and experience.
+# Processing software
+There are several options for processing multibeam data; some of the most common packages are listed below in alphabetical order.  The selection of a processing package depends on budget, format compatibility, skill level and experience.
 
 * [CARIS HIPS & SIPS](http://www.teledynecaris.com/en/products/hips-and-sips/) - immense capability; standard software used by NOAA Office of Coast Survey and others for nautical chart production in the US
 * [Kluster](https://github.com/noaa-ocs-hydrography/kluster) - open source; in development by NOAA with focus on Kongsberg and Applanix data
@@ -9,6 +9,16 @@ There are several options for processing multibeam data; come of the most common
 * [QPS Qimera](https://www.qps.nl/qimera/) - commonly used by the UNOLS fleet and ocean exploration programs; full capability for expert users with simple processing paths for non-experts (e.g., new watchstanders, interns)
 * [Saber](https://www.leidos.com/sites/g/files/zoouby166/files/2021-03/PDF%20SABER%20Fact%20Sheet_0.pdf) - not as commonly used outside Leidos
 * [SonarScope](https://www.flotteoceanographique.fr/en/Facilities/Shipboard-software/Analyse-et-traitement-de-l-information/SonarScope) - Matlab-based multibeam processing package from IFREMER
+
+# QA/QC software
+Software for checking multibeam data quality and completeness from acquisition and through final surfaces.
+
+* [QAX](https://www.ausseabed.gov.au/QAX) - a joint project between AusSeabed, NOAA, and CCOM (see project on [GitHub](https://github.com/ausseabed/qax))
+
+# Seafloor characterization
+Software for characterizing and/or classifying seafloor by morphology, backscatter, and other parameters.  These options expand upon built-in tools available in some multibeam data processing packages listed above.
+
+* [Seabed Geomorphology Tools](https://www.ausseabed.gov.au/resources/morphology-tool) - Python tools for classifying seabed based on shape, backscatter, sub-bottom/seismic, and other data
 
 # Data archive
 Data submission to an archive or repository depends on the pre-mission agreement between the various organizations involved. It is strongly recommended to have a pre-determined data management plan so that these details are well known before the vessel/vehicle return to port.
