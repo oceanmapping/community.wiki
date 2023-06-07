@@ -1,6 +1,8 @@
-How to run a survey!
+Resources for planning and conducting a multibeam survey.
 
-Add / modify topics as needed. This page is not going to be a one-size-fits-all SOP--as different platforms have different systems, survey requirements, etc. the following are meant to be a best-practice guide. 
+Add / modify topics as needed. This page is not going to be a one-size-fits-all SOP, as platforms, systems, and survey requirements vary wildly.  These resources may be split into different pages as they grow.
+
+See [Transit Mapping](https://github.com/oceanmapping/community/wiki/Transit-Mapping) for optimizing mapping opportunities on transits.
 
 # Planning
 Where do you want to survey?
@@ -9,6 +11,7 @@ Where do you want to survey?
 Links to data repositories and planning resources
 
 1. [GMRT resources](https://www.gmrt.org) - only processed data is published to this grid; GMRT includes much more than bathymetry
+1. [GMRT Map Tool](https://www.gmrt.org/GMRTMapTool/) - select subsets of GMRT data for download in a variety of formats 
 1. [GEBCO](https://download.gebco.net/) - download grids with or without satellite altimetry mask
 1. [Seabed2030](https://seabed2030.org/) - a global effort to map the seafloor in high resolution
 1. [IHO Data Centre for Digital Bathymetry](https://www.ncei.noaa.gov/maps/iho_dcdb/) - find out where industry and other non-public data exists
@@ -16,19 +19,26 @@ Links to data repositories and planning resources
 1. [EMODnet Bathymetry](https://www.emodnet-bathymetry.eu/data-products) - European data; can also find out where non-public data exists and request access
 1. [SCUFN](https://www.gebco.net/about_us/committees_and_groups/scufn/) - find a seafloor feature name, or submit a name for a new seafloor feature!
 
-## Planning tools
-1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels)
-1. [GMRT Map Tool](https://www.gmrt.org/GMRTMapTool/) - select subsets of GMRT data for download in a variety of formats 
+## Planning surveys
+1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels) - 
 1. [SmartMap](https://www.hydroffice.org/smartmap/) - sound speed forecasting and line planning web service  
+1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - web map apps for CCOM-related data products; also available to integrate with ESRI Arc Pro/Online
+1. [AusSeabed Survey Coordination](https://www.ausseabed.gov.au/survey-coordination-tool) - identify areas of interest and coordinate survey plans within Australian waters
+
+## Creating line plans
+Helpful tools for converting and translating waypoints
 1. [Coordinate Systems](https://epsg.io/) - find the EPSG code for a given coordinate system (useful for QPS, ESRI, etc.) 
 1. [Coordinate Conversion](http://rcn.montana.edu/resources/converter.aspx) - handy for converting between geographic and UTM for single points
-1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - web map apps for CCOM-related data products; also available to integrate with ESRI Arc Pro/Online
 1. [Mapshaper](https://mapshaper.org/) - quick conversions of line planning file formats
+1. [ECDIS converter](https://github.com/oceanmapping/community/wiki/Assessment-Tools#ecdis-converter) - convert waypoints into ECDIS files for the bridge
 
-## Coverage
-How much coverage do I need? 
+## Finding ancillary information
+1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels) - predicted, observed, and verified tides in US waters
 
-Coverage is typically specified in the Cruise/Mission Plan. In deeper water, during exploration operations, 30-50% is common. In the inshore environment, where tides, currents and sound speed are widely variable, more overlap is generally encouraged--for the purpose of making nautical charts, 200% coverage (100% overlap) is required. 
+# Coverage
+How much coverage do I need?
+
+Coverage is typically specified in the Cruise/Mission Plan. In deeper water, during exploration operations, 30-50% is common. In the inshore environment, where tides, currents and sound speed are widely variable, more overlap is generally encouraged.  For the purpose of making nautical charts, 200% coverage (100% overlap) is generally required. 
 
 If available, it is helpful to use a table or swath curve from the multibeam manufacturer to estimate how much coverage you should expect in a given depth. If one is not available (some companies hesitate to publish these as there are so many factors that contribute to swath width), then you may build one with your own data for future reference. This will allow you to see the expected swath for a given depth, pick an overlap percentage and then calculate the recommended line spacing. 
 
@@ -36,13 +46,13 @@ If available, it is helpful to use a table or swath curve from the multibeam man
 
 Once you have compiled data for your system on your platform, you can create a handy visual diagram for reference by all mappers.
 
-[Insert Charlie's sweet Okeanos coverage graphic]
+[Insert Charlie's Okeanos Explorer coverage graphic]
 
 # Acquisition
 ## Sound speed
-See the [Sound Speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) page for all the nerdy details! 
+See the [Sound Speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) page for details on this critical consideration. 
 
-It is imperative to collect sound velocity while conducting a survey. There are several different tools, many of which are described on the [Sound Speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) page. 
+It is imperative to collect sound speed at the transducers and profiles through the water column while conducting a survey. There are several different tools, many of which are described on the [Sound Speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) page. 
 1. While offshore, working in the deep ocean, 4 profiles per day are common. XBTs and UCTDs are helpful because you can conduct a profile while underway, not having to stop mapping. 
 1. While inshore, you may need significantly more--which is why moving vessel profilers are common on hydrographic survey ships/launches. They do not require the vessel to stop. 
 1. While working offshore, but in a dynamic environment (e.g Columbia River, Chesapeake Bay, Gulf Stream), you may need to conduct profiles as much as once per hour or two. 
@@ -77,7 +87,7 @@ In general, you want to do enough processing to verify that what you are seeing 
 Some vessels will perform other operations and require products to select locations for deploying other equipment. See the [Data Processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) page for suggestions. 
 
 ## Metadata
-Data is only as good as it is described. It is recommended to provide an Acquisition or Cruise Report with each survey that details information about the mission, what was completed, what was discovered or achieved. 
+Data is only as useful as its description for downstream users. It is recommended to provide an Acquisition or Cruise Report with each survey that details information about the mission, what was completed, what was discovered or achieved. 
 
 ### Examples
 1. [EX-21-01 Mapping Data Acquisition and Processing Summary Report](https://repository.library.noaa.gov/view/noaa/30738)
