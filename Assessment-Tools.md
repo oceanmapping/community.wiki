@@ -133,12 +133,12 @@ The example at right shows EM712 (blue) and EM124 (black) data colored by freque
 
 <br clear="right"/>
 
-## Gap-Filler
-Coverage trends observed during this assessment can be exported for use in the [BathyGlobe Gap-Filler](https://ccom.unh.edu/vislab/tools/gapfiller/) developed by Colin Ware at the [CCOM VisLab](https://ccom.unh.edu/vislab/projects/).
+## GapFiller
+Coverage trends observed during this assessment can be exported for use in the [BathyGlobe GapFiller](https://ccom.unh.edu/vislab/tools/gapfiller/) developed by Colin Ware at the [CCOM VisLab](https://ccom.unh.edu/vislab/projects/).
 
-Select **Export Gap Filler** button with the desired data source ('new' or 'archive') to calculate the median coverage across a number of depth bins.  This trend (in multiples of water depth) is exported to a format describing the achieved coverage for line planning with that particular vessel or multibeam system using the Gap-Filler app.
+Select **Export Gap Filler** button with the desired data source ('new' or 'archive') to calculate the median coverage across a number of depth bins.  This trend (in multiples of water depth) is exported to a format describing the achieved coverage for line planning with that particular vessel or multibeam system using the GapFiller app.
 
-In the example below, the coverage trend for Gap-Filler is shown as black dots.  This particular dataset (collected during sea acceptance trials) revealed coverage trends that would exceed hard-coded limits (5000 m) in the acquisition software; these limits were updated by the manufacturer to support the wider achievable coverage.
+In the example below, the coverage trend for GapFiller is shown as black dots.  This particular dataset (collected during sea acceptance trials) revealed coverage trends that would exceed hard-coded limits (5000 m) in the acquisition software; these limits were updated by the manufacturer to support the wider achievable coverage.
 
 ![Swath coverage trend exported to GapFiller](https://github.com/oceanmapping/community/blob/main/swath%20coverage%20example%20gap%20filler%20export.png)
 
