@@ -134,7 +134,7 @@ The example at right shows EM712 (blue) and EM124 (black) data colored by freque
 <br clear="right"/>
 
 ## Gap-Filler
-Coverage trends observed during this assessment can be exported for use in the [BathyGlobe](https://bathyglobe.ccom.unh.edu/) Gap-Filler [link pending] developed by Colin Ware at the [CCOM VisLab](https://ccom.unh.edu/vislab/projects/).
+Coverage trends observed during this assessment can be exported for use in the [BathyGlobe Gap-Filler](https://ccom.unh.edu/vislab/tools/gapfiller/) developed by Colin Ware at the [CCOM VisLab](https://ccom.unh.edu/vislab/projects/).
 
 Select **Export Gap Filler** button with the desired data source ('new' or 'archive') to calculate the median coverage across a number of depth bins.  This trend (in multiples of water depth) is exported to a format describing the achieved coverage for line planning with that particular vessel or multibeam system using the Gap-Filler app.
 
