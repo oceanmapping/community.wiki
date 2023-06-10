@@ -65,8 +65,8 @@ Recommended settings for typical surveys will depend on the systems that are bei
 
 ### Filters
 **Penetration Filter Strength**: Kongsberg recommends that you keep the penetration filter **OFF** unless you actually observe penetration issues. The penetration filter forces the bottom detector to look for a weaker signal shallower than the strongest and best bottom candidate. Penetration issues will be visible in the Water Column window -- the bottom detections around nadir will start tracking on subbottom layers. In areas without penetration, this filter may lead to detections above the bottom. This may show up as 'lifted' seafloor along nadir going up and down slopes; in this case, the penetration filter is leading to tracking on strong sidelobes from up-slope.
-
-![ExampleMistracking_fromKM_Annotated](https://github.com/oceanmapping/community/assets/80911286/7f6ff852-3e84-433c-82cf-7c3f4395ac63)  
+ 
+![ExampleMistracking_fromKM_AnnotatedResized](https://github.com/oceanmapping/community/assets/80911286/8116e91c-cc51-4e01-ae58-6fa2f42cc72f)  
 Example of penetration visible in the Water Column window. The bottom detections are 'latching on' to sub-surface layers.
 
 ![BottomDetect_WeakerSignal_Annotated](https://github.com/oceanmapping/community/assets/80911286/3aae1f91-b48a-47ee-a368-68c54481d681)  
