@@ -80,6 +80,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [Awesome Hydrospatial](https://github.com/monocilindro/Awesome-Hydrospatial) - a library of open-source software related to seafloor mapping
 1. [Free and Offline Mapping Software](https://mapscaping.com/free-and-offline-mapping-software/) - focused on free GIS resources
 1. [Cloud Compare](https://www.danielgm.net/cc/) - a tool for visualizing multibeam data and doing simple analysis.
+1. [kepler.gl](https://kepler.gl) - geospatial analysis tool for large-scale data sets.
 
 
 ## Best practices
