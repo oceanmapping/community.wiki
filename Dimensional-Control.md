@@ -35,6 +35,16 @@ Manufacturers specify the survey tolerances required to meet sensor performance 
 
 [Add references to survey tolerances]
 
+| Manufacturer | Sensor orientation        | Survey accuracy required                       | Source                 |
+|:-------------|:--------------------------|:-----------------------------------------------|:-----------------------|
+| Kongsberg    | EM124 TX/RX array XYZ     | X: 0.05 m, Y: 0.05 m, Z: 0.02 m                | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/EM124%20installation%20survey%20accuracy%20requirements.PNG)|
+| Kongsberg    | EM124 TX array angle      | Pitch: 0.05 deg, Roll: 0.20 deg, Hdg: 0.10 deg | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/EM124%20installation%20survey%20accuracy%20requirements.PNG)|
+| Kongsberg    | EM124 RX array angle      | Pitch: 0.20 deg, Roll: 0.02 deg, Hdg: 0.10 deg | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/EM124%20installation%20survey%20accuracy%20requirements.PNG)|
+| Kongsberg    | EM124 motion sensor XYZ   | X: 0.05 m, Y: 0.05 m, Z: 0.05 m                | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/EM124%20installation%20survey%20accuracy%20requirements.PNG)|
+| Kongsberg    | EM124 motion sensor angle | Pitch: 0.05 deg, Roll: 0.02 deg, Hdg: 0.10 deg | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/EM124%20installation%20survey%20accuracy%20requirements.PNG)|
+
+
+
 # System Geometry Review
 The survey report should present offsets for clearly defined points on the vessel (e.g., benchmarks) and sensors (e.g., reference targets) for correct interpretation and configuration of sensor software.
 
