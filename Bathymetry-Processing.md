@@ -3,10 +3,10 @@ Options for checking and processing multibeam data, from quick grids for ROV div
 # Processing software
 There are several options for processing multibeam data; some of the most common packages are listed below in alphabetical order.  The selection of a processing package depends on budget, format compatibility, skill level and experience.
 
-* [CARIS HIPS & SIPS](http://www.teledynecaris.com/en/products/hips-and-sips/) - immense capability; standard software used by NOAA Office of Coast Survey and others for nautical chart production in the US
+* [CARIS HIPS & SIPS](http://www.teledynecaris.com/en/products/hips-and-sips/) - standard software used by NOAA Office of Coast Survey and others for bathymetry processing and nautical chart production in the US
 * [Kluster](https://github.com/noaa-ocs-hydrography/kluster) - open source; in development by NOAA with focus on Kongsberg and Applanix data
 * [MB-SYSTEM](https://www.mbari.org/products/research-software/mb-system/) - open source; commonly used for automated / scripted processing of data from AUVs and other vehicles
-* [QPS Qimera](https://www.qps.nl/qimera/) - commonly used by the UNOLS fleet and ocean exploration programs; full capability for expert users with simple processing paths for non-experts (e.g., new watchstanders, interns)
+* [QPS Qimera](https://www.qps.nl/qimera/) - commonly used by the UNOLS fleet and ocean exploration programs; full capability for expert users with simpler processing paths for non-experts (e.g., new watchstanders, interns)
 * [Saber](https://www.leidos.com/sites/g/files/zoouby166/files/2021-03/PDF%20SABER%20Fact%20Sheet_0.pdf) - not as commonly used outside Leidos
 * [SonarScope](https://www.flotteoceanographique.fr/en/Facilities/Shipboard-software/Analyse-et-traitement-de-l-information/SonarScope) - Matlab-based multibeam processing package from IFREMER
 
