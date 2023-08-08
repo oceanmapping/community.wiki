@@ -14,7 +14,6 @@ There are several options for processing multibeam data; some of the most common
 Software for checking multibeam data quality and completeness from acquisition and through final surfaces.
 
 * [QAX](https://www.ausseabed.gov.au/QAX) - a joint project between AusSeabed, NOAA, and CCOM (see project on [GitHub](https://github.com/ausseabed/qax))
-* [Iskaffe](https://github.com/alexschimel/Iskaffe) - free and open-source app to help assess the quality of the seafloor backscatter data acquired by multibeam echosounders
 
 # Seafloor characterization
 Software for characterizing and/or classifying seafloor by morphology, backscatter, and other parameters.  These options expand upon built-in tools available in some multibeam data processing packages listed above.
