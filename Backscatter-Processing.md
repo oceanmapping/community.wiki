@@ -22,5 +22,5 @@ Research and field operations are rapidly evolving to improve backscatter inform
 1. QPS FMGT
 
 ## Relevant articles/reports
-* [Schimel ACG, Beaudoin J, Parnum IM, Le Bas T, Schmidt V, Keith G, Ierodiaconou D. 2018. Multibeam sonar backscatter data processing. Marine Geophysical Research 39:121–137](https://ccom.unh.edu/sites/default/files/publications/Schimel2018_Article_MultibeamSonarBackscatterDataP.pdf)
-* [Masetti G, Calder BR, Hughes Clarke JE. 2017. Methods for artifact identification and reduction in acoustic backscatter mosaicking. US HYDRO 2017, March 20-23](http://ccom.unh.edu/sites/default/files/publications/Us_hydro_2017_-_Masetti_-_Artifact_reduction_in_mosaics.pdf)
+* [Multibeam sonar backscatter data processing](https://ccom.unh.edu/sites/default/files/publications/Schimel2018_Article_MultibeamSonarBackscatterDataP.pdf) (Schimel ACG, Beaudoin J, Parnum IM, Le Bas T, Schmidt V, Keith G, Ierodiaconou D. 2018)
+* [Methods for artifact identification and reduction in acoustic backscatter mosaicking](http://ccom.unh.edu/sites/default/files/publications/Us_hydro_2017_-_Masetti_-_Artifact_reduction_in_mosaics.pdf) (Masetti G, Calder BR, Hughes Clarke JE. 2017)
