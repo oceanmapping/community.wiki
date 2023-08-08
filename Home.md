@@ -78,6 +78,8 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [Ocean Data Tools](https://github.com/OceanDataTools) - tools for data acquisition, management and event logging, including OpenRVDAS, OpenVDM and Sealog
 1. [GMRT Tiler](https://github.com/gmrt-org/GMRT-Tiler/wiki) - a package for comparing processed data to the [GMRT](https://www.gmrt.org/about/) grid to identify issues with sound velocity, etc., and ensure suitability for archive
 1. [MB-SYSTEM](https://www.mbari.org/products/research-software/mb-system/) - an open source package commonly used for automated / scripted processing of data from AUVs and other vehicles
+1. [CoFFee](https://github.com/alexschimel/CoFFee) - a free and open-source MATLAB toolbox (i.e. libary of functions) for reading multibeam sonar raw data files, visualizing their contents, and applying various processsing algorithms. Currently in development. It serves as the engine for several apps/GUIs designed for specific applications, such as [Iskaffe](https://github.com/alexschimel/Iskaffe) for multibeam backscatter data QC.
+1. [themachinethatgoesping](https://github.com/themachinethatgoesping) is a python library to perform advanced processing of multibeam and singlebeam echosounder data. Currently in development.
 1. [Awesome Hydrospatial](https://github.com/monocilindro/Awesome-Hydrospatial) - a library of open-source software related to seafloor mapping
 1. [Free and Offline Mapping Software](https://mapscaping.com/free-and-offline-mapping-software/) - focused on free GIS resources
 1. [Cloud Compare](https://www.danielgm.net/cc/) - a tool for visualizing multibeam data and doing simple analysis.
