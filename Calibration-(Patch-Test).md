@@ -1,3 +1,6 @@
+# Seeking Contributors
+This section is under development. If you have expertise in calibration (patch testing), please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor today!
+
 # Overview
 [IN DEVELOPMENT]
 
