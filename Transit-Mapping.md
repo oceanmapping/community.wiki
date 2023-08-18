@@ -1,3 +1,6 @@
+# Seeking Contributors
+This section is under development. If you have expertise in transit mapping, please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor today!
+
 # Overview
 Vessels in transit routinely cross unmapped (or poorly mapped) regions of the planet.  Transits offer important opportunities to **map the gaps** and verify sonar performance prior to science missions.
 
