@@ -1,3 +1,6 @@
+# Seeking Contributors
+This section is under development. If you have expertise in water column mapping, please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor today!
+
 # Overview
 Water column (or midwater) mapping involves recording backscatter information during the propagation time between transmission and seafloor detection.  
 
