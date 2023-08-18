@@ -1,3 +1,6 @@
+# Seeking Contributors
+This section is under development. If you have expertise in backscatter processing, please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor today!
+
 # Overview
 There is growing interest in seafloor backscatter information for a variety of purposes, from hazard detection through habitat mapping.
 
