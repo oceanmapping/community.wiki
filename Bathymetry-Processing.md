@@ -1,3 +1,7 @@
+# Seeking Contributors
+This section is under development. If you have expertise in bathymetry processing, please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor today!
+
+# Overview
 Options for checking and processing multibeam data, from quick grids for ROV dive planning before breakfast to careful post-processing for incorporation into the global compilations.
 
 # Processing software
