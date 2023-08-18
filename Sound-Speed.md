@@ -1,3 +1,6 @@
+# Seeking Contributors
+This section is under development. If you have expertise in sound speed profiling and processing, please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor today!
+
 # Overview
 The sound speed environment fundamentally impacts the operation of a multibeam system.  This environment is always changing, and care must be taken to sufficiently capture its variability.   
 
