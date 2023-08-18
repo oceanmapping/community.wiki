@@ -1,3 +1,7 @@
+# Seeking Contributors
+This section is under development. If you have expertise in multibeam data acquisition, please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor today!
+
+# Overview
 Resources for planning and conducting a multibeam survey.
 
 Add / modify topics as needed. This page is not going to be a one-size-fits-all SOP, as platforms, systems, and survey requirements vary wildly.  These resources may be split into different pages as they grow.
