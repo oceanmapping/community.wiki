@@ -335,7 +335,7 @@ The tide record will be plotted under the **Tide** tab, and the values applied t
 Import crosslines in .all or .kmall format with the **Add Crosslines** button.  Multiple files or directories of crosslines can be added.
 
 ## Plotting
-The **Calc Accuracy** Button will become active after a reference grid and at least one crossline are loaded.  The density grid and tide file are optional, but recommended for processing.
+The **Calc Accuracy** Button will become active after a reference grid and at least one crossline are loaded.  The density grid and tide file are recommended but not required for processing.
 
 Note that only _selected_ files will be processed when the **Calc Accuracy** button is selected.  It may be helpful to work with small batches of crosslines with identical runtime parameters.
 
@@ -354,7 +354,20 @@ For instance, the raw crossline files may include outliers that would be readily
 1. Depth difference from the reference grid (meters or %WD)
 1. Backscatter (reflectivity as recorded in the raw file; remove very high or low values)
 
-It is recommended that crossline files are acquired with consistent runtime parameters.  However, if multiple depth modes are detected in a crossline, the user may filter among the available modes detected in the files.
+It is strongly recommended that crossline files are acquired with consistent runtime parameters.  However, if multiple depth modes are detected in a crossline, the user may filter among the available modes detected in the files.
+
+Other filters provide additional control and flexibility for plotting:
+1. Depth Mode (e.g., if crosslines were run in Auto mode and the Depth Mode changed during data collection)
+    1. If more than one mode is present in the crosslines, the user must select the desired mode to plot from the filter menu
+1. Minimum sounding count per one-degree bin; bins with fewer soundings will not be plotted
+1. Swath flattening to emulate a 'no refraction' condition, with options for preserving the mean bias or forcing it to zero
+    1. Left: Crossline results showing major refraction impacts
+    1. Right: Same results plotted with a 'flattened' mean bias curve to better visualize the distribution of soundings
+        1. In this case, the mean bias is calculated from the central portion of the swath (+/-40 deg, user-selectable)
+
+<img src="https://github.com/oceanmapping/community/blob/main/crossline%20flatten%20example%20with%20refraction.png" width="600">
+<img src="https://github.com/oceanmapping/community/blob/main/crossline%20flatten%20example%20with%20mean%20bias%20preserved.png" width="600">
+
 
 ## Saving
 After filtering and adjusting the ancillary plot parameters (title, optional text, etc.), the accuracy result plots can be saved using the Save Plot button.  Reference surface and tide plots can be saved with the 'Save' (hard disk) icon on each plot tab.  Future development will include automatic plot exports and archiving the accuracy results for comparison across systems and platforms.
