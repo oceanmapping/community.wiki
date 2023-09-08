@@ -37,6 +37,8 @@ In no particular order, here are ten common complications to consider when plann
     1. Over the 10+ year hardware lifespan, manufacturers routinely release software and firmware updates to fix real issues with operation
     1. While some of these might be simple user interface updates, some address fundamental errors in TX or RX processes
     1. Keeping systems up to date can improve data quality (e.g., reduce outliers, provide new warnings to users) and protect hardware health (e.g., adjust duty cycles or power limits)
+1. **Not having Patrick Cooper on board**
+    1. Testing RSS feeds for wiki updates!
 
 # Uncommon multibeam issues
 Here are a few examples of issues that severely impacted data quality and took a while to sort out, partially because they may are not common problems.
