@@ -7,7 +7,7 @@ The sound speed environment fundamentally impacts the operation of a multibeam s
 Data quality depends directly on acquiring and applying correct sound speed information at the transducer (or the 'surface') and in the water column.  There are no replacements for in situ measurements.
 
 # Transducer
-Sound speed at the transducer face directly affects the beamforming and beamsteering capabilities of a multibeam echosounder.  Most, if not all, multibeam echosounders require transducer sound speed information to enable transmission or allow acquisition.  **_A fixed value should never be used during normal survey operations._**
+Sound speed at the transducer face [directly affects the beamforming and beamsteering capabilities](https://www.mdpi.com/1996-1073/14/17/5267) of a multibeam echosounder.  Most, if not all, multibeam echosounders require transducer sound speed information to enable transmission or allow acquisition.  **_A fixed value should never be used during normal survey operations._**
 
 This is typically measured directly (e.g., Reson SVP-70 probe) or calculated from temperature and salinity data (e.g., Seabird SBE45 thermosalinograph). 
  The sensor is typically mounted in one of two configurations:
