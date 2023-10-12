@@ -29,6 +29,7 @@ Links to data repositories and planning resources
 1. [SmartMap](https://www.hydroffice.org/smartmap/) - sound speed forecasting and line planning web service  
 1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - web map apps for CCOM-related data products; also available to integrate with ESRI Arc Pro/Online
 1. [AusSeabed Survey Coordination](https://www.ausseabed.gov.au/survey-coordination-tool) - identify areas of interest and coordinate survey plans within Australian waters
+1. [Multibeam Survey Plan for Scientists](https://docs.google.com/document/d/1FSebk7vng6YcwCU6bnDFTM10T517JpF9pzSm9GoxZoA/edit?usp=sharing) - a template for helping science parties communicate their survey priorities (copy and modify for each ship)
 
 ## Creating line plans
 Helpful tools for converting and translating waypoints
