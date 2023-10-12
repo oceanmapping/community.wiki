@@ -13,6 +13,7 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
+1. Check out the [Multibeam Survey Planning Template](https://github.com/oceanmapping/community/wiki/Data-Acquisition#planning-surveys) to help science parties define their mapping goals
 1. Help out your navigators with the [ECDIS Converter](https://github.com/oceanmapping/community/wiki/Assessment-Tools#ecdis-converter) for survey line plans
 1. Share non-commercial news under the [Community Announcements and Awareness](https://github.com/oceanmapping/community/discussions/categories/community-announcements-and-awareness) section
 1. Concatenate files in the [File Trimmer](https://github.com/oceanmapping/community/wiki/Assessment-Tools) (e.g., for patch test processing)
