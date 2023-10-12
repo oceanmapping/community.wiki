@@ -25,7 +25,7 @@ Links to data repositories and planning resources
 1. [SCUFN](https://www.gebco.net/about_us/committees_and_groups/scufn/) - find a seafloor feature name, or submit a name for a new seafloor feature!
 
 ## Planning surveys
-1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels) - 
+1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels) - predicted and verified tides for planning and processing
 1. [SmartMap](https://www.hydroffice.org/smartmap/) - sound speed forecasting and line planning web service  
 1. [UNH Map Portal](https://maps.ccom.unh.edu/portal/home/) - web map apps for CCOM-related data products; also available to integrate with ESRI Arc Pro/Online
 1. [AusSeabed Survey Coordination](https://www.ausseabed.gov.au/survey-coordination-tool) - identify areas of interest and coordinate survey plans within Australian waters
