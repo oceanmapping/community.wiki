@@ -65,7 +65,7 @@ Quick and easy processing to show daily progress and check sonar performance
 
 # Post-transit steps
 ## Processing
-Minimal data quality standards for contributing to the global grids, and resources to achieve or exceed these. GMRT Tools are especially well suited for processing transit data because it enables the comparison of data with underlying QA/QC'd data.
+Minimal data quality standards for contributing to the global grids, and resources to achieve or exceed these. [GMRT Tools](https://github.com/gmrt-org/GMRT-Tiler/wiki) are especially well suited for processing transit data because it enables the comparison of data with underlying QA/QC'd data.
 
 ## Data submission
 Any transit data acquired aboard US Academic Research Vessels will be delivered to the NOAA/NCEI archive through the R2R Program. Once data are made publicly available, they will be processed by one (or many) groups interested in integrating the data. Once data are processed, it is recommended that processed data are shared in GSF (Generic Sonar Format) files which will enable additional processing and/or corrections if necessary.
