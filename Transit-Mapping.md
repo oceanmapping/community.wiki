@@ -20,15 +20,9 @@ Typical constraints during transits include:
 1. limited route planning control for scientific objectives between ports
 
 # Resources
-The resources below are intended to address the challenges of transit mapping identified above, with the goal of providing high-quality bathymetry that can be incorporated into the global grids.
 
-## Global grids
-For broader data searches, see [Finding existing data](https://github.com/oceanmapping/community/wiki/Data-Acquisition#finding-existing-data)
-
-[NEEDS ATTN]
-For streamlined compilations for the presence or absence of modern multibeam data, consider the following resources:
-1. [GEBCO data products](https://www.gebco.net/data_and_products/)
-2. [GMRT mask coverage](https://www.gmrt.org/)
+## Existing Data Coverage
+Evaluating global bathymetry data gaps and establishing mapping priorities relies on geospatial information and descriptive parameters that can inform decision-making processes. Geospatial representations that delineate where data have been collected offer first-order information,  but additional metadata is necessary to meet use-case and mission priorities. Data availability, data quality, data resolution, and data density are important considerations that may have variable relevance based on use-case.   The IHO Data Center for Digital Bathymetry (IHO-DCDB), operated by NOAA on behalf of the IHO, offers an [interactive map-based data viewer](https://www.ncei.noaa.gov/maps/iho_dcdb/) that combines data coverage information from multiple international data sources to help suport the discovery and access of bathymetry data. These coverage layers are continually expanding as new data are acquired, and provide the most comprehensive information about global bathymetry data coverage. Information about the extent of data that have been integrated into various bathymery compilations, such as GEBCO, GMRT, EMODnet, and AusSeabed is available directly from each synthesis and represents data that have been reviewed, vetted and integrated. 
 
 
 ## Route planning with GeoMapApp
