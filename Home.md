@@ -62,7 +62,7 @@ See the [Water Column Mapping](https://github.com/oceanmapping/community/wiki/Wa
 1. Midwater Mapping Working Group
 
 ## Subbottom profiling
-1. [Sub-bottom Profiler Guidelines](https://pid.geoscience.gov.au/dataset/ga/148826)
+1. [Australian Sub-bottom Profiler Guidelines](https://pid.geoscience.gov.au/dataset/ga/148826)
 
 ## Positioning
 Positioning topics
@@ -91,7 +91,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [IHO-IO GEBCO Cookbook](https://www.gebco.net/data_and_products/gebco_cook_book/) - a technical reference manual focused on how to build grids
 1. [NOAA OER Deepwater Exploration Mapping](https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) - a reference for NOAA OER mapping operations on the NOAA Ship *Okeanos Explorer*
 1. [Australian Multibeam Guidelines](https://www.ausseabed.gov.au/resources/guidelines) - a technical reference manual focused on multibeam operations
-1. [Sub-bottom Profiler Guidelines](https://pid.geoscience.gov.au/dataset/ga/148826)
+1. [Australian Sub-bottom Profiler Guidelines](https://pid.geoscience.gov.au/dataset/ga/148826)
 ## Helpful presentations and papers
 1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
 1. [Rolling Deck to Repository Overview](https://www.unols.org/sites/default/files/202010rvt_ap04.pdf) -  2020 RVTEC
