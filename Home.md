@@ -62,7 +62,7 @@ See the [Water Column Mapping](https://github.com/oceanmapping/community/wiki/Wa
 1. Midwater Mapping Working Group
 
 ## Subbottom profiling
-Subbottom topics
+1. [Sub-bottom Profiler Guidelines](https://pid.geoscience.gov.au/dataset/ga/148826)
 
 ## Positioning
 Positioning topics
