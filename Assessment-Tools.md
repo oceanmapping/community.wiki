@@ -15,7 +15,7 @@ The standalone Python apps are available through several avenues for different u
     1. The zipped packages are not available through GitHub due to file size limits.
 
 1. **GitHub users**: apps and libraries are packaged in the [multibeam_tools_distribution](https://github.com/MBAdv/multibeam_tools_distribution) repository.
-    1. Due to GitHub's file size limits, these are not zipped and may be more cumbersome to download for normal use.
+    1. Due to GitHub's file size limits, these are not zipped and may be more cumbersome to download for normal use. Versions may be lagging behind the Google Drive distribution due to (user) errors working with GitHub.
 
 1. **Python folks**: source code is available in the [multibeam_tools](https://github.com/MBAdv/multibeam_tools) repository.
 
