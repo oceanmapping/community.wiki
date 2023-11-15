@@ -13,11 +13,11 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
+1. Find proven multibeam test sites at the [MBES Test Site Database](https://arcg.is/HP9Hf0) (and [contact us](mailto:omcadmin@ccom.unh.edu) to add yours!)
 1. Check out the [Multibeam Survey Planning Template](https://github.com/oceanmapping/community/wiki/Data-Acquisition#planning-surveys) to help science parties define their mapping goals
 1. Help out your navigators with the [ECDIS Converter](https://github.com/oceanmapping/community/wiki/Assessment-Tools#ecdis-converter) for survey line plans
 1. Share non-commercial news under the [Community Announcements and Awareness](https://github.com/oceanmapping/community/discussions/categories/community-announcements-and-awareness) section
 1. Concatenate files in the [File Trimmer](https://github.com/oceanmapping/community/wiki/Assessment-Tools) (e.g., for patch test processing)
-1. [Sound Speed Manager](https://www.hydroffice.org/soundspeed/) now supports World Ocean Atlas 2018!
 1. The [Swath Coverage Plotter](https://github.com/oceanmapping/community/wiki/Assessment-Tools) now tracks changes in multibeam settings and offsets
 1. Added a [Wishlist](https://github.com/oceanmapping/community/wiki/Contributing#wish-list) for priority topics - chime in!
 1. Started a [Software Updates](https://github.com/oceanmapping/community/wiki/Software-Updates) page to easily find the latest versions of common mapping software
