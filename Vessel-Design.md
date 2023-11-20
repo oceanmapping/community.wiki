@@ -10,7 +10,7 @@ This page highlights a handful of design factors that are paramount for mapping:
 1. [Drop keel design](#drop-keel-design)
 1. [Antenna installation](#antenna-installation)
 
-**Mappers and vessel designers are encouraged to provide examples (both 'good' and 'bad' are useful) and add other factors that should be considered.**
+**Mappers and designers are encouraged to add examples (both 'good' and 'bad' are useful) and other factors that are difficult or impossible to address after construction.**
 
 # Bubbles
 ## Bubble generation
