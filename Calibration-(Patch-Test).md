@@ -78,12 +78,21 @@ Accordingly, it is important to conduct independent patch tests for all navigati
 1. Logging both navigation sources with patch test values applied ensures these offsets are available in the raw data; this can significantly simplify downstream troubleshooting of any complications with the primary navigation source and re-application of the secondary source if needed
     1. This is especially important if multibeam data are not being processed quickly after acquisition; many mapping datasets have been 'saved' by the secondary, fully patch-tested navigation source when an issue arose with the primary source that was not detected during acquisition
 
-Vessels with multiple navigation sources should prioritize their patch test planning as follows:
+After verification of all offsets from the vessel survey (see https://github.com/oceanmapping/community/wiki/Dimensional-Control[Dimensional Control](https://github.com/oceanmapping/community/wiki/Dimensional-Control), vessels with multiple navigation sources should prioritize their patch test planning as follows:
 
-1. Calibration with the primary navigation source applied in real time
-    1. Logging of the secondary navigation source is encouraged for comparison
+1. Calibration with the **primary **navigation source applied in real time
+1. Calibration with the **secondary **navigation source applied in real time
+1. Verification (repeat calibration with initial results applied in multibeam configuration)
+    1. This can be done for each system in order of priority, as time allows
 
+In both cases, only the 'applied' or 'active' navigation source changes.  All navigation sources are still logged to the raw files, if possible (this may depend on vessel network constraints).
 
+## Changing active navigation sources
+Switching the active navigation source is highly vessel-specific, depending on network setup and software versions.  For example, see [Selecting active navigation sources in SIS 4](https://github.com/oceanmapping/community/blob/main/Selecting%20active%20navigation%20sources%20in%20SIS%20-%20MGL2301%20example.pdf) for an overview of an EM122 installation with POS MV and Seapath navigation sources.
+
+It is imperative that the PPS timing source and format be updated to match the active navigation system.  See the table of [PPS conventions](https://github.com/oceanmapping/community/wiki/Dimensional-Control#sensors) for common installations.
+
+Regardless of differences in the interfaces across software versions, the operator must ensure that the position, attitude, attitude velocity, and timing sources are consistent for the desired active navigation system. Patch testing (or surveying) with inconsistencies across these sources can cause data quality issues that are not addressable in post-processing. It is highly recommended to practice switching the active navigation source routinely to ensure smooth transition when necessary during survey, with review during post-processing to identify any obvious issues or mismatches between the data sources.
 
 # Processing
 Notes on processing in Qimera, SIS, Caris, etc.
