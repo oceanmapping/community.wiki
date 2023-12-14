@@ -84,11 +84,15 @@ More details on site submission are in development (e.g., a Google Form for subm
 Acquiring patch test lines
 
 ## Active navigation source
-The 'active' navigation source generally provides the following components for real-time application:
-1. Position (e.g., latitude and longitude at a reference point consistent with MBES configuration)
-1. Attitude (e.g., roll, pitch, heading, and heave at a reference point consistent with MBES configuration)
-1. Attitude velocity (i.e., _rates_ of rotation, assumed to apply uniformly to the whole vessel)
-1. Timing (e.g., PPS signal and ZDA messages)
+The 'active' navigation source provides the following components for real-time application:
+1. Position (latitude and longitude)<sup>1</sup>
+1. Attitude (roll, pitch, heading)<sup>2</sup>
+1. Attitude velocity (_rates_ of rotation)<sup>2</sup>
+1. Heave (vertical displacement from a reference level)<sup>1</sup>
+1. Timing (PPS signal and ZDA messages)
+
+<sup>1</sup>Position and heave are valid at a reference point that must be consistent with MBES configuration<br>
+<sup>2</sup>Attitude and attitude velocity are assumed to apply uniformly for the whole vessel and mapping system
 
 All navigation data are used in real time by the multibeam echosounder, including some data streams that cannot be adjusted or reapplied in post-processing (even if logged).  For example, attitude velocity is used by some systems during the RX cycle to correct for Doppler shifts perceived by individual transducer elements due to rotation of the vessel and RX array.  This data stream has a fundamental impact on bottom detection and generally cannot be reprocessed after acquisition.
 
