@@ -83,9 +83,9 @@ Accordingly, it is important to conduct independent patch tests for all navigati
 
 After verification of all offsets from the vessel survey (see https://github.com/oceanmapping/community/wiki/Dimensional-Control[Dimensional Control](https://github.com/oceanmapping/community/wiki/Dimensional-Control), vessels with multiple navigation sources should prioritize their patch test planning as follows:
 
-1. Calibration with the **primary **navigation source applied in real time
-1. Calibration with the **secondary **navigation source applied in real time
-1. Verification (repeat calibration with initial results applied in multibeam configuration)
+1. Calibration with the **primary** navigation source applied in real time
+1. Calibration with the **secondary** navigation source applied in real time
+1. Verifications (repeat calibrations with initial results applied in multibeam configuration)
     1. This can be done for each system in order of priority, as time allows
 
 In both cases, only the 'applied' or 'active' navigation source changes.  All navigation sources are still logged to the raw files, if possible (this may depend on vessel network constraints).
