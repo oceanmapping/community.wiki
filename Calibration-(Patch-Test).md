@@ -65,6 +65,21 @@ Note there are cases in which the motion sensor offsets are known more confident
 # Planning
 Add topics on pre-patch test review, site selection, and settings.
 
+## MBES Test Site Database
+Colleagues from the MAC and NOAA have started to organize proven multibeam assessment sites into the [MBES Test Site Database](https://arcg.is/1GC04u0).  Each site includes links to waypoints and any available settings or reports.  This is a work in progress with some ongoing discussion about how to organize sites by depth and frequency (i.e., in a model-agnostic way).  New sites will be added as they are developed or re-organized from previous SAT/QAT efforts.
+
+The database is intended to simplify the selection of assessment sites near a vessel's operating areas and transit routes, saving significant planning effort and leading to repeat use of these sites to make more meaningful comparisons across ships and installations.
+
+Toward this end, operators are encouraged to use the existing sites, provide feedback, and add information for new sites serving any multibeam assessment purpose:
+
+1. Calibration (patch test)
+1. Accuracy testing
+1. Swath coverage assessment
+1. Backscatter normalization
+1. (Potential: EK60/80 calibration sites)
+
+More details on site submission are in development (e.g., a Google Form for submitting waypoints and any related reports or example from vessels using a site).  In the meantime, please reach out to the [Multibeam Advisory Committee](mailto:mac-help@unols.org) or the [OMC Admins](mailto:omcadmin@ccom.unh.edu) with any site information you'd like to share.
+
 # Data collection
 Acquiring patch test lines
 
@@ -81,7 +96,7 @@ Accordingly, it is important to conduct independent patch tests for all navigati
     1. This can significantly simplify downstream troubleshooting of any complications with the primary navigation source and re-application of the secondary source, if needed
     1. This is especially important if multibeam data are not being processed quickly after acquisition; many mapping datasets have been 'saved' by the secondary, fully patch-tested navigation source when a) an issue arose with the primary source that was not detected during acquisition, and/or b) there was no opportunity to patch test the 'backup' system after detection of an issue
 
-After verification of all offsets from the vessel survey (see https://github.com/oceanmapping/community/wiki/Dimensional-Control[Dimensional Control](https://github.com/oceanmapping/community/wiki/Dimensional-Control), vessels with multiple navigation sources should prioritize their patch test planning as follows:
+After verification of all offsets from the vessel survey (see [Dimensional Control](https://github.com/oceanmapping/community/wiki/Dimensional-Control)), vessels with multiple navigation sources should prioritize their patch test planning as follows:
 
 1. Calibration with the **primary** navigation source applied in real time
 1. Calibration with the **secondary** navigation source applied in real time
