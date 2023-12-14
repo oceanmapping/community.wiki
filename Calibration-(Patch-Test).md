@@ -68,6 +68,23 @@ Add topics on pre-patch test review, site selection, and settings.
 # Data collection
 Acquiring patch test lines
 
+## Active navigation source
+All navigation data are used in real time by the multibeam echosounder, including some data streams that cannot be adjusted or reapplied in post-processing (even if logged).  For example, attitude velocity is used by some systems during the RX cycle to correct for Doppler shifts perceived by individual transducer elements due to rotation of the vessel and RX array.  This data stream has a fundamental impact on bottom detection and generally cannot be reprocessed after acquisition.
+
+Accordingly, it is important to conduct independent patch tests for all navigation systems that could be placed into service for the following reasons:
+
+1. Some attitude data are applicable only in real time, meaning a 'backup' navigation source cannot be fully reapplied in post-processing
+1. Opportunities to patch test a 'backup' navigation system may be limited or non-existent when it (eventually) needs to be put into service
+1. Logging both navigation sources with patch test values applied ensures these offsets are available in the raw data; this can significantly simplify downstream troubleshooting of any complications with the primary navigation source and re-application of the secondary source if needed
+    1. This is especially important if multibeam data are not being processed quickly after acquisition; many mapping datasets have been 'saved' by the secondary, fully patch-tested navigation source when an issue arose with the primary source that was not detected during acquisition
+
+Vessels with multiple navigation sources should prioritize their patch test planning as follows:
+
+1. Calibration with the primary navigation source applied in real time
+    1. Logging of the secondary navigation source is encouraged for comparison
+
+
+
 # Processing
 Notes on processing in Qimera, SIS, Caris, etc.
 
