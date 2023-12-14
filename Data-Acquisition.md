@@ -65,6 +65,13 @@ It is imperative to collect sound speed at the transducers and profiles through 
 
 It is important to monitor the data as it is coming in--the Kongsberg SIS software allows the user to see when there is "too great" a difference between the probe and the recent profile, which is very helpful to signal that a new cast is needed. It is also important to examine the data as it is being collected (where practicable!) to ensure that there are no significant velocity artifacts. By collecting lots of profiles, you then have the option to select different profiles (e.g. nearest in time or distance) in post-processing, according to whichever profile reduces artifacts the most. 
 
+## Navigation sources
+For vessels with multiple navigation sources, it is imperative that the active position, attitude, attitude velocity, and timing sources are consistent during acquisition.  See this example of [selecting active navigation sources](https://github.com/oceanmapping/community/blob/main/Selecting%20active%20navigation%20sources%20in%20SIS%20-%20MGL2301%20example.pdf) as an overview of the sources that must be valid and selected consistently.
+
+Secondary or 'backup' navigation sources should be logged to the raw files, if possible.  These data may be applied in post-processing if issues arise with the primary source that were not detected or resolved quickly during acquisition, potentially 'saving' the survey dataset.  Note there are some components of the active source that are applied in real time and cannot be fully applied in post-processing, even if logged (e.g., attitude velocity for Doppler correction).
+
+For this reason, it is important that all configurations and offsets for secondary or 'backup' navigation sources be fully reviewed and calibrated (patch tested) to the same standard as the primary navigation source.  Given the challenge of finding suitable time and locations for emergency patch tests, it is often most efficient and least risky to patch test all navigation sources using the same site at the start of the field season or before major survey missions. See the [MBES Test Site Database](https://arcg.is/1GC04u0) and [Calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) sections for more information, and reach out to the [OMC Admins](mailto:omcadmin@ccom.unh.edu) with any feedback or questions on these topics.
+
 ## Runtime parameters
 Recommended settings for typical surveys will depend on the systems that are being run. It is generally recommended to start with a 'baseline' or 'automatic' setup for the particular system, then dial it in according to the depth, weather conditions, substrate, etc. 
 
