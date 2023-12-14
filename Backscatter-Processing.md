@@ -18,7 +18,7 @@ Research and field operations are rapidly evolving to improve backscatter inform
 
 ## Backscatter Working Group Guidelines and Recommendations
 * [GeoHab Backscatter Working Group (BSWG)](https://geohab.org/backscatter-working-group/)
-* [BSWG Guidelines and Recommendations (May 2015)](https://geohab.org/wp-content/uploads/2018/09/BWSG-REPORT-MAY2015.pdf)
+* [BSWG Guidelines and Recommendations (May 2015)](https://doi.org/10.5281/zenodo.10089261)
 
 ## Processing guides
 1. Caris
