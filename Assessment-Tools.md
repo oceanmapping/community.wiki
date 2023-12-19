@@ -5,7 +5,7 @@ Multibeam assessment tools described here include:
 1. [Swath Accuracy Plotter](#swath-accuracy-plotter) v0.1.2
 1. [BIST Plotter](#bist-plotter) v0.2.3
 1. [File Trimmer](#file-trimmer) v0.1.5
-1. [ECDIS Converter](#ecdis-converter) v0.0.3
+1. [ECDIS Converter](#ecdis-converter) v0.0.4
 
 ## Distribution
 The standalone Python apps are available through several avenues for different users:
@@ -708,11 +708,14 @@ To concatenate .all or .kmall files:
 # ECDIS Converter
 The ECDIS Converter loads waypoint text files and exports several formats for easier ingestion into ships' navigation systems.  This can reduce the time, effort, and opportunity for error in transcribing scientists' waypoints into the bridge officers' preferred formats.
 
-Exports (as of v0.0.3) include:
+Exports (as of v0.0.4) include:
 1. ECDIS .lst and .csv formats (based on R/V Atlantis templates)
+1. ECDIS .rtz format<sup>1</sup> (based on I/B Nuyina example)
 1. SIS .asciiplan format
 1. DDD, DMM, and DMS .txt formats using labels from input files (or numbers if no labels found)
 1. DDD, DMM, and DMS .txt formats using letters for labels (preferred by some users)
+
+<sup>1</sup>RTZ format is intended for basic testing at this point, as it currently ignores waypoint labels (numbered in export) and uses default/placeholder values for vesselName, vesselMMSI, vesselIMO, and other parameters; future versions will include user inputs for vessel info and route parameters
 
 ***This application is in development and does not provide any verification for correctness of the converted waypoints.  Users are responsible for checking .lst output files for agreement with expectations and safety of navigation.  If in doubt, convert the waypoints manually or with other software.***
 
