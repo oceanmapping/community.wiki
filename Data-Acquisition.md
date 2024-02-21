@@ -52,6 +52,8 @@ If available, it is helpful to use a table or swath curve from the multibeam man
 
 Once you have compiled data for your system on your platform, you can create a handy visual diagram for reference by all mappers.
 
+For Kongsberg EM systems, this information can be found in the Product Description for the EM system. The product description can be found in the EM system installation files on your workstation: C:\Program Files\Kongsberg Maritime\EMSystem\Doc\EM. If you install Seafloor Information System (SIS) with an EM system,  you can also access this document through the documents main page, also found in the installation documents or through the SIS Help menu: C:/Program%20Files/Kongsberg%20Maritime/EMSystem/Doc/EM/EM_documents.html. Each table notes which size array is used, warm or cold ocean, and the three main types of substrates for comparison. These figures are a GUIDE, it is recommended to collect data with your system and observe the performance of your system as results may vary between platform, installation, environment and system maintenance. 
+
 [Insert Charlie's Okeanos Explorer coverage graphic]
 
 # Acquisition
