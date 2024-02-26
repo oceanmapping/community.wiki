@@ -136,7 +136,7 @@ The approach outlined above, translating water levels measured from benchmarks i
 ## Waterline worksheet
 The MAC has developed a waterline worksheet intended for Kongsberg installations.  This Google Sheet is available for others to use (and provide feedback).
 
-1. Make a copy of the (read-only) [waterline worksheet](https://docs.google.com/spreadsheets/d/1u2iNHIe9Ym3_rTUtTnIpMAJAwHDCbawl3wy2h5d3x_U/edit?usp=sharing)
+1. Make a copy of the (read-only) [waterline worksheet](https://docs.google.com/spreadsheets/d/18RuH-6TFXN0uOwjN7U-rCR3rWg1q5dJMyQjMAjSYDQw/edit?usp=sharing)
 1. Follow the instructions to update each field in green with offsets, reference points, and draft readings
 1. Configure the WL result in SIS under Installation Parameters --> Transducer Setup.
 
