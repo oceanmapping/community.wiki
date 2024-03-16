@@ -67,7 +67,7 @@ The following settings are generally recommended for Kongsberg EM systems to bes
 | **Spike filter**        | Medium      |                             |
 | **Range gate**          | Normal      |                             |
 | **Phase ramp**          | Normal      |                             |
-| **Penetration filter**  | Weak        |                             |
+| **Penetration filter**  | Off         |                             |
 | **Slope filter**        | Checked     |                             |
 | **Aeration filter**     | Unchecked   |                             |
 | **Sector tracking**     | Unchecked   |                             |
