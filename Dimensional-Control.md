@@ -92,14 +92,14 @@ Reference points are presented below for several common sensors (alphabetical or
 | Applanix IMU                  | Target on housing                           | [Applanix manual<sup>4</sup>](https://github.com/oceanmapping/community/blob/main/Applanix%20IMU%20reference%20target.PNG)|
 | iXBlue PHINS IMU              | Sensing center                              |                           |
 | Seapath MRU 5+                | Target on housing                           | [Seapath MRU manual<sup>5</sup>](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)|
-| Seapath MGC                   | Sensing center                              | [Seapath MGC manual](https://github.com/oceanmapping/community/blob/main/Pages%20from%20472872aa_mgc_compass_r-series_installation.pdf)|
+| Seapath MGC                   | Sensing center                              | [Seapath MGC manual<sup>6</sup>](https://github.com/oceanmapping/community/blob/main/Pages%20from%20472872aa_mgc_compass_r-series_installation.pdf)|
 ||
 ||
 | **Antenna**                   | **Reference Point**                         | **Source**             |
 | AeroAntenna                   | Notch 1.90 inch above base                  | [Antenna 'notch' specification](https://apollosat.com/wp-content/uploads/wpdm-cache/pdfthumbs/46382c244afb86543c0bcc1518662f53.png)|
 | Trimble (AeroAntenna) AT1675-540-TS         | Phase center 57.75 mm above base            | [Antenna specification](https://trimbletools.com/cgi-bin/Antenna.ini/display_antenna?antenna=TRM+AT1675-540TS)|
 | Trimble GA830                 | Phase center 88.8 mm above base             |  [Antenna specification](https://github.com/oceanmapping/community/blob/main/Trimble%20GA830%20antenna%20diagram%20L1%200p0885%20m%20above%20bottom.pdf)|
-| NovAtel GNSS-850              | Phase center 51.7 mm above base             | [Antenna diagram<sup>6</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
+| NovAtel GNSS-850              | Phase center 51.7 mm above base             | [Antenna diagram<sup>7</sup>](https://github.com/oceanmapping/community/blob/main/NovAtel%20GNSS%20850%20phase%20center.jpg)|
 | NovAtel GPS-702-GG            | Phase center 66.0 mm (L1) above base        | NovAtel GPS-702/701 User Guide | 
 | NovAtel GPS-702-GGG           | Phase center 65.0 mm above base             |                        |
 | NovAtel GPS-713-GGG-N         | Phase center 61.5 mm (L1) above base        | [Antenna specification](https://hexagondownloads.blob.core.windows.net/public/Novatel/assets/Documents/Papers/GPS-713-GGGL-N-GPS-713-GGG-N-GM-14915135-UG/GPS-713-GGGL-N-GPS-713-GGG-N-GM-14915135-UG.pdf)|
@@ -117,7 +117,8 @@ Reference points are presented below for several common sensors (alphabetical or
 1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
 1. Bracket reference point, if applicable; otherwise, alongship position of TX array center and athwartship/vertical positions of RX array center (see Reson spec)
 1. Applanix POS MV v5 manual (Rev. 4, section 2-8 / p. 44)
-1. Seapath [mounting wizard](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target%20in%20setup%20wizard.PNG) indicates offsets to target on housing
+1. Seapath MRU [mounting wizard](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target%20in%20setup%20wizard.PNG) indicates offsets to target on housing
+1. Seapath MCG configuration expects the sensing center
 1. Image provided by WHOI (2021 _Atlantis_ EM124 SAT)
 
 
