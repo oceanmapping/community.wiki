@@ -91,7 +91,8 @@ Reference points are presented below for several common sensors (alphabetical or
 | **Motion Sensor**             | **Reference Point**                         | **Source**             |
 | Applanix IMU                  | Target on housing                           | [Applanix manual<sup>4</sup>](https://github.com/oceanmapping/community/blob/main/Applanix%20IMU%20reference%20target.PNG)|
 | iXBlue PHINS IMU              | Sensing center                              |                           |
-| Seapath MRU 5+                | Target on housing                           | [Seapath manual<sup>5</sup>](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)|
+| Seapath MRU 5+                | Target on housing                           | [Seapath MRU manual<sup>5</sup>](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target.PNG)|
+| Seapath MGC                   | Sensing center                              | [Seapath MGC manual](https://github.com/oceanmapping/community/blob/main/Pages%20from%20472872aa_mgc_compass_r-series_installation.pdf)|
 ||
 ||
 | **Antenna**                   | **Reference Point**                         | **Source**             |
