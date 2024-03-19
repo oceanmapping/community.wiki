@@ -94,7 +94,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 
 ## Helpful presentations and papers
 1. [Water column, backscatter, and accuracy](https://hydrography.ca/webinars/) webinars for the Canadian Hydrographic Association
-1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf)
+1. [Sonar Synchronization and Tradeoffs](https://github.com/oceanmapping/community/blob/main/201910rvt_breakout10_ekfmtradeoffs.pdf) - managing interference to meet survey goals
 1. [Rolling Deck to Repository Overview](https://www.unols.org/sites/default/files/202010rvt_ap04.pdf) -  2020 RVTEC
 1. [Open Vessel Data Management](https://www.unols.org/sites/default/files/202010rvt_ap06.pdf) - 2020 RVTEC
 1. [Lessons Learned from a Successful Integration of the EM 304 MKII Variant Multibeam Sonar](https://www.unols.org/sites/default/files/202110RVTap_08.pdf)
