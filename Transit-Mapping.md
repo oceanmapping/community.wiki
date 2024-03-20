@@ -67,4 +67,6 @@ Minimal data quality standards for contributing to the global grids, and resourc
 ## Data submission
 Any transit data acquired aboard US Academic Research Vessels will be delivered to the NOAA/NCEI archive through the R2R Program. Once data are made publicly available, they will be processed by one (or many) groups interested in integrating the data. Once data are processed, it is recommended that processed data are shared in GSF (Generic Sonar Format) files which will enable additional processing and/or corrections if necessary.
 
+## Resources
+[Opportunistic Multibeam Surveying](https://www.hydro-international.com/content/article/opportunistic-multibeam-surveying), Hydro International
 
