@@ -69,5 +69,6 @@ Any transit data acquired aboard US Academic Research Vessels will be delivered 
 
 ## Resources
 The following resources provide some background information how and why transit data is useful:
+
 [Opportunistic Multibeam Surveying](https://www.hydro-international.com/content/article/opportunistic-multibeam-surveying), Hydro International
 
