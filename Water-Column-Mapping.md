@@ -59,9 +59,9 @@ Several packages are available for processing EK .raw files:
 
 ## Multibeam processing
 Multibeam water column data is typically processed with special modules built into larger bathymetry processing packages: 
-1. CARIS HIPS/SIPS - bathymetry and WC processing
-1. QPS FM Midwater - dedicated WC processing
-1. QPS Qimera - bathymetry and WC processing
+1. [CARIS HIPS/SIPS](https://www.teledynecaris.com/en/products/hips-and-sips/) - bathymetry and water column data processing
+1. [QPS FM Midwater](https://qps.nl/fledermaus/) - standalone water column data processing
+1. [QPS Qimera](https://qps.nl/qimera/) - bathymetry and water column data processing
 
 # Data management
 Water column data rates can far exceed other typical data streams during a cruise.  This section provides some examples of how plan and manage the data flow and storage.
