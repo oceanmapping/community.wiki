@@ -7,6 +7,7 @@ Options for checking and processing multibeam data, from quick grids for ROV div
 # Processing software
 There are several options for processing multibeam data; some of the most common packages are listed below in alphabetical order.  The selection of a processing package depends on budget, format compatibility, skill level and experience.
 
+* [BeamworX](https://www.beamworx.com/) - commercial software with AutoPatch feature for streamlined calibration
 * [CARIS HIPS & SIPS](http://www.teledynecaris.com/en/products/hips-and-sips/) - standard software used by NOAA Office of Coast Survey and others for bathymetry processing and nautical chart production in the US
 * [Kluster](https://github.com/noaa-ocs-hydrography/kluster) - open source; in development by NOAA with focus on Kongsberg and Applanix data
 * [MB-SYSTEM](https://www.mbari.org/products/research-software/mb-system/) - open source; commonly used for automated / scripted processing of data from AUVs and other vehicles
