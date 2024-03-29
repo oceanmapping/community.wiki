@@ -59,6 +59,7 @@ Several packages are available for processing EK .raw files:
 
 ## Multibeam processing
 Multibeam water column data is typically processed with special modules built into larger bathymetry processing packages: 
+1. [BeamworX](https://www.beamworx.com/news/) - water column support added as of v2023.2
 1. [CARIS HIPS/SIPS](https://www.teledynecaris.com/en/products/hips-and-sips/) - bathymetry and water column data processing
 1. [QPS FM Midwater](https://qps.nl/fledermaus/) - standalone water column data processing
 1. [QPS Qimera](https://qps.nl/qimera/) - bathymetry and water column data processing
