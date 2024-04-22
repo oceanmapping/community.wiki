@@ -15,7 +15,7 @@ In no particular order, here are ten common complications to consider when plann
 1. **Inappropriate runtime parameters**
     1. Automatic modes still need monitoring by experienced watchstanders
     1. For instance, the depth gates mean business!
-    1. [Scanning runtime parameters](https://github.com/oceanmapping/community/wiki/Assessment-Tools#acquisition-parameters) can help identify the root causes of bad (or missing) data
+    1. [Scanning acquisition parameters](https://github.com/oceanmapping/community/wiki/Assessment-Tools#acquisition-parameters) can help to identify the root causes of bad (or missing) data
 1.  **Infrequent calibrations**
     1. Routine [patch testing](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) can rule out some biases
 1. **Interference** from other acoustic or electronic systems
