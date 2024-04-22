@@ -3,10 +3,10 @@ The MAC, technicians, and colleagues encounter several common factors that limit
 <img src="https://github.com/oceanmapping/community/blob/main/this%20is%20why%20we%20cant%20have%20nice%20pings.PNG" width="50%" height="50%">
 
 # Top 10 common issues
-In no particular order, here are ten common complications to consider when planning, collecting, and processing multibeam data:
+Here are ten all-too-common complications to consider when planning, collecting, and processing multibeam data:
 
 1. **Inaccurate vessel offsets** (or incorrect interpretation)
-    1. Data quality depends fundamentally on sensor configuration; see [Dimensional Control](https://github.com/oceanmapping/community/wiki/Dimensional-Control)
+    1. Data quality depends fundamentally on correct sensor configuration; see [Dimensional Control](https://github.com/oceanmapping/community/wiki/Dimensional-Control)
 1. **Inadequate sound speed profiling** and/or mismatches at the transducer
     1. See [Sound Speed](https://github.com/oceanmapping/community/wiki/Sound-Speed) and [SmartMap](https://www.hydroffice.org/smartmap/)
 1. **Higher noise levels** due to biofouling and changes in machinery
@@ -29,6 +29,7 @@ In no particular order, here are ten common complications to consider when plann
     1. Like other sensor offsets, this *directly affects* the reported depth
     1. Waterline impacts refraction correction by changing the 'starting point' in the sound speed profile
     1. The value [depends on the manufacturer's conventions](https://github.com/oceanmapping/community/wiki/Dimensional-Control#waterline) and **is not always equivalent to the draft**
+    1. Use the [Waterline Worksheet](https://github.com/oceanmapping/community/wiki/Dimensional-Control#waterline) to calculate this parameter for Kongsberg systems
     1. [Sound Speed Manager](https://www.hydroffice.org/soundspeed/) plots the transducer sound speed value and depth; this can be **extremely helpful** in verifying the waterline configuration
 1. **Infrequent operation**
     1. It takes longer to identify issues when the systems are not operated routinely
