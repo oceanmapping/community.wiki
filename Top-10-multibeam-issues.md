@@ -13,8 +13,9 @@ In no particular order, here are ten common complications to consider when plann
     1. Run pre- and post-shipyard [RX Noise tests](https://github.com/oceanmapping/community/wiki/Assessment-Tools#rx-noise-level) to examine this
     1. For Kongsberg systems, see the [Transducer Cleaning, Fairing, and Painting Procedure](https://github.com/oceanmapping/community/blob/main/Transducer%20Cleaning%2C%20Fairing%20and%20Painting%20Rev%202.pdf)
 1. **Inappropriate runtime parameters**
-    1. Automatic modes still need monitoring
-    1. The depth gates mean business!
+    1. Automatic modes still need monitoring by experienced watchstanders
+    1. For instance, the depth gates mean business!
+    1. [Scanning runtime parameters](https://github.com/oceanmapping/community/wiki/Assessment-Tools#acquisition-parameters) can help identify the root causes of bad (or missing) data
 1.  **Infrequent calibrations**
     1. Routine [patch testing](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) can rule out some biases
 1. **Interference** from other acoustic or electronic systems
