@@ -28,7 +28,7 @@ Here are ten all-too-common complications to consider when planning, collecting,
 1. **Waterline errors**
     1. Like other sensor offsets, this *directly affects* the reported depth
     1. Waterline impacts refraction correction by changing the 'starting point' in the sound speed profile
-    1. The value [depends on the manufacturer's conventions](https://github.com/oceanmapping/community/wiki/Dimensional-Control#waterline) and **is not always equivalent to the draft**
+    1. The value [depends on the manufacturer's conventions](https://github.com/oceanmapping/community/wiki/Dimensional-Control#axis-and-sign-conventions) and **is not always equivalent to the draft**
     1. Use the [Waterline Worksheet](https://github.com/oceanmapping/community/wiki/Dimensional-Control#waterline) to calculate this parameter for Kongsberg systems
     1. [Sound Speed Manager](https://www.hydroffice.org/soundspeed/) plots the transducer sound speed value and depth; this can be **extremely helpful** in verifying the waterline configuration
 1. **Infrequent operation**
