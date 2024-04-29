@@ -58,3 +58,5 @@ Please list your name, affiliation and any specialty topics that serve as a part
 * Paul Johnson, UNH CCOM-JHC, Multibeam Advisory Committee
 * Erin Heffron, Ocean Mapping Services
 * Thomas Morrow, NOAA Office of Ocean Exploration and Research
+* Lindsay Gee
+* Kate Von Krusenstiern, OceanX
