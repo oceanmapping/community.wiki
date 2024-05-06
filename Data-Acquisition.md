@@ -110,15 +110,18 @@ Recommendations for minimum required processing effort underway to ensure data q
 
 See the [Data Processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) page for further details on processing practices. 
 
-In general, you want to do enough processing to verify that what you are seeing in acquisition is reflected in processing. Some examples include:
-1. No holidays 
-1. No gaps between lines
+In general, you want to do enough processing underway to verify that what you are seeing in acquisition is reflected correctly in preliminary bathymetry products.
+
+Some basic data quality examples to check include:
+1. No 'holidays' (gaps in coverage)
+1. No gaps between lines (improper line spacing)
 1. Sound velocity alignment
 1. No major navigation/motion issues
-1. Data density is as expected
-1. No major or concerning outliers (which may be related to acquisition settings such as filters)
+1. Adequate data density for desired resolution
+1. No major or concerning outliers
+    1. These may be related to acquisition settings (e.g., filters) that can be modified or environmental factors (e.g., sea state, bubbles) that might be more difficult to avoid
 
-Some vessels will perform other operations and require products to select locations for deploying other equipment. See the [Data Processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) page for suggestions. 
+Some vessels will perform other operations and require products to select locations for deploying other equipment (e.g., dredging or coring). See the [Data Processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) page for suggestions. 
 
 ## Metadata
 Data is only as useful as its description for downstream users. It is recommended to provide an Acquisition or Cruise Report with each survey that details information about the mission, what was completed, what was discovered or achieved. 
