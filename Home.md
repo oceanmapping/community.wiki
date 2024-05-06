@@ -65,9 +65,6 @@ See the [Water Column Mapping](https://github.com/oceanmapping/community/wiki/Wa
 1. [Sub-bottom Profiler Guidelines](https://pid.geoscience.gov.au/dataset/ga/148826)
 
 ## Positioning
-Positioning topics
-
-### Helpful links
 1. [GPS Visualization](https://ciechanow.ski/gps/)
 
 # Resources
