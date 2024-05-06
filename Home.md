@@ -87,7 +87,7 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 
 ## Best practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - a repository for ocean science SOPs from around the world
-1. [IHO-IO GEBCO Cookbook](https://www.gebco.net/data_and_products/gebco_cook_book/) - a technical reference manual focused on how to build grids
+1. NEW LINK PENDING: IHO-IO GEBCO Cookbook - a technical reference manual focused on how to build grids
 1. [NOAA OER Deepwater Exploration Mapping](https://oceanexplorer.noaa.gov/data/publications/media/mapping-procedures-manual.pdf) - a reference for NOAA OER mapping operations on the NOAA Ship *Okeanos Explorer*
 1. [Australian Multibeam Guidelines](https://www.ausseabed.gov.au/resources/guidelines) - a technical reference manual focused on multibeam operations
 1. [Sub-bottom Profiler Guidelines](https://pid.geoscience.gov.au/dataset/ga/148826)
