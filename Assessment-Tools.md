@@ -708,12 +708,17 @@ To concatenate .all or .kmall files:
 # ECDIS Converter
 The ECDIS Converter loads waypoint text files and exports several formats for easier ingestion into ships' navigation systems.  This can reduce the time, effort, and opportunity for error in transcribing scientists' waypoints into the bridge officers' preferred formats.
 
-Exports (as of v0.0.4) include:
+Exports (as of v0.0.7) include:
 1. ECDIS .lst and .csv formats (based on R/V Atlantis templates)
 1. ECDIS .rtz format<sup>1</sup> (based on I/B Nuyina example)
+1. ECDIS_EX .csv format (based on NOAA Ship Okeanos Explorer example)
+1. ECDIS .rxf format (based on R/V Sikuliaq example)
 1. SIS .asciiplan format
 1. DDD, DMM, and DMS .txt formats using labels from input files (or numbers if no labels found)
 1. DDD, DMM, and DMS .txt formats using letters for labels (preferred by some users)
+1. Kongsberg Dynamic Positioning .txt (based on R/V Sikuliaq example)
+1. Fledermaus line .txt format
+
 
 <sup>1</sup>RTZ format is intended for basic testing at this point, as it currently ignores waypoint labels (numbered in export) and uses default/placeholder values for vesselName, vesselMMSI, vesselIMO, and other parameters; future versions will include user inputs for vessel info and route parameters
 
@@ -729,19 +734,18 @@ The ECDIS Converter expects the following input .txt format:
 1. Space-, tab-, or comma-delimited
 1. Labels should not includes spaces or special characters
 
-## Converting to ECDIS format
-To export ECDIS .lst files:
+## Exporting to new formats
 1. Add waypoint text files or a source directory
 1. Select the output directory, if desired
-    1. If an output directory is not selected, each .lst export will be written to its corresponding input location
-1. By default, any existing .lst files with the same name will be skipped to avoid overwriting
-    1. Select 'Overwrite files' to overwrite existing .lst files, if desired
-1. Select 'Convert Files' to convert all loaded .txt files to .lst
+    1. If an output directory is not selected, each export will be written to its corresponding input location
+1. By default, any existing files with the same name will be skipped to avoid overwriting
+    1. Select 'Overwrite files' to overwrite existing files, if desired
+1. Select 'Convert Files' to convert all loaded .txt files to all export formats
 1. Check the activity log to review any warnings or skipped files
 1. Review the waypoints in the ECDIS software to verify correct interpretation
     1. ***Users are responsible for safety of navigation in all circumstances***
 
 ## Feedback
-Please provide feedback to mac-help@unols.org if you encounter (format-compatible) text file inputs that do not parse correctly or find .lst export files that do not load properly into a vessel's ECDIS system.
+Please provide feedback to mac-help@unols.org if you encounter (format-compatible) text file inputs that do not parse correctly or find export files that do not load properly into other systems.
 
 
