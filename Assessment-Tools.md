@@ -708,16 +708,20 @@ To concatenate .all or .kmall files:
 # ECDIS Converter
 The ECDIS Converter loads waypoint text files and exports several formats for easier ingestion into ships' navigation systems.  This can reduce the time, effort, and opportunity for error in transcribing scientists' waypoints into the bridge officers' preferred formats.
 
-Exports (as of v0.0.7) include:
-1. ECDIS .lst and .csv formats (based on R/V Atlantis templates)
-1. ECDIS .rtz format<sup>1</sup> (based on I/B Nuyina example)
-1. ECDIS_EX .csv format (based on NOAA Ship Okeanos Explorer example)
-1. ECDIS .rxf format (based on R/V Sikuliaq example)
-1. SIS .asciiplan format
-1. DDD, DMM, and DMS .txt formats using labels from input files (or numbers if no labels found)
-1. DDD, DMM, and DMS .txt formats using letters for labels (preferred by some users)
-1. Kongsberg Dynamic Positioning .txt (based on R/V Sikuliaq example)
-1. Fledermaus line .txt format
+Export formats (as of v0.0.7) include:
+1. ECDIS
+    1. .lst (based on R/V Atlantis example)
+    1. .csv (based on R/V Atlantis and Okeanos Explorer examples)
+    1. .rtz<sup>1</sup> (based on I/B Nuyina example)
+    1. .rxf (based on R/V Sikuliaq example)
+1. Kongsberg
+    1. SIS .asciiplan
+    1. Dynamic Positioning .txt (based on R/V Sikuliaq example)
+1. DDD, DMM, and DMS
+    1. .txt with waypoint labels from input files (or numbers if no labels found)
+    1. .txt with letters for waypoint labels (preferred by some users)
+1. QPS
+    1. Fledermaus line .txt
 
 
 <sup>1</sup>RTZ format is intended for basic testing at this point, as it currently ignores waypoint labels (numbered in export) and uses default/placeholder values for vesselName, vesselMMSI, vesselIMO, and other parameters; future versions will include user inputs for vessel info and route parameters
