@@ -37,7 +37,8 @@ Helpful tools for converting and translating waypoints
 1. [Coordinate Systems](https://epsg.io/) - find the EPSG code for a given coordinate system (useful for QPS, ESRI, etc.) 
 1. [Coordinate Conversion](http://rcn.montana.edu/resources/converter.aspx) - handy for converting between geographic and UTM for single points
 1. [Mapshaper](https://mapshaper.org/) - quick conversions of line planning file formats
-1. [ECDIS converter](https://github.com/oceanmapping/community/wiki/Assessment-Tools#ecdis-converter) - convert waypoints into ECDIS files for the bridge
+1. [ECDIS converter](https://github.com/oceanmapping/community/wiki/Assessment-Tools#ecdis-converter) - convert waypoints into ECDIS and other formats
+    1. Need a different format?  Submit a request (and example) to mac-help@unols.org and it could be added in a future version!
 
 ## Finding ancillary information
 1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels) - predicted, observed, and verified tides in US waters
