@@ -706,9 +706,13 @@ To concatenate .all or .kmall files:
 ![The concatenated output file name will include the input file numbers and time range.](https://github.com/oceanmapping/community/blob/main/file%20trimmer%20check%20output%20file%20name.PNG)
 
 # ECDIS Converter
-The ECDIS Converter loads waypoint .txt files or Hypack .lnw and exports several formats for easier ingestion into ships' navigation systems.  This can reduce the time, effort, and opportunity for error in transcribing scientists' waypoints into the bridge officers' preferred formats.
+The ECDIS Converter loads waypoint .txt files or Hypack .lnw and exports several formats (WGS84 assumed) for easier ingestion into ships' navigation systems.  This can reduce the time, effort, and opportunity for error in transcribing scientists' waypoints into the bridge officers' preferred formats.
 
-Export formats (as of v0.0.8) include:
+Import formats (details below) include:
+1. Text file of delimited lat/lon pairs
+1. Hypack .LNW export in a known UTM zone
+
+Export formats include:
 1. ECDIS
     1. .lst (based on R/V Atlantis example)
     1. .csv (based on R/V Atlantis and Okeanos Explorer examples)
