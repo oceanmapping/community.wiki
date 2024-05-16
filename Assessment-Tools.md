@@ -5,7 +5,7 @@ Multibeam assessment tools described here include:
 1. [Swath Accuracy Plotter](#swath-accuracy-plotter) v0.1.2
 1. [BIST Plotter](#bist-plotter) v0.2.4
 1. [File Trimmer](#file-trimmer) v0.1.5
-1. [ECDIS Converter](#ecdis-converter) v0.0.8
+1. [ECDIS Converter](#ecdis-converter) v0.0.9
 
 ## Distribution
 The standalone Python apps are available through several avenues for different users:
@@ -757,6 +757,8 @@ A few simple steps are necessary to convert .lnw files:
 For example, a line plan on Blake Nose (on the eastern US continental shelf) may be in UTM 18N using the simplified format for the Northern hemisphere.  However, this is zone UTM 18S when using full zone info. In this case, *check* the 'N/S UTM zones' option if using the simplified zone ("..._UTM18N.lnw") in the filename and *uncheck* if using the full zone info ("..._UTM18S.lnw").
 
 See [UTM Coordinate System](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system) for more information and a global zone map.
+
+_Note: In order to support waypoints outside of the designated UTM zone, [utm.to_latlon](https://github.com/Turbo87/utm) is called without the [default 'strict'](https://github.com/insarlab/MintPy/issues/1098) limits on eastings.  UTM coordinates that span across zones or very long distances may face some projection inaccuracies during conversion; please double-check all outputs carefully and report any issues._
 
 ## Exporting to new formats
 1. Add waypoint text files or a source directory
