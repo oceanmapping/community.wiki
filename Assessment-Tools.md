@@ -728,7 +728,7 @@ Export formats (as of v0.0.8) include:
 
 ***This application is in development and does not provide any verification for correctness of the converted waypoints.  Users are responsible for checking .lst output files for agreement with expectations and safety of navigation.  If in doubt, convert the waypoints manually or with other software.***
 
-![ECDIS Converter app example with various waypoint formats loaded](https://github.com/oceanmapping/community/blob/main/ECDIS%20converter%20overview.PNG)
+![ECDIS Converter app example with various waypoint formats loaded](https://github.com/oceanmapping/community/blob/main/ECDIS%20converter%20overview%20v0_0_9.PNG)
 
 ## Waypoint text file input
 The ECDIS Converter expects the following input .txt format:
