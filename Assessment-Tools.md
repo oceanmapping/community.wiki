@@ -5,7 +5,7 @@ Multibeam assessment tools described here include:
 1. [Swath Accuracy Plotter](#swath-accuracy-plotter) v0.1.2
 1. [BIST Plotter](#bist-plotter) v0.2.4
 1. [File Trimmer](#file-trimmer) v0.1.5
-1. [ECDIS Converter](#ecdis-converter) v0.0.9
+1. [ECDIS Converter](#ecdis-converter) v0.1.0
 
 ## Distribution
 The standalone Python apps are available through several avenues for different users:
