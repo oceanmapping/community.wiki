@@ -27,6 +27,7 @@ The following table outlines several commercial correction services and applicat
 | Correction service | Applanix POS MV notes        | iXBlue PHINS notes           | Kongsberg Seapath notes      | Source                 |
 |:-------------------|:-----------------------------|:-----------------------------|:-----------------------------|:-----------------------|
 | Fugro Marinestar   | Seeking input                | Seeking input                |  Seeking input               | [Marinestar](https://www.fugro.com/expertise/other-expertise/marinestar)|
+| Fugro Seastar      | Seeking input                | Seeking input                |  Seeking input               | [Seastar](https://www.fugro.com/expertise/other-expertise/seastar)|
 | Novatel Oceanix    | Seeking input                | Seeking input                |  Seeking input               | [Oceanix](https://novatel.com/products/gps-gnss-correction-services/oceanix-correction-services)|
 | Trimble (various)  | Seeking input                | Seeking input                |  Seeking input               | [Trimble](https://positioningservices.trimble.com/en/marine)|
 
