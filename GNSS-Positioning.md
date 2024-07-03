@@ -25,14 +25,16 @@ Widely installed DGNSS receivers:
 
 Several services exist to correct for atmospheric effects and improve the quality of a remote GNSS receiver's position solution through [precise point positioning (PPP)](https://novatel.com/an-introduction-to-gnss/resolving-errors/ppp).  Corrections are calculated using a network of reference stations, adjusted for the remote receiver's location, and then transmitted by satellite or internet to the receiver for real-time application.
 
+Corrections are broadcast by providers and accepted by remote receiver using [common formats](https://gssc.esa.int/navipedia/index.php/RTK_Standards) such as [RTCM](https://www.rtcm.org/) and [CMR](https://kernelsat.com/kb/kb_cmr.php).
+
 The following table outlines several commercial correction services and application notes with three navigation systems widely installed across the ocean mapping community.  Service and hardware providers are listed in alphabetical order.
 
 | Correction service | Applanix POS MV notes        | iXBlue PHINS notes           | Kongsberg Seapath notes      | Source                 |
 |:-------------------|:-----------------------------|:-----------------------------|:-----------------------------|:-----------------------|
-| Fugro Marinestar   | Seeking input                | Seeking input                |  Seeking input               | [Marinestar](https://www.fugro.com/expertise/other-expertise/marinestar)|
+| Fugro Marinestar   | OceanMaster                  | Seeking input                |  Seeking input               | [Marinestar](https://www.fugro.com/expertise/other-expertise/marinestar)|
 | Fugro Seastar      | Seeking input                | Seeking input                |  Seeking input               | [Seastar](https://www.fugro.com/expertise/other-expertise/seastar)|
 | Novatel Oceanix    | Seeking input                | Seeking input                |  Seeking input               | [Oceanix](https://novatel.com/products/gps-gnss-correction-services/oceanix-correction-services)|
-| Trimble (various)  | Seeking input                | Seeking input                |  Seeking input               | [Trimble](https://positioningservices.trimble.com/en/marine)|
+| Trimble RTX Marine | OceanMaster                 | Seeking input                |  Seeking input               | [Trimble](https://positioningservices.trimble.com/en/marine)|
 
 ## Applanix application
 Notes for correction services applied to Applanix POS MV systems.
