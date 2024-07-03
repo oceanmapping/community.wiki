@@ -14,8 +14,11 @@ In this regard, the correct locations of shoals and hazards become critical for 
 # Antennas
 [Seeking input on marine GNSS antenna applications, limitations, and best practices.]
 
-# Receivers
-[Seeking input on marine GNSS receiver applications, limitations, and best practices.]
+# DGNSS Receivers
+[Seeking input on DGNSS receiver applications, limitations, and best practices.]
+
+Widely installed DGNSS receivers:
+1. [Seapath 3710](https://www.kongsberg.com/discovery/navigation-positioning/3710-dgnss-receiver/)
 
 # Correction services
 [Seeking input on correction service applications, limitations, and best practices.]
