@@ -14,7 +14,7 @@ This [GPS visualization](https://ciechanow.ski/gps/) provides a useful introduct
 # Receivers
 
 # Correction services
-Several services exist to correct for atmospheric effects and improve the quality of a remote GNSS receiver's position solution (e.g., precise point positioning (PPP)](https://novatel.com/an-introduction-to-gnss/resolving-errors/ppp)).
+Several services exist to correct for atmospheric effects and improve the quality of a remote GNSS receiver's position solution through [precise point positioning (PPP)](https://novatel.com/an-introduction-to-gnss/resolving-errors/ppp).
 
 The following table outlines several commercial correction services and related notes for application with Applanix and Seapath systems from the ocean mapping community.
 
