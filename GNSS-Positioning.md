@@ -14,12 +14,6 @@ In this regard, the correct locations of shoals and hazards become critical for 
 # Antennas
 [Seeking input on marine GNSS antenna applications, limitations, and best practices.]
 
-# DGNSS Receivers
-[Seeking input on DGNSS receiver applications, limitations, and best practices.]
-
-Widely installed DGNSS receivers:
-1. [Seapath 3710](https://www.kongsberg.com/discovery/navigation-positioning/3710-dgnss-receiver/)
-
 # Correction services
 [Seeking input on correction service applications, limitations, and best practices.]
 
@@ -44,3 +38,13 @@ Notes for correction services applied to iXBlue systems.
 
 ## Seapath application
 Notes for correction services applied to Seapath systems.
+
+# DGNSS Receivers
+[Seeking input on DGNSS receiver applications, limitations, and best practices.]
+
+Some positioning systems may be able to receive corrections directly through their own GNSS antennas and on-board internet connections.  In other cases, either due to hardware limitations or particular vessel configurations, a separate receiver is used to deliver the corrections to the positioning system.
+
+[NOTE: the list below may be turned into a table with references to the correction services table above and/or troubleshooting under the Issues section.]
+
+Commonly installed DGNSS receivers are listed below in alphabetical order:
+1. [Seapath 3710](https://www.kongsberg.com/discovery/navigation-positioning/3710-dgnss-receiver/)
