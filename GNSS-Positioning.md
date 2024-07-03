@@ -1,13 +1,15 @@
 # Seeking Contributors
-This section is under development. If you have expertise in marine GNSS and positioning systems, please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor!
+This section is under development. If you have expertise in marine positioning systems and correction services, please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor!
 
-# Overview
-Positioning requirements vary widely with survey goals and relative depth ranges.  In a general and practical sense, positioning accuracy becomes more important in shallower water as the horizontal uncertainty becomes large relative to the sounding footprint on the seafloor.  In this case, the correct locations of shoals and hazards become more critical for safety of navigation while the survey platform's positioning uncertainty makes up a more significant portion of the total sounding uncertainty.
-
-In deeper water, the sonar's footprint for a given beam and contribution to total horizontal uncertainty may significantly exceed the survey platform's positioning uncertainty.  The terms 'shallower' and 'deeper' are relative for this overview, as the specific depth ranges and contributions to total uncertainty vary widely with sensor configurations and acquisition parameters.
-
-# GNSS Visualization
+# GNSS visualization
 This [GPS visualization](https://ciechanow.ski/gps/) provides a useful introduction to several concepts discussed below.
+
+# Accuracy requirements
+Positioning requirements vary widely with survey goals and relative depth ranges. The terms 'shallower' and 'deeper' are relative for this overview, as the specific depth ranges and contributions to total uncertainty vary widely with sensor configurations and acquisition parameters.
+
+In a general and practical sense, GNSS positioning accuracy becomes more significant in 'shallower' water as the survey platform's horizontal uncertainty becomes large relative to the multibeam's projected footprints on the seafloor and related contributions to total horizontal uncertainty (e.g., through horizontal components of bottom detection, refraction correction, etc.).
+
+In this regard, the correct locations of shoals and hazards become critical for safety of navigation in 'shallower' water while the survey platform's positioning uncertainty makes up a more significant portion of the final sounding uncertainty.  Conversely, in 'deeper' water, the sonar's footprint for a given beam and contribution to total horizontal uncertainty may significantly exceed the survey platform's positioning uncertainty (thereby relaxing the platform's positioning requirements).
 
 # Antennas
 [Seeking input on marine GNSS antenna applications, limitations, and best practices.]
