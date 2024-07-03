@@ -16,9 +16,11 @@ This [GPS visualization](https://ciechanow.ski/gps/) provides a useful introduct
 # Correction services
 Several services exist to correct for atmospheric effects and improve the quality of a remote GNSS receiver's position solution through [precise point positioning (PPP)](https://novatel.com/an-introduction-to-gnss/resolving-errors/ppp).
 
-The following table outlines several commercial correction services and related notes for application with Applanix and Seapath systems from the ocean mapping community.
+The following table outlines several commercial correction services in alphabetical order, as well as notes for application with three navigation systems widely installed across the ocean mapping community.
 
-| Correction service | Applanix POS MV notes        | Kongsberg Seapath notes      | Source                 |
-|:-------------------|:-----------------------------|:-----------------------------|:-----------------------|
-| Fugro Marinestar   | Seeking input                | Seeking input                | [Marinestar](https://www.fugro.com/expertise/other-expertise/marinestar)|
+| Correction service | Applanix POS MV notes        | Kongsberg Seapath notes      | iXBlue notes                 | Source                 |
+|:-------------------|:-----------------------------|:-----------------------------|:-----------------------------|:-----------------------|
+| Fugro Marinestar   | Seeking input                | Seeking input                |  Seeking input               | [Marinestar](https://www.fugro.com/expertise/other-expertise/marinestar)|
+| Novatel Oceanix    | Seeking input                | Seeking input                |  Seeking input               | [Oceanix](https://novatel.com/products/gps-gnss-correction-services/oceanix-correction-services)|
+| Trimble (various)  | Seeking input                | Seeking input                |  Seeking input               | [Trimble](https://positioningservices.trimble.com/en/marine)|
 
