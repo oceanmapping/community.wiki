@@ -17,7 +17,7 @@ In this regard, the correct locations of shoals and hazards become critical for 
 # Correction services
 [Seeking input on correction service applications, limitations, and best practices.]
 
-Several commercial services exist to correct for atmospheric effects and satellite orbits to improve the accuracy of a remote receiver's position.  Corrections are calculated using a network of reference stations, adjusted for the remote receiver's location, and then transmitted by satellite or internet to the receiver for real-time application (e.g., as shown in this example of [precise point positioning (PPP)](https://novatel.com/an-introduction-to-gnss/resolving-errors/ppp)).
+Several commercial services exist to correct for atmospheric effects and satellite orbits to improve the accuracy of a remote receiver's position.  Corrections are calculated from a network of reference stations, adjusted for the remote receiver's location, and then transmitted by satellite or internet to the remote receiver for real-time application (e.g., as shown in this example of [precise point positioning (PPP)](https://novatel.com/an-introduction-to-gnss/resolving-errors/ppp)).
 
 Corrections are broadcast by providers and accepted by remote receiver using [common formats](https://gssc.esa.int/navipedia/index.php/RTK_Standards) such as [RTCM](https://www.rtcm.org/) and [CMR](https://kernelsat.com/kb/kb_cmr.php).
 
