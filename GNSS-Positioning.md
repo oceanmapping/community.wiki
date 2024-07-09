@@ -17,18 +17,28 @@ In this regard, the correct locations of shoals and hazards become critical for 
 # Correction services
 [Seeking input on correction service applications, limitations, and best practices.]
 
-Several services exist to correct for atmospheric effects and improve the quality of a remote GNSS receiver's position solution through [precise point positioning (PPP)](https://novatel.com/an-introduction-to-gnss/resolving-errors/ppp).  Corrections are calculated using a network of reference stations, adjusted for the remote receiver's location, and then transmitted by satellite or internet to the receiver for real-time application.
+Several commercial services exist to correct for atmospheric effects and satellite orbits to improve the accuracy of a remote receiver's position.  Corrections are calculated using a network of reference stations, adjusted for the remote receiver's location, and then transmitted by satellite or internet to the receiver for real-time application (e.g., as shown in this example of [precise point positioning (PPP)](https://novatel.com/an-introduction-to-gnss/resolving-errors/ppp)).
 
 Corrections are broadcast by providers and accepted by remote receiver using [common formats](https://gssc.esa.int/navipedia/index.php/RTK_Standards) such as [RTCM](https://www.rtcm.org/) and [CMR](https://kernelsat.com/kb/kb_cmr.php).
 
-The following table outlines several commercial correction services and application notes with three navigation systems widely installed across the ocean mapping community.  Service and hardware providers are listed in alphabetical order.
+The following table outlines several commercial correction services (some of which are compared [here](https://www.canalgeomatics.com/knowledgebase/comparison-l-band-correction-services-marine/#:~:text=Seastar%20services%20are%20available%20by,save%20fuel%20and%20improve%20efficiency)) and users across the ocean mapping community.  
 
-| Correction service | Applanix POS MV notes        | iXBlue PHINS notes           | Kongsberg Seapath notes      | Source                 |
+Note: Service and hardware providers are listed in alphabetical order.
+
+[Additional provider / vessel / user information is welcome!]
+
+| Correction service | Applanix POS MV users        | iXBlue PHINS users           | Kongsberg Seapath users      | Notes                  |
 |:-------------------|:-----------------------------|:-----------------------------|:-----------------------------|:-----------------------|
-| Fugro Marinestar   | Seeking input                | Seeking input                |  Seeking input               | [Marinestar](https://www.fugro.com/expertise/other-expertise/marinestar)|
-| Fugro Seastar      | Seeking input                | Seeking input                |  Seeking input               | [Seastar](https://www.fugro.com/expertise/other-expertise/seastar)|
-| Novatel Oceanix    | Seeking input                | Seeking input                |  Seeking input               | [Oceanix](https://novatel.com/products/gps-gnss-correction-services/oceanix-correction-services)|
-| Trimble RTX Marine | Seeking input                | Seeking input                |  Seeking input               | [Trimble](https://positioningservices.trimble.com/en/marine)|
+| [Fugro Marinestar](https://www.fugro.com/expertise/other-expertise/marinestar) | [OXR Metal Shark](https://www.oceanxscience.org/oceanxplorer), [FK(too)](https://schmidtocean.org/falkortoo_specifications/)<sup>1,2</sup> | Seeking input | [TGT](https://mac.unols.org/ship/thomas-g-thompson/), [SR](https://mac.unols.org/ship/sally-ride/), [RR](https://mac.unols.org/ship/roger-revelle/), [EX](https://oceanexplorer.noaa.gov/okeanos/about.html), [FK(too)](https://schmidtocean.org/falkortoo_specifications/)<sup>1,3</sup> | Seeking input |
+| [Fugro Seastar](https://www.fugro.com/expertise/other-expertise/seastar)| Seeking input | Seeking input |  Seeking input | Seeking input |
+| [NovAtel Oceanix](https://novatel.com/products/gps-gnss-correction-services/oceanix-correction-services) | Seeking input | Seeking input | Seeking input               | Seeking input |
+| [Trimble RTX Marine](https://positioningservices.trimble.com/en/marine) | Seeking input | Seeking input |  Seeking input | Seeking input |
+| [Veripos Spotbeam](https://veripos.com/services) | Seeking input | Seeking input |  [OXR](https://oceanx.org/oceanxplorer)  | Seeking input |
+
+Correction service notes:
+1. Falkor (too) uses different Fugro services (XP2 for Seapath and GPX XP for POS MV) to provide additional protection during solar flare events
+1. GPX XP corrections received by Trimble GA-830 antennas for application in POS MV (i.e., no additional antenna necessary)
+1. XP2 corrections received by standalone Veripos Spotbeam antenna for application in Seapath
 
 ## Applanix application
 Notes for correction services applied to Applanix POS MV systems.
@@ -48,3 +58,8 @@ Some positioning systems may be able to receive corrections directly through the
 
 Commonly installed DGNSS receivers are listed below in alphabetical order:
 1. [Seapath 3710](https://www.kongsberg.com/discovery/navigation-positioning/3710-dgnss-receiver/)
+
+# High Latitudes
+Positioning in high latitudes and polar regions can be compromised by limited satellite coverage, low grazing angles, and more complex atmospheric effects.
+
+[Seeking input on positioning best practices in high latitudes.]
