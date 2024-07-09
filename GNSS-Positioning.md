@@ -29,7 +29,7 @@ Note: Service and hardware providers are listed in alphabetical order.
 
 | Correction service | Applanix POS MV users        | iXBlue PHINS users           | Kongsberg Seapath users      | Notes                  |
 |:-------------------|:-----------------------------|:-----------------------------|:-----------------------------|:-----------------------|
-| [Fugro Marinestar](https://www.fugro.com/expertise/other-expertise/marinestar) | [OXR Metal Shark](https://www.oceanxscience.org/oceanxplorer), [FK(too)](https://schmidtocean.org/falkortoo_specifications/)<sup>1,2</sup> | Seeking input | [TGT](https://mac.unols.org/ship/thomas-g-thompson/), [SR](https://mac.unols.org/ship/sally-ride/), [RR](https://mac.unols.org/ship/roger-revelle/), [EX](https://oceanexplorer.noaa.gov/okeanos/about.html), [FK(too)](https://schmidtocean.org/falkortoo_specifications/)<sup>1,3</sup> | Seeking input |
+| [Fugro Marinestar](https://www.fugro.com/expertise/other-expertise/marinestar) | [OXR Metal Shark](https://www.oceanxscience.org/oceanxplorer), [FK(too)](https://schmidtocean.org/falkortoo_specifications/)<sup>1,2</sup> | Seeking input | [TGT](https://mac.unols.org/ship/thomas-g-thompson/)<sup>4</sup>, [SR](https://mac.unols.org/ship/sally-ride/)<sup>5</sup>, [RR](https://mac.unols.org/ship/roger-revelle/)<sup>6</<sup>, [EX](https://oceanexplorer.noaa.gov/okeanos/about.html), [FK(too)](https://schmidtocean.org/falkortoo_specifications/)<sup>1,3</sup> | Seeking input |
 | [Fugro Seastar](https://www.fugro.com/expertise/other-expertise/seastar)| Seeking input | Seeking input |  Seeking input | Seeking input |
 | [NovAtel Oceanix](https://novatel.com/products/gps-gnss-correction-services/oceanix-correction-services) | Seeking input | Seeking input | Seeking input               | Seeking input |
 | [Trimble RTX Marine](https://positioningservices.trimble.com/en/marine) | Seeking input | Seeking input |  Seeking input | Seeking input |
@@ -38,7 +38,11 @@ Note: Service and hardware providers are listed in alphabetical order.
 Correction service notes:
 1. Different services are used by the same vessel (GPX XP for POS MV and XP2 for Seapath) for redundancy during solar flare events
 1. GPX XP corrections are received by the POS MV's Trimble GA-830 antennas (i.e., no additional antenna necessary)
-1. XP2 corrections are received by a standalone Veripos Spotbeam antenna for application in Seapath
+1. XP2 corrections are received via standalone Veripos Spotbeam antenna for application in Seapath
+1. Seapath 3710 DGNSS receiver using standalone Fugro AD431-3960 antenna
+1. Seapath 3710 DGNSS receiver using one of the Seapath 380's NovAtel GNSS-850 antennas (split signal with Optical Zonu RF-over-fiber system)
+1. Seapath 3710 DGNSS receiver using one of the Seapath 380's NovAtel GNSS-850 antennas (split signal with GPSS RF splitter)
+
 
 ## Applanix application
 Notes for correction services applied to Applanix POS MV systems.
