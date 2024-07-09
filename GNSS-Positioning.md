@@ -36,9 +36,9 @@ Note: Service and hardware providers are listed in alphabetical order.
 | [Veripos Spotbeam](https://veripos.com/services) | Seeking input | Seeking input |  [OXR](https://oceanx.org/oceanxplorer)  | Seeking input |
 
 Correction service notes:
-1. Falkor (too) uses different Fugro services (XP2 for Seapath and GPX XP for POS MV) to provide additional protection during solar flare events
-1. GPX XP corrections received by Trimble GA-830 antennas for application in POS MV (i.e., no additional antenna necessary)
-1. XP2 corrections received by standalone Veripos Spotbeam antenna for application in Seapath
+1. Different Fugro services are used (GPX XP for POS MV and XP2 for Seapath) to provide additional protection during solar flare events
+1. GPX XP corrections are received by the POS MV's Trimble GA-830 antennas (i.e., no additional antenna necessary)
+1. XP2 corrections are received by a standalone Veripos Spotbeam antenna for application in Seapath
 
 ## Applanix application
 Notes for correction services applied to Applanix POS MV systems.
