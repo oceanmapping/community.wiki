@@ -26,6 +26,12 @@ These tools are intended to give users the same plotting and reporting functions
 
 Instructions for data acquisition and processing are presented in the following sections.  Suggestions are welcome for improving the workflow in each application.
 
+## Display resolution
+These interfaces were developed using 1920 x 1080 display resolution.  Current versions may not appear correctly on other display configurations (e.g., image below).
+
+Future work will try to address this limitation.  In the meantime, please change your display resolution to 1920 x 1080 if you encounter any layout issues (and reach out to the MAC if they persist).
+
+<img src="https://github.com/oceanmapping/community/blob/main/MAC%20tools%20layout%20issue%20requires%201920%20x%201080%20display%20res.png" alt="Swath coverage plotter layout issues on a high-resolution display" width="800">
 
 # Swath Coverage Plotter
 The swath coverage plotter extracts the outermost soundings (flagged 'valid') and plots these with a variety of filtering and plotting options.  Currently only .all and .kmall are supported.
@@ -92,7 +98,7 @@ The plotter will parse each file, extract the outermost soundings and associated
 
 The **Plot** tab includes a variety of plotting options, such as setting custom plot limits and title information; adding lines representing swath angles or multiples of water depth; coloring and scaling by various runtime parameters and filter results; and setting the plot order for new and archive data.
 
-The **Filter** tab provides options to mask data that are not representative of typical performance, such as soundings that may have been inadvertantly limited by the runtime coverage limits (degrees or meters) or those with anomalous backscatter (reflectivity) values.
+The **Filter** tab provides options to mask data that are not representative of typical performance, such as soundings that may have been inadvertently limited by the runtime coverage limits (degrees or meters) or those with anomalous backscatter (reflectivity) values.
 
 <br clear="left"/>
 
