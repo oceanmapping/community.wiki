@@ -36,7 +36,7 @@ Customer support:
 
 1. [Software downloads and release notes](https://qps.nl/downloads/)
 1. [QPS Support Desk](https://qpssoftware.atlassian.net/servicedesk/customer/user/login?destination=portals) - Support tickets, voting, and contact
-1. [Qimera system requirements](https://confluence.qps.nl/qimera/2.4/en/qimera-system-requirements-226733615.html) - recommended hardware and setup
+1. [Qimera system requirements](https://qps.nl/qimera/all-specifications/) - recommended hardware and setup
     1. Seemingly small differences in graphics cards and data storage can strongly impact the user experience!
 ## R2Sonic
 ## RDI
