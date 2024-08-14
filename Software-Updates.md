@@ -44,9 +44,9 @@ Customer support:
 ## Seabird
 ## Seapath
 ## Simrad
-1. [Current EK80 software and release notes](https://www.kongsberg.com/maritime/products/ocean-science/ocean-science/es_scientific/ek80/ek80sw/)
+1. [Current EK80 software and release notes](https://www.kongsberg.com/discovery/ocean-science/ek80-family/ek80/)
     1. Download links are handled through your Simrad representative or Simrad Dealer Club
-1. [Other Simrad software](https://www.kongsberg.com/maritime/support/simradsupport/simradsw/) - Including EK60, ME70, etc.
+1. [Other Ocean Science support](https://www.kongsberg.com/discovery/ocean-science/) - Including EK80, EC150, ME70, etc.
 
 ## Sippican
 ## Turo
