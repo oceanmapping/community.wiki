@@ -22,7 +22,8 @@ SIS 5 users with latest-generation EM124/304/712/2040 systems are encouraged to 
 
 1. [EM update notifications](https://www.kongsberg.com/discovery/support/newsletter-mapping/) - _**Recommended:**_ Sign up for notifications about EM, EA, and SBP software updates
     1. _Note: disable ad blockers if the sign-up fields do not display_
-1. [Documents and Downloads](https://www.kongsberg.com/maritime/support/document-and-downloads/software-downloads/) - Note that EM and SIS software require login 
+1. [Software Downloads](https://www.kongsberg.com/discovery/support/software-downloads/) - Note that EM and SIS software require login 
+1. [Product Support](https://www.kongsbergdiscovery.net/) - Manuals, datagram format descriptions, and other support
 
 
 Customer support:
