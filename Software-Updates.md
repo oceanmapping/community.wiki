@@ -18,7 +18,7 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## iXBlue
 
 ## Kongsberg
-SIS 5 users with latest-generation EM124/304/712/2040 systems are strongly urged to update to v5.12.2 and verify current firmware with Kongsberg support.  
+SIS 5 users with latest-generation EM124/304/712/2040 systems are encouraged to update to v5.12.3 and verify current firmware with Kongsberg support.  
 
 1. [EM update notifications](https://www.kongsberg.com/maritime/products/ocean-science/mapping-systems/multibeam-echo-sounders/em-news-updates/) - _**Recommended:**_ Sign up for notifications about EM, EA, and SBP software updates
     1. _Note: disable ad blockers if the sign-up fields do not display_
