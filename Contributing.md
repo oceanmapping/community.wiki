@@ -48,7 +48,7 @@ Please contact us at [omcadmin@ccom.unh.edu](mailto:omcadmin@ccom.unh.edu) to pr
 For specific inquiries, contact the Admins at:
 * [Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee
 * [Shannon Hoy](mailto:shannon.hoy@noaa.gov), NOAA Office of Ocean Exploration and Research
-* [Colleen Peters](mailto:colleen.peters@km.kongsberg.com), Kongsberg Maritime 
+* [Colleen Peters](mailto:colleen.peters@kd.kongsberg.com), Kongsberg Discovery
 
 ## Contributors
 Please list your name, affiliation and any specialty topics that serve as a particular field of expertise. Please also note if you are a moderator of a particular page/article/topic.
@@ -59,4 +59,4 @@ Please list your name, affiliation and any specialty topics that serve as a part
 * Erin Heffron, Ocean Mapping Services
 * Thomas Morrow, NOAA Office of Ocean Exploration and Research
 * Lindsay Gee
-* Kate von Krusenstiern, OceanX
+* Kate von Krusenstiern
