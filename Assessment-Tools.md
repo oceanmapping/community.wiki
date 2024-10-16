@@ -26,6 +26,8 @@ These tools are intended to give users the same plotting and reporting functions
 
 Instructions for data acquisition and processing are presented in the following sections.  Suggestions are welcome for improving the workflow in each application.
 
+Examples and use cases for these assessment tools have been presented at various workshops, including the [2023 INMARTECH MAC workshop](https://github.com/oceanmapping/community/blob/main/INMARTECH%202023%20-%20Jerram%20-%20MAC%20Workshop.pdf) and 2024 RVTEC MAC breakout session (demonstration, slides pending).
+
 ## Display resolution
 These interfaces were developed using 1920 x 1080 display resolution.  Current versions may not appear correctly on other display configurations (e.g., image below).
 
