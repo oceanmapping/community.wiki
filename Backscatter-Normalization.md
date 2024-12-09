@@ -8,8 +8,8 @@ Having the ability to display the calibrated seafloor backscatter during acquisi
 
 ## Normalization vs. Calibration
 There are two types of backscatter calibration:
-• Relative calibration, ensuring consistency between all measurements from one system or between systems, without a reference of the absolute backscatter level. May also be called normalization.
-• Absolute calibration, referenced to the absolute backscatter level.
+* Relative calibration, ensuring consistency between all measurements from one system or between systems, without a reference of the absolute backscatter level. May also be called normalization.
+* Absolute calibration, referenced to the absolute backscatter level.
 
 # Purposes
 
