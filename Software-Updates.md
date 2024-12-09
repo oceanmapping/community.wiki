@@ -20,16 +20,17 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## Kongsberg
 SIS 5 users with latest-generation EM124/304/712/2040 systems are encouraged to update to v5.12.3 and verify current firmware with Kongsberg support.  
 
-1. [EM update notifications](https://www.kongsberg.com/discovery/support/newsletter-mapping/) - _**Recommended:**_ Sign up for notifications about EM, EA, and SBP software updates
+1. [EM update notifications](https://www.kongsberg.com/discovery/support/newsletter-mapping/) - _**Recommended:**_ Sign up for notifications about EM and SBP software updates
     1. _Note: disable ad blockers if the sign-up fields do not display_
-1. [Software Downloads](https://www.kongsberg.com/discovery/support/software-downloads/) - Note that EM and SIS software require login 
+1. [Software Downloads](https://www.kongsberg.com/discovery/support/software-downloads/) 
 1. [Product Support](https://www.kongsbergdiscovery.net/) - Manuals, datagram format descriptions, and other support
 
 
 Customer support:
-1. [Kongsberg Maritime - General](https://www.kongsberg.com/maritime/support/) - Search topics and find contact information
-1. [KM-Support App (iPhone/Android)](https://www.kongsberg.com/maritime/support/km-support-app/) - Quickly connect to support engineers
-1. [US - Kongsberg Underwater Technology, LLC](https://www.kongsberg.com/maritime/contact/our-offices/united-states-seattle-underwater-llc/) - US sales and support based in Lynnwood, WA
+1. [Kongsberg Discovery- General](https://www.kongsberg.com/discovery/support/) - Search topics and find contact information
+1. [KM-Support App (iPhone/Android)](https://www.kongsberg.com/maritime/support/km-support-app/) - Quickly connect to support engineers (works for Kongsberg Discovery too). If you are having a critical issue, please CALL. 
+1. [US - Kongsberg Discovery U.S.](https://www.kongsberg.com/discovery/contact/where-to-buy/?selectedOffice=201849) - US sales and support based in Lynnwood, WA, [KD US Customer Support](mailto:support.lynnwood@kd.kongsberg.com)
+1.[KD Hydrographic Customer Support (Horten)](mailto:support.umap@kd.kongsberg.com)
 
 ## NORBIT
 ## QPS
