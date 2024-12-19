@@ -17,6 +17,9 @@ The SAT is critical to ensure full functionality (e.g., fulfilling contract and 
 1. [Midwater feature detection](https://github.com/oceanmapping/community/wiki/Water-Column-Mapping)
 1. [Interference and synchronization testing](https://github.com/oceanmapping/community/wiki/Water-Column-Mapping#synchronization)
 
+## Site selection
+The [MBES Test Site Database](https://arcg.is/0XHHjj) includes waypoints, settings, and related reports for a number of 'proven' test sites around the world.  New sites are added as they are [documented by the MAC](https://mac.unols.org/reports/) and [submitted by users](https://forms.gle/BKLprAqVuwJZQ5zNA).
+
 # Quality Assurance Testing
 After the SAT is completed, the testing process can be repeated with routine Quality Assurance Testing (QAT) to verify performance (and more rapidly fix problems) throughout the service life of the mapping system.
 
