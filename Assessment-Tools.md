@@ -20,13 +20,18 @@ The standalone Python apps are available through several avenues for different u
 1. **Python folks**: source code is available in the [multibeam_tools](https://github.com/MBAdv/multibeam_tools) repository.
 
 ## Using the tools
-These tools are intended to give users the same plotting and reporting functions used by the MAC for routine performance testing (e.g., sea acceptance trials and quality assurance testing).  Currently, only Kongsberg data formats are supported.
+These tools are intended to give users the same plotting and reporting functions used by the MAC for routine performance testing (e.g., [sea acceptance trials](https://github.com/oceanmapping/community/wiki/Sea-Acceptance-Testing) and quality assurance testing).  Currently, only Kongsberg data formats are supported.
 
 **Hint: Most of the app features include tooltips; just hover over a button, list, or checkbox to get more information!**
 
-Instructions for data acquisition and processing are presented in the following sections.  Suggestions are welcome for improving the workflow in each application.
-
 Examples and use cases for these assessment tools have been presented at various workshops, including the [2023 INMARTECH MAC workshop](https://github.com/oceanmapping/community/blob/main/INMARTECH%202023%20-%20Jerram%20-%20MAC%20Workshop.pdf) and 2024 RVTEC MAC breakout session (demonstration, slides pending).
+
+As always, suggestions are welcome for improving the workflow in each application.
+
+## Collecting the data
+Instructions for data acquisition and processing are presented in the following sections.  Appropriate site selection and acquisition parameters are critical for meaningful assessment.
+
+As a starting point, the [MBES Test Site Database](https://arcg.is/0XHHjj) is routinely updated with 'proven' swath coverage and accuracy test sites (in addition to calibration sites) that may be helpful for your planning purposes.  Many of these sites and settings are documented in [MAC reports](https://mac.unols.org/reports/) alongside performance plots generated with these tools, all publicly available for reference with your system.  
 
 ## Display resolution
 These interfaces were developed using 1920 x 1080 display resolution.  Current versions may not appear correctly on other display configurations (e.g., image below).
