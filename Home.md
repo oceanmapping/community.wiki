@@ -15,7 +15,7 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
-1. Make a test plan with the [MAC Test Site Database](https://arcg.is/HP9Hf0) and [share your sites](https://forms.gle/qn2jx4sPomV3oq3a9) with the world (EK cals too!)
+1. Make a test plan with the [Echosounder Test Site Database](https://arcg.is/HP9Hf0) and [share your sites](https://forms.gle/qn2jx4sPomV3oq3a9) with the world (EK cals too!)
 1. Check out the [Multibeam Survey Planning Template](https://github.com/oceanmapping/community/wiki/Data-Acquisition#planning-surveys) to help science parties define their mapping goals
 1. Help out your navigators with the [ECDIS Converter](https://github.com/oceanmapping/community/wiki/Assessment-Tools#ecdis-converter) for survey line plans
 1. Share non-commercial news under the [Community Announcements and Awareness](https://github.com/oceanmapping/community/discussions/categories/community-announcements-and-awareness) section
