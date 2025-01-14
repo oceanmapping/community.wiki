@@ -23,6 +23,7 @@ Links to data repositories and planning resources
 1. [EMODnet Bathymetry](https://www.emodnet-bathymetry.eu/data-products) - European data portal, including access requests for non-public data
 1. [AusSeabed Data Portal](https://www.ausseabed.gov.au/data) - Australian marine data resources, including national compilations and regional surveys 
 1. [SCUFN](https://www.gebco.net/about_us/committees_and_groups/scufn/) - find a seafloor feature name, or submit a name for a new seafloor feature!
+1. [GeoMapApp](https://www.geomapapp.org/_) - visualize a variety of geoscience datasets on top of the GMRT base map
 
 ## Planning surveys
 1. [NOAA Tides & Currents](https://tidesandcurrents.noaa.gov/stations.html?type=Water+Levels) - predicted and verified tides for planning and processing
