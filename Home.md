@@ -115,6 +115,8 @@ Beyond the critical role of [safety of navigation](https://oceanservice.noaa.gov
 1. routing [global submarine cables](https://www.submarinecablemap.com/)
 1. catching up to maps of [our moon](https://www.google.com/moon/) and [Mars](https://www.google.com/mars/)
 
+The [Seabed 2030 project](https://seabed2030.org/) describes number of [use cases and benefits](https://seabed2030.org/wp-content/uploads/2024/10/SEABED-2030-Compendium-of-Seabed-Mapping-Use-Cases-031024.pdf) of ocean mapping. 
+
 ## Multibeam Advisory Committee
 The NSF-funded [Multibeam Advisory Committee (MAC)](https://mac.unols.org) was established in 2010 to support high-quality multibeam data collection in the U.S. Academic Research Fleet (USARF).  Typical MAC support follows a [prioritized list of steps](https://github.com/oceanmapping/community/blob/main/MAC_SAT_QAT_checklist_example_2021.pdf), adapted for each interaction to address the vessel's science needs within the constraints of ship scheduling and working areas.  All reports are publicly available for reference.
 
