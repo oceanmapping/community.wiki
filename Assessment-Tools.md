@@ -24,7 +24,7 @@ These tools are intended to give users the same plotting and reporting functions
 
 **Hint: Most of the app features include tooltips; just hover over a button, list, or checkbox to get more information!**
 
-Examples and use cases for these assessment tools have been presented at various workshops, including the [2023 INMARTECH MAC workshop](https://github.com/oceanmapping/community/blob/main/INMARTECH%202023%20-%20Jerram%20-%20MAC%20Workshop.pdf) and 2024 RVTEC MAC breakout session (demonstration, slides pending).
+Examples and use cases for these assessment tools have been presented at various workshops, including the [2023 INMARTECH MAC workshop](https://github.com/oceanmapping/community/blob/main/INMARTECH%202023%20-%20Jerram%20-%20MAC%20Workshop.pdf) and [2024 RVTEC MAC breakout](https://youtu.be/SkKiuSMcxpI?si=Cj5Agd2aUQvNTcWh) session.
 
 As always, suggestions are welcome for improving the workflow in each application.
 
