@@ -64,6 +64,11 @@ Multibeam water column data is typically processed with special modules built in
 1. [QPS FM Midwater](https://qps.nl/fledermaus/) - standalone water column data processing
 1. [QPS Qimera](https://qps.nl/qimera/) - bathymetry and water column data processing
 
+There are also some open-source packages or software for multibeam water column data processing: 
+1. [CoFFee](https://github.com/alexschimel/CoFFee) - MATLAB toolbox including functions for water column data [visualization](https://github.com/alexschimel/CoFFee/wiki/1.2.-Convert-a-file-to-access-water%E2%80%90column-data) and [processing](https://github.com/alexschimel/CoFFee/wiki/5.6.-Stack-water%E2%80%90column-data)
+1. [Espresso](https://github.com/alexschimel/Espresso) - standalone Windows application with graphical user interface, based on CoFFee.
+1. [themachinethatgoesping ](https://github.com/themachinethatgoesping) - Python package. See [tutorials](https://github.com/themachinethatgoesping/tutorials). 
+
 # Data management
 Water column data rates can far exceed other typical data streams during a cruise.  This section provides some examples of how plan and manage the data flow and storage.
 
