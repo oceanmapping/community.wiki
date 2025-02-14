@@ -35,6 +35,8 @@ Advantages and tradeoffs of acquisition settings:
 
 # Kongsberg multibeam
 
+The EM series multibeam systems by Kongsberg discovery record data in specific datagrams encoded as binary files in the old *.all format, or the new *.kmall format. Water-column data are recorded in dedicated datagrams that may be saved with the other datagrams, but are most commonly recorded as a separate *.wcd (or *.kmwcd) file. Thus, processing Kongsberg multibeam water-column data usually relies on processing *.all/*.wcd pairs or *.kmall/*.kmwcd pairs.
+
 # Reson multibeam
 
 # Synchronization
