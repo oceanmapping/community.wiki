@@ -91,6 +91,11 @@ Below are a few helpful resources to find, manage and evaluate ocean mapping dat
 1. [Cloud Compare](https://www.danielgm.net/cc/) - a tool for visualizing multibeam data and doing simple analysis.
 1. [kepler.gl](https://kepler.gl) - geospatial analysis tool for large-scale data sets.
 
+## Large File Transfer
+If you have to send large files to customer support or the MAC for assistance or evaluation, here are some free internet browser-based tools:
+1. [sendgb](https://www.sendgb.com/)
+1. [WeTransfer](https://wetransfer.com/)
+
 ## Best practices
 1. [Ocean Best Practices](https://www.oceanbestpractices.org/) - a repository for ocean science SOPs from around the world
 1. [IHO-IO GEBCO Cookbook](https://www.gebco.net/data_and_products/gebco_cook_book/) - a technical reference manual focused on how to build grids
