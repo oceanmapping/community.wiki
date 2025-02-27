@@ -114,8 +114,8 @@ Reference points are presented below for several common sensors (alphabetical or
 | Applanix POS MV               | Falling edge                                | [Applanix manual](https://github.com/oceanmapping/community/blob/main/Applanix_POS_MV_v5_PPS_falling_edge.PNG)|
 | Seapath                       | Rising edge                                 | [Seapath 320 manual](https://github.com/oceanmapping/community/blob/main/Seapath_320_PPS_rising_edge.PNG)|
 
-1. Separate TX and RX array offsets for all models except EM2040P; ice-protected systems must still be measured on array faces, not ice windows
-1. EM2040P and PHS use a single reference point at the center of the combined transducer unit
+1. Separate TX and RX array offsets for all models except EM2040P, 2040PHS, and possibly 2040C; note that ice-protected systems must be measured on transducer array faces, not ice windows
+1. EM2040P and PHS (and possibly C) use a single reference point at the center of the combined transducer unit
 1. Bracket reference point, if applicable; otherwise, alongship position of TX array center and athwartship/vertical positions of RX array center (see Reson spec)
 1. Applanix POS MV v5 manual (Rev. 4, section 2-8 / p. 44)
 1. Seapath MRU [mounting wizard](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target%20in%20setup%20wizard.PNG) indicates offsets to target on housing
