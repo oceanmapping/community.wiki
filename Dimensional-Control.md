@@ -78,8 +78,9 @@ Reference points are presented below for several common sensors (alphabetical or
 
 | Transducer                    | Reference Point                             | Source                 |
 |:------------------------------|:--------------------------------------------|:-----------------------|
-| Kongsberg TX/RX arrays        | Center of array face<sup>1</sup>            | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
-| Kongsberg EM2040 portable     | [Pending review]<sup>2</sup>                | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
+| Kongsberg EM TX/RX arrays     | Center of each array face<sup>1</sup>            | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM122%20transducer%20position%20and%20accuracy.PNG)|
+| Kongsberg EM2040P (portable)  | Transducer ref. point<sup>2</sup>                | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM2040P%20reference%20point%20.png)|
+| Kongsberg EM2040PHS (portable)| Transducer ref. point<sup>2</sup>                | [Kongsberg manual](https://github.com/oceanmapping/community/blob/main/Kongsberg%20EM2040PHS%20reference%20point%20.png)|
 | Norbit                        |                                             |                        |
 | Reson T20/T50                 | Sonar ref. point (see manual)<sup>3</sup>   | [Reson T-Series manual](https://github.com/oceanmapping/community/blob/main/Reson%20T-Series%20reference%20point.PNG)|
 | Reson 7125                    |                                             |                        |
@@ -113,8 +114,8 @@ Reference points are presented below for several common sensors (alphabetical or
 | Applanix POS MV               | Falling edge                                | [Applanix manual](https://github.com/oceanmapping/community/blob/main/Applanix_POS_MV_v5_PPS_falling_edge.PNG)|
 | Seapath                       | Rising edge                                 | [Seapath 320 manual](https://github.com/oceanmapping/community/blob/main/Seapath_320_PPS_rising_edge.PNG)|
 
-1. For all EM models, including most EM2040 (narrow beamwidths / large arrays); need to verify for arrays with ice protection
-1. Need to verify whether all EM2040 models use separate array offsets or if some use a bracket location
+1. Separate TX and RX array offsets for all models except EM2040P; ice-protected systems must still be measured on array faces, not ice windows
+1. EM2040P and PHS use a single reference point at the center of the combined transducer unit
 1. Bracket reference point, if applicable; otherwise, alongship position of TX array center and athwartship/vertical positions of RX array center (see Reson spec)
 1. Applanix POS MV v5 manual (Rev. 4, section 2-8 / p. 44)
 1. Seapath MRU [mounting wizard](https://github.com/oceanmapping/community/blob/main/Seapath%20MRU%205plus%20reference%20target%20in%20setup%20wizard.PNG) indicates offsets to target on housing
@@ -140,7 +141,8 @@ The MAC has developed a waterline worksheet intended for Kongsberg installations
 
 1. Make a copy of the (read-only) [waterline worksheet](https://docs.google.com/spreadsheets/d/18RuH-6TFXN0uOwjN7U-rCR3rWg1q5dJMyQjMAjSYDQw/edit?usp=sharing)
 1. Follow the instructions to update each field in green with offsets, reference points, and draft readings
-1. Configure the WL result in SIS under Installation Parameters --> Transducer Setup.
+1. Configure the WL result in SIS under Installation Parameters --> Transducer Setup
+1. Contact the MAC at [mac-help@unols.org](mailto:mac-help@unols.org) with any questions, suggestions, or errors 
 
 ![Overview of MAC waterline worksheet](https://github.com/oceanmapping/community/blob/main/MAC%20Kongsberg%20Waterline%20Worksheet%20example%2020230223.PNG)
 
