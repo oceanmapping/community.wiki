@@ -31,7 +31,7 @@ The GEBCO Technical Sub-Committee for Undersea Mapping (TSCOM) has been working 
 Route planning functionality is offered as a tool entitled "Waypoints and Survey Planner" which can be found under the Portals menu.  This feature allows the user to click within the map interface to define a route and/or create parallel survey lines at a set distance apart. The resulting waypoints can subsequently be exported for use in a variety of other software packages.  More information describing the waypoint and survey planner tool can be found in the [GeoMapApp User Guide](https://app.geomapapp.org/gma_html/help/User_Guide/User_Guide.pdf)
 
 ## Route planning with Bathy Globe Gap Filler
-[Bathy Globe Gap Filler](https://ccom.unh.edu/vislab/tools/gapfiller/) is a software tool designed to support planning for transit and area mapping.  Gap filler provides the latest versions of GEBCO bathymetry as context for planning. The tool offers automatic overlap adjustments, polygon filling, plan statistics, and automatic transit planning.  More details can be found in the [Gap Filler Manual](https://ccom.unh.edu/vislab/downloads/BathyGlobeGapFillerManual_2.1.pdf)
+[Bathy Globe Gap Filler](https://ccom.unh.edu/vislab/tools/gapfiller/) is a software tool designed to support planning for transit and area mapping.  Gap filler provides the latest versions of GEBCO bathymetry as context for planning. The tool offers automatic overlap adjustments, polygon filling, plan statistics, and automatic transit planning. See the current Gap Filler manual at the link above for more details.
 
 # Data acquisition
 ## Vessel speed
