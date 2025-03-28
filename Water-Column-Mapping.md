@@ -89,6 +89,8 @@ A variety of methods are in development for multibeam backscatter calibration, w
 
 Single-beam and split-beam scientific (fishery) echosounders have traditionally been calibrated for target strength using a reference sphere with known acoustic properties.  The sphere suspended on a series of lines and moved throughout the echosounder field of view; the measured and modeled TS values are then compared to quantify _in situ_ biases across the beam pattern.
 
+For example, the CRIMAC SFI survey reports from [2023](https://www.hi.no/hi/nettrapporter/toktrapport-en-2024-7) and [2024](https://www.hi.no/hi/nettrapporter/toktrapport-en-2025-6) provide in-depth discussions of calibration procedures, noise assessments, and the corresponding improvements in data quality with a full suite of EK80 systems.
+
 ## Calibration resources
 The following documents provide guidance on calibration procedures:
 1. Simrad EK calibration procedure
