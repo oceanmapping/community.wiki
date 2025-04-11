@@ -29,7 +29,7 @@ SIS 5 users with latest-generation EM systems are encouraged to update and verif
 Customer support:
 1. [Kongsberg Discovery- General](https://www.kongsberg.com/discovery/support/) - Search topics and find contact information
 1. [KM-Support App (iPhone/Android)](https://www.kongsberg.com/maritime/support/km-support-app/) - Quickly connect to support engineers (works for Kongsberg Discovery too). If you are having a critical issue, please CALL. 
-1. [US - Kongsberg Discovery U.S.](https://www.kongsberg.com/discovery/contact/where-to-buy/?selectedOffice=201849) - US sales and support based in Lynnwood, WA, [KD US Customer Support](mailto:support.lynnwood@kd.kongsberg.com)
+1. [US - Kongsberg Discovery U.S.](https://www.kongsberg.com/discovery/contact/where-to-buy/?selectedOffice=201849) - US sales and support based in Lynnwood, WA (email [KD US Customer Support](mailto:support.lynnwood@kd.kongsberg.com))
 1. [KD Hydrographic Customer Support (Horten)](mailto:support.umap@kd.kongsberg.com)
 
 ## NORBIT
