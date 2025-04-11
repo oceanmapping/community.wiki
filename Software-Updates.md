@@ -18,7 +18,7 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 ## iXBlue
 
 ## Kongsberg
-SIS 5 users with latest-generation EM124/304/712/2040 systems are encouraged to update to v5.12.3 and verify current firmware with Kongsberg support.  
+SIS 5 users with latest-generation EM systems are encouraged to update and verify current firmware with Kongsberg support.  
 
 1. [EM update notifications](https://www.kongsberg.com/discovery/support/newsletter-mapping/) - _**Recommended:**_ Sign up for notifications about EM and SBP software updates
     1. _Note: disable ad blockers if the sign-up fields do not display_
