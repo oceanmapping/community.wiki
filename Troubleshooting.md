@@ -64,7 +64,15 @@ Solutions proposed here:
 1. do not replace (but should highlight) guidance provided by manufacturers
 
 # Kongsberg
-EM and SIS topics
+Kongsberg technical support is available 24/7 through:
+1. Email at [discovery.support@kd.kongsberg.com](mailto:discovery.support@kd.kongsberg.com)
+1. Phone through your [Discovery Support](https://www.kongsberg.com/discovery/support/) region
+1. KM-Support app in the [App Store](https://apps.apple.com/nl/app/km-support/id1503204461?l=en) and [Google Play](https://play.google.com/store/apps/details?id=com.zegeba.kongsberg.support)
+
+## Telnet logging
+Including a telnet log can be one of the most helpful steps in communicating with Kongsberg support. Follow the [telnet instructions](https://kongsbergdiscovery.net/em/0103024/) to log and send this information during troubleshooting.
+
+As a best practice, several mapping vessels start a telnet sessions and log the output to a new text file during every PU startup / power cycle sequence to have a clear record of PU messages during routine operations.
 
 ## EM hardware
 ### Missing RX sectors / RX card reseating
