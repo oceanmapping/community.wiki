@@ -22,7 +22,11 @@ POS MV users can enable KM Binary output with the following steps:
     1. provide the POS serial number
     1. request the latest POSConfig utility and an activation code for KM Binary output
 1. Run the POSConfig utility and enable 'Option 37' (KM Binary) with the activation code
-1. Configure Input/Output Ports Set-Up --> Binary on Ethernet --> Enable KM Binary format at 100 Hz
+1. Configure Input/Output Ports Set-Up --> Binary on Ethernet --> Enable 'KMB' format with following settings:
+    1. 100 Hz update rate
+    1. Roll positive with port side up
+    1. Pitch positive with bow up
+    1. Heave positive up
 
 ## CARIS
 ## Edgetech
