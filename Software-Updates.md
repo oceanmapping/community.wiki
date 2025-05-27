@@ -11,14 +11,16 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 
 ## Applanix
 1. [General Support](https://www.applanix.com/contact.htm#support)
-1. [Product EOL Tables](https://www.applanix.com/support/eol-tables.htm)
+1. [Product EOL Tables](https://www.applanix.com/support/eol-tables.htm) (scroll down)
 
 ## CARIS
 ## Edgetech
 ## iXBlue
 
 ## Kongsberg
-SIS 5 users with latest-generation EM systems are encouraged to update and verify current firmware with Kongsberg support.  
+SIS 5 users with latest-generation EM systems are encouraged to update and verify current firmware with Kongsberg support.
+
+NOTE: Before updating to SIS 5.14.X, all Kongsberg software, files, and folders from previous versions MUST be deleted. Failure to delete these may result in communication ('socket closed') errors between the HWS (PC running SIS) and the PU. This issue requires a completely fresh reinstall from a separate laptop cabled directly to the PU.
 
 1. [EM update notifications](https://www.kongsberg.com/discovery/support/newsletter-mapping/) - _**Recommended:**_ Sign up for notifications about EM and SBP software updates
     1. _Note: disable ad blockers if the sign-up fields do not display_
