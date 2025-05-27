@@ -18,7 +18,7 @@ For Kongsberg users, it is typically simpler / better to provide position, attit
 
 POS MV users can enable KM Binary output with the following steps:
 1. Update POSView to 11.7 or later
-1. Contact Applanix remote support:
+1. Contact [Applanix support](mailto:marinesupport@applanix.com):
     1. provide the POS serial number
     1. request the latest POSConfig utility and an activation code for KM Binary output
 1. Run the POSConfig utility and enable 'Option 37' (KM Binary) with the activation code
