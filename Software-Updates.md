@@ -13,6 +13,17 @@ Wherever possible, the MAC suggests that manufacturers provide a public overview
 1. [General Support](https://www.applanix.com/contact.htm#support)
 1. [Product EOL Tables](https://www.applanix.com/support/eol-tables.htm) (scroll down)
 
+### KM Binary output from POS MV
+For Kongsberg users, it is typically simpler / better to provide position, attitude, and attitude velocities in KM Binary format over ethernet (and may be required for [some installations](https://github.com/oceanmapping/community/issues/55)).
+
+POS MV users can enable KM Binary output with the following steps:
+1. Update POSView to 11.7 or later
+1. Contact Applanix remote support:
+    1. provide the POS serial number
+    1. request the latest POSConfig utility and an activation code for KM Binary output
+1. Run the POSConfig utility and enable 'Option 37' (KM Binary) with the activation code
+1. Configure Input/Output Ports Set-Up --> Binary on Ethernet --> Enable KM Binary format at 100 Hz
+
 ## CARIS
 ## Edgetech
 ## iXBlue
