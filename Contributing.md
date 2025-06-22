@@ -47,7 +47,7 @@ Please contact us at [omcadmin@ccom.unh.edu](mailto:omcadmin@ccom.unh.edu) to pr
 
 For specific inquiries, contact the Admins at:
 * [Kevin Jerram](mailto:mac-help@unols.org), UNH CCOM-JHC, Multibeam Advisory Committee
-* [Shannon Hoy](mailto:shannon.hoy@noaa.gov), NOAA Office of Ocean Exploration and Research
+* [Shannon Hoy](mailto:shannon.hoy@seiriossolutions.com), Seirios Solutions
 * [Colleen Peters](mailto:colleen.peters@kd.kongsberg.com), Kongsberg Discovery
 
 ## Contributors
