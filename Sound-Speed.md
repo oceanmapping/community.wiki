@@ -21,21 +21,25 @@ This is typically measured directly (e.g., Reson SVP-70 probe) or calculated fro
 1. near the transducer to provide near-real-time sound speed at the face, or
 1. in a flow-through system with an intake near the transducer.
 
-Where possible, in situ measurement near the transducer face is preferable for quickly and accurately capturing transients in the upper surface layers.  The flow-through approach may be necessary in some cases (e.g., icebreakers), at the risks of temperature changes between intake and measurement and the associated time lag, depending on layout of the intake system and speed of flow.
+Where possible, in situ measurement near the transducer face is preferable for quickly and accurately capturing transient conditions in the upper surface layers, where the impacts on beamforming, beamsteering, and refraction correction are most significant. The flow-through approach may be necessary in some cases (e.g., icebreakers), at the risks of temperature changes between intake and measurement and the associated time lag, depending on layout of the intake system and speed of flow.
 
-Increasing insulation and reducing residence times can improve the flow-through measurements.  Conversely, mixing in a large-volume sea chest (especially with any outflows nearby) may delay and alter the flow-through measurement to the point that it is no longer applicable for multibeam operations.
+Increasing insulation and reducing residence times can improve the flow-through measurements.  Conversely, mixing in a large-volume sea chest (especially with any outflows nearby) may delay and/or alter the flow-through measurement to the point that it is no longer applicable for multibeam operations.
 
 In all cases, the intake or sensor must be exposed to the same water flowing over the transducer.  This is generally not a concern with a well-mixed upper layer extending below the hull draft, but becomes important when transmitting and sampling at significantly different depths / hull locations across steep temperature and/or salinity gradients between upper surface layers.
 
 ## Tips
-Recommend cleaning the probe before deployment--if the probe is not measuring sound velocity accurately, it can have a cascading effect. SIS will reject the probe if the values are out of range (1400-1700m/s). The RESON SVP 70, for example, flatlines at 1350 when the probe is covered in growth! Cleaning is, of course, dependent on logistics and diver availability if the probe is not otherwise accessible. 
+Probes should be cleaned routinely and before deployment for mapping missions. If the probe is not measuring sound speed accurately, it can have a cascading effect. For instance, SIS will reject the probe data if the values are out of range (1400-1700 m/s) and the RESON SVP 70 flatlines at 1350 when the probe is covered in growth.
+
+Cleaning is, of course, dependent on logistics and diver availability if the probe is not otherwise accessible. It is strongly recommended to have backup probes in place or available to swap out (without hauling out). The importance of transducer ('surface') sound speed cannot be overstated for multibeam mapping, and incorrect values can easily invalidate an entire survey without recourse in post-processing.
 
 [Add additional topics for transducer sound speed]
 
 # Profile
-A profile of the sound speed structure between the transducer and the seafloor is required to compensate for refraction effects ("raytracing") and correctly georeference each bottom detection.  It is often assumed that the profile represents a uniform local structure; however, the oceanographic conditions are always changing and it is not uncommon to observe variability across the swath (e.g., ref work by JHC).
+A profile of the sound speed structure between the transducer and the seafloor is required to compensate for refraction effects ("raytracing") and correctly georeference each bottom detection.  It is often assumed that the profile represents a uniform local structure; however, oceanographic conditions are always changing and it is common to observe variability across the swath (e.g., internal waves between oceangraphic layers of different density).
 
-Profiles are typically collected with XBTs, CTDs, and UCTDs.
+This variability cannot be captured by single-point profiles, and can manifest in a variety of time-varying swath artifacts (e.g., 'ripples' or 'waves' in the swath) as the vessel moves through a non-uniform sound speed environment.
+
+Profiles are typically collected at single-point locations with XBTs and CTDs, with more frequenty profiling through underway systems such as UCTDs and MVPs. Continuous, broad-scale sound speed environment monitoring is an area of active research, such as using autonomous underwater vehicles to conduct frequent profiles in the vicinity of a multibeam survey, and assessing real-time water column data from multibeam and fishery echosounders to identify and track mixed layer depths.  
 
 ## XBT
 [XBT topics]
