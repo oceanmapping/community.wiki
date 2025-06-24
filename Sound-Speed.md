@@ -2,9 +2,15 @@
 This section is under development. If you have expertise in sound speed profiling and processing, please reach out to the admins at omcadmin@ccom.unh.edu to become a contributor today!
 
 # Overview
-The sound speed environment fundamentally impacts the operation of a multibeam system.  This environment is always changing, and care must be taken to sufficiently capture its variability.   
+The oceanographic environment impacts multibeam data quality through several fundamental processes related to [sound speed](https://www.hydro-international.com/content/article/sound-speed-or-sound-velocity-profiling-which-is-technically-correct?utm_source=newsletter&utm_medium=email&utm_campaign=Newsletter+%7C+Hydro+%7C++24-06-2025&sid=19721):
+1. Beam forming and spacing at the transducer
+1. Beam steering and stabilization at the transducer
+1. Refraction correction along ray path of each beam
+1. Range calculation along the ray path of each beam
 
-Data quality depends directly on acquiring and applying correct sound speed information at the transducer (or the 'surface') and in the water column.  There are no replacements for in situ measurements.
+Many of the properties that control sound speed also factor into acoustic attenuation and, consequently, backscatter / reflectivity measurements from the seafloor and water column.
+
+This environment is always changing and there are no replacements for in situ measurements. Care must be taken to sufficiently capture its variability at the transducer and in the water column in order to correctly position and characterize acoustic returns across the entire swath. 
 
 # Transducer
 Sound speed at the transducer face [directly affects the beamforming and beamsteering capabilities](https://www.mdpi.com/1996-1073/14/17/5267) of a multibeam echosounder.  Most, if not all, multibeam echosounders require transducer sound speed information to enable transmission or allow acquisition.  **_A fixed value should never be used during normal survey operations._**
