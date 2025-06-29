@@ -113,7 +113,7 @@ When TS information is critical, calibration should be completed:
 1. after data collection for verification
 
 ## Modes to calibrate
-The following tables outline typical Simrad EK60/80 TX calibration parameters and their purposes
+The following tables outline typical Simrad EK60/80 TS calibration parameters and their purposes.
 
 ## CW pulse parameters
 The following pulse parameters and sphere properties have historically been used for fisheries research.
@@ -149,8 +149,8 @@ New wideband transceiver hardware supports a massive range of CW and FM pulse pa
 
 | Frequency | Pulse length | Pulse form<sup>1</sup> | Power  | Ramping        | Purposes       | Sphere    |
 |:------------|:-----------|:-----------------------|:-------|----------------|:---------------|:----------|
-| 32-45 kHz   |[pending]   | LFM Up                 | Max    | Fast           | WC structure   | [pending] |
-| 45-90 kHz   | [pending]  | LFM Up                 | Max    | Fast           | WC structure   | [pending] |
+| 32-45 kHz   | 1 ms       | LFM Up                 | Max    | Fast           | WC structure   | [pending] |
+| 45-90 kHz   | 1 ms       | LFM Up                 | Max    | Fast           | WC structure   | [pending] |
 | 95-140 kHz  | 1 ms       | LFM Up                 | Max    | Fast           | WC structure   | [pending] |
 | 160-250 kHz | 1 ms       | LFM Up                 | Max    | Fast           | WC structure   | 25 mm WC<sup>2</sup> |
 | 275-450 kHz | 1 ms       | LFM Up                 | Max    | Fast           | WC structure   | 25 mm WC<sup>2</sup> |
@@ -160,7 +160,7 @@ New wideband transceiver hardware supports a massive range of CW and FM pulse pa
 25 mm Tungsten Carbide used but not recommended for all systems
 
 ## Warnings
-Some systems are not authorized or recommended for FM use (e.g., ES18-11 transducer) as these frequency ranges may cause damage.  In some cases, FM use is recommended only after reducing power from 2000 W to 1000 W.  Seek guidance from Kongsberg / Simrad for FM limitations with specific hardware.
+Some systems are not authorized or recommended for FM use (e.g., ES18-11 transducer) as these frequency ranges may cause damage.  In some cases, FM use is recommended only after reducing power from 2000 W to 1000 W.  Seek guidance from Kongsberg / Simrad for FM limitations with specific hardware and/or FM-ready transducer options.
 
 Questions:
 1. What FM params are becoming standard for fisheries?
