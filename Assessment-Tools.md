@@ -36,7 +36,7 @@ As a starting point, the [MBES Test Site Database](https://arcg.is/0XHHjj) is ro
 ## Display resolution
 These interfaces were developed using 1920 x 1080 display resolution.  Current versions may not appear correctly on other display configurations (e.g., image below).
 
-Future work will try to address this limitation.  In the meantime, please change your display resolution to 1920 x 1080 if you encounter any layout issues (and reach out to the MAC if they persist).
+Future work will try to address this limitation.  In the meantime, please change your display resolution to 1920 x 1080 and ensure display scaling is set to 100% if you encounter any layout issues (and reach out to the MAC if they persist).
 
 <img src="https://github.com/oceanmapping/community/blob/main/MAC%20tools%20layout%20issue%20requires%201920%20x%201080%20display%20res.png" alt="Swath coverage plotter layout issues on a high-resolution display" width="800">
 
