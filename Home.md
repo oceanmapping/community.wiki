@@ -55,7 +55,7 @@ Resources for other systems, from the surface through the sediments.
 
 ## Kongsberg Resources
 Kongsberg multibeam systems are installed widely throughout the UNOLS fleet.  As with all manufacturer-specific topics on the wiki, the references and guidance provided below are intended for quick reference and do not constitute an endorsement.
-1. [Kongsberg Discovery Documentation site](https://www.kongsbergdiscovery.net/) - manuals, technical notes, datasheets, etc.
+1. [Kongsberg Discovery Documentation](https://www.kongsbergdiscovery.net/) - manuals, technical notes, datasheets, etc.
 1. [Kongsberg Discovery Software Downloads](https://www.kongsberg.com/discovery/support/software-downloads/) - installation files and release notes.
 1. [Kongsberg Discovery Software Licenses](https://www.kongsberg.com/discovery/support/software-licenses/) - use this form to request a new license, upgrades, add-on features and demo licenses.
 1. [Kongsberg Discovery Global Support](https://www.kongsberg.com/discovery/support/) - if you have a critical issue, **CALL**. Follow up with an email - include the name of the vessel, model system, software version, etc. to help speed up the response times. Support is global, but start with your main support contact - they will forward the issue to Horten if additional assistance is needed - this helps keep everyone in the loop to track down issues and solutions!
