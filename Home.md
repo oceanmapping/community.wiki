@@ -1,6 +1,8 @@
 ![SF Bay sand waves [https://maps.ccom.unh.edu/portal/apps/webappviewer/index.html?id=c006169df0c84097a0f943b3ef027e67]](https://github.com/oceanmapping/community/blob/main/oceanmapping%20community%20wiki%20banner%20SF%20Bay%20ESRI%20CCOM%20map%20server%20narrow%20v2.PNG)
 
-The **Ocean Mapping Community Wiki** is a collaborative space to share multibeam, split-beam, and sub-bottom expertise from the global ocean mapping community.  
+The **Ocean Mapping Community Wiki** is a collaborative space to share multibeam, split-beam, and sub-bottom expertise from the global ocean mapping community. 
+
+[Live locations of global research vessels](https://mfphub.global/)
 
 Resources, best practices, and 'lessons learned' are welcome with the aim of improving data quality for all. Please consider [contributing](#contributing) in your area of interest or joining the public [discussions](https://github.com/oceanmapping/community/discussions) and [troubleshooting](https://github.com/oceanmapping/community/issues) forums.
 
