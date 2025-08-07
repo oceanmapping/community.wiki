@@ -58,7 +58,8 @@ Kongsberg multibeam systems are installed widely throughout the UNOLS fleet.  As
 1. [Kongsberg Discovery Documentation site](https://www.kongsbergdiscovery.net/) - manuals, technical notes, datasheets, etc.
 1. [Kongsberg Discovery Software Downloads](https://www.kongsberg.com/discovery/support/software-downloads/) - installation files and release notes.
 1. [Kongsberg Discovery Software Licenses](https://www.kongsberg.com/discovery/support/software-licenses/) - use this form to request a new license, upgrades, add-on features and demo licenses.
-1. [Kongsberg Discovery Support](https://www.kongsberg.com/discovery/support/) - if you have a critical issue, **CALL**. Follow up with an email - include the name of the vessel, model system, software version, etc. to help speed up the response times. Support is global, but start with your main support contact - they will forward the issue to Horten if additional assistance is needed - this helps keep everyone in the loop to track down issues and solutions!
+1. [Kongsberg Discovery Global Support](https://www.kongsberg.com/discovery/support/) - if you have a critical issue, **CALL**. Follow up with an email - include the name of the vessel, model system, software version, etc. to help speed up the response times. Support is global, but start with your main support contact - they will forward the issue to Horten if additional assistance is needed - this helps keep everyone in the loop to track down issues and solutions!
+1. [Kongsberg Discovery Support Form](https://www.kongsberg.com/discovery/support/hydrographic-support/) - select your regional KD office and fill out this form for support with seafloor mapping products. 
 
 ## ADCP resources
 1. [UHDAS](https://currents.soest.hawaii.edu/uhdas_home/) - University of Hawaii Data Acquisition System for ADCPs
