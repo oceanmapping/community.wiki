@@ -171,6 +171,7 @@ Axis and sign conventions are presented below for several hardware manufacturers
 | **Software**     |**+X**|**+Y**|**+Z**|**+Roll**|**+Pitch**|**+Heading**|**+Heave**|**+Waterline**| **Source** |
 |Caris HIPS/SIPS   | STBD | FWD  | DOWN | PORT UP | BOW UP   | COMPASS    | (needed) | (needed)     | [Caris HIPS/SIPS v8.1 manual](https://github.com/oceanmapping/community/blob/main/Caris%20axis%20and%20sign%20conventions.PNG)|
 |QPS Qimera        | FWD  | STBD | UP   | PORT UP | BOW UP   | COMPASS    | DOWN     | Draft and HADR<sup>8</sup>| [Qimera v2.5 manual](https://qpssoftware.scrollhelp.site/qimera/2.5/qimera-vessel-editor)|
+|QPS Qinsy         | STBD  | FWD | UP   | PORT UP | BOW UP   | COMPASS    | UP       || Qinsy manual |
 
 1. iXBlue alongship (X), athwartship (Y), and vertical (Z) axes are named '1', '2', and '3', respectively.
 1. Reson conventions may differ between models and documents (e.g., T50 dual-head drawings are +X forward, +Y starboard, Z+ down)
