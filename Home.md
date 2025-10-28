@@ -15,6 +15,7 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
+1. Take a look at Kongsberg's new [SIS 5 best practices](https://kongsbergdiscovery.net/em/0139430/) tech note 
 1. Check out the [MFP research vessel map](https://mfphub.global/) to find out where your friends are! 
 1. [Life and Science at Sea](https://repository.oceanbestpractices.org/handle/11329/2608) covers a wealth of seagoing experience and practical guidance
 1. Find the [RVTEC 2024 presentations](https://youtube.com/playlist?list=PLK1ksry28z-HAybbzu2z4cOFxNyLOleqt&si=WeSqIs9RMlYMtHik) on YouTube (e.g., [EK80 Best Practices](https://youtu.be/eA_Lsb116fA?si=Wpb96nXgBmoWukOv) and [MAC Assessment Tools demo](https://youtu.be/SkKiuSMcxpI?si=ld8k4xLKWj59sgKD))
