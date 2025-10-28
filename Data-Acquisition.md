@@ -82,7 +82,38 @@ Secondary or 'backup' navigation sources should be logged to the raw files, if p
 For this reason, it is important that all configurations and offsets for secondary or 'backup' navigation sources be fully reviewed and calibrated (patch tested) to the same standard as the primary navigation source.  Given the challenge of finding suitable time and locations for emergency patch tests, it is often most efficient and least risky to patch test all navigation sources using the same site at the start of the field season or before major survey missions. See the [MBES Test Site Database](https://arcg.is/1GC04u0) and [Calibration](https://github.com/oceanmapping/community/wiki/Calibration-(Patch-Test)) sections for more information, and reach out to the [OMC Admins](mailto:omcadmin@ccom.unh.edu) with any feedback or questions on these topics.
 
 ## Runtime parameters
-Recommended settings for typical surveys will depend on the systems that are being run. It is generally recommended to start with a 'baseline' or 'automatic' setup for the particular system, then dial it in according to the depth, weather conditions, substrate, etc. 
+Recommended settings depend on the survey goals and systems in use. It is generally recommended to start with a 'baseline' or 'automatic' setup and then dial it in according to the depth, weather conditions, substrate, etc., as necessary to maintain high swath quality and coverage.
+
+The following settings can be considered a 'starting point' for general mapping with Kongsberg EM systems. Depth gates MUST be adjusted to accommodate the changing seafloor and avoid losing data. Note: these are similar to the [swath coverage testing parameters](https://github.com/oceanmapping/community/wiki/Assessment-Tools#runtime-parameters), which are meant to illustrate performance under 'typical' mapping conditions.
+
+| Parameter               | Recommended | Notes                       |
+|-------------------------|-------------|-----------------------------|
+| **Depth mode**          | Automatic   |                             |
+| **Dual swath**          | Dynamic     |                             |
+| **FM Transmission**     | Enabled     | Read checkbox carefully <sup>1</sup>|
+| **Max angles (deg)**    | 75°/75°     | 70°/70° for some systems    |
+| **Max coverage (m)**    | Maximum     | Varies by model             |
+| **Depth limits**        | As needed   | Adjust as needed<sup>2</sup>|
+| **TX power**            | Maximum     | 0 dB                        |
+| **Frequency**           | Typical     | Match 'typical' mapping freq. <sup>3</sup>|
+| **Pitch stabilization** | Enabled     |                             |
+| **Alongship direction** | 0           |                             |
+| **Auto tilt**           | Off         |                             |
+| **Yaw stabilization**   | RMH         | Relative Mean Heading (Med.)|
+| **Enable scanning**     | Off         |                             |
+| **Spike filter**        | Medium      |                             |
+| **Range gate**          | Normal      |                             |
+| **Phase ramp**          | Normal      |                             |
+| **Penetration filter**  | Off         |                             |
+| **Slope filter**        | Checked     |                             |
+| **Aeration filter**     | Unchecked   |                             |
+| **Sector tracking**     | Unchecked   |                             |
+| **Interference filter** | Unchecked   |                             |
+
+1. The FM checkbox *enables* or *disables* this option, depending on software version; ensure the correct selection to enable FM transmission as needed
+1. Operator should monitor the system and adjust depth gates as necessary to reduce outliers while ensuring a sufficient buffer to accommodate changes
+1. If user-selectable, the frequency range should match that used for ‘typical’ mapping operations (e.g., as a starting point, 40-100 kHz for EM712, 70-100 kHz for EM710, and 300 kHz for EM2040, unless otherwise specified)
+
 
 ### Filters
 **Penetration Filter Strength**: Kongsberg recommends that you keep the penetration filter **OFF** unless you actually observe penetration issues. The penetration filter forces the bottom detector to look for a weaker signal shallower than the strongest and best bottom candidate. Penetration issues will be visible in the Water Column window -- the bottom detections around nadir will start tracking on subbottom layers. In areas without penetration, this filter may lead to detections above the bottom. This may show up as 'lifted' seafloor along nadir going up and down slopes; in this case, the penetration filter is leading to tracking on strong sidelobes from up-slope.
