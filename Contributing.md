@@ -13,6 +13,7 @@ The topics below are high priority for development; some may have placeholders o
 
 Sections can start small and snowball, so reach out if you'd like to contribute!
 
+1. More examples of synchronization schemes for different systems, ships, operating priorities, etc.
 1. Checklist for SIS uninstall/reinstall/upgrade steps
 1. Recommendations for [backscatter processing](https://github.com/oceanmapping/community/wiki/Backscatter-Processing): tips, tricks, workflows, processing guides...
 1. [Bathymetry processing](https://github.com/oceanmapping/community/wiki/Multibeam-Data-Processing) - what's on your mind?
