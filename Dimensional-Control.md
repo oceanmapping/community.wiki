@@ -156,7 +156,9 @@ For example, the Kongsberg reference frame convention is presented below.
 
 Axis and sign conventions are presented below for several hardware manufacturers (alphabetical order).  All units are meters and degrees unless otherwise noted.
 
-*It is always recommended to confirm these conventions with the most recent manufacturer documentation.  Sources are linked if publicly available; otherwise, please consult the manufacturer.*
+For linear offsets, this online [Convention Translator](https://convtrans.lovable.app/) can be used to verify conversions among several common sonar and software providers.
+
+*It is always recommended to confirm these conventions with the most recent manufacturer documentation (and update the wiki accordingly).  Sources are linked if publicly available; otherwise, please consult the manufacturer.*
 
 | **System**       |**+X**|**+Y**|**+Z**|**+Roll**|**+Pitch**|**+Heading**|**+Heave**|**+Waterline**| **Source** |
 |:-----------------|:-----|:-----|:-----|:--------|:---------|:-----------|:---------|:-------------|:-----------|
