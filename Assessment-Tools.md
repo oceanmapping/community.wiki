@@ -10,6 +10,7 @@ Multibeam assessment tools described here include:
 1. [GMRT Downloader](#gmrt-downloader)
 
 # Distribution
+## Current versions
 The most recent releases are available as fully packaged .exe files through GitHub.
 
 To download the .exe, click 'Assets' under each release linked below. Source code is available within the GitHub repository for each assessment tool.
@@ -22,6 +23,7 @@ To download the .exe, click 'Assets' under each release linked below. Source cod
 1. [SAT Planner](https://github.com/seamapper/SAT_Planner/releases)
 1. [GMRT Downloader](https://github.com/seamapper/GMRTdownloader/releases)
 
+## Older versions
 Older versions are available through [Google Drive](https://drive.google.com/drive/folders/1i6765f_Ga6J33L5kWuED7sVCuwf7q-fR?usp=sharing) (with [version notes](https://docs.google.com/document/d/18XU4z0LjhTxsW8WDP8iiTGI03OooAcq_qZrLkN11Yto/edit#heading=h.gc51zfpr1aug)).
 
 1. Download, unzip, and run the .exe (similar to Sound Speed Manager).
