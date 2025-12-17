@@ -15,13 +15,16 @@ The most recent releases are available as fully packaged .exe files through GitH
 
 To download the .exe, click 'Assets' under each release linked below. Source code is available within the GitHub repository for each assessment tool.
 
-1. [Swath Coverage Plotter](https://github.com/seamapper/SwathCoverage/releases)
+1. [Swath Coverage Plotter](https://github.com/seamapper/SwathCoverage/releases)<sup>1</sup>
 1. [Swath Accuracy Plotter](https://github.com/seamapper/SwathAccuracy/releases)
-1. [BIST Plotter]()
-1. [ECDIS Converter]()
-1. [File Trimmer]()
+1. [BIST Plotter](https://github.com/seamapper/BISTplotter/releases)
+1. [ECDIS Converter](https://drive.google.com/file/d/1dl2yCqfYsemyBW-KYU0KUNrTGhNtmhuf/view?usp=drive_link) (zipped on Google Drive)
+1. [File Trimmer](https://drive.google.com/file/d/17MitEip9ro3fIMEEzDiBs6vSnVi_pmXU/view?usp=drive_link) (zipped on Google Drive)
 1. [SAT Planner](https://github.com/seamapper/SAT_Planner/releases)
 1. [GMRT Downloader](https://github.com/seamapper/GMRTdownloader/releases)
+
+<sup>1</sup>Download the associated KMALL to PKL Converter for processing large swath coverage datasets
+
 
 ## Older versions
 Older versions are available through [Google Drive](https://drive.google.com/drive/folders/1i6765f_Ga6J33L5kWuED7sVCuwf7q-fR?usp=sharing) (with [version notes](https://docs.google.com/document/d/18XU4z0LjhTxsW8WDP8iiTGI03OooAcq_qZrLkN11Yto/edit#heading=h.gc51zfpr1aug)).
