@@ -1,25 +1,35 @@
 # Overview
 Multibeam assessment tools described here include:
 
-1. [Swath Coverage Plotter](#swath-coverage-plotter) v0.2.3
-1. [Swath Accuracy Plotter](#swath-accuracy-plotter) v0.1.2
-1. [BIST Plotter](#bist-plotter) v0.2.5
-1. [File Trimmer](#file-trimmer) v0.1.5
-1. [ECDIS Converter](#ecdis-converter) v0.1.0
+1. [Swath Coverage Plotter](#swath-coverage-plotter)
+1. [Swath Accuracy Plotter](#swath-accuracy-plotter)
+1. [BIST Plotter](#bist-plotter)
+1. [ECDIS Converter](#ecdis-converter)
+1. [File Trimmer](#file-trimmer)
+1. [SAT Planner](#sat-planner)
+1. [GMRT Downloader](#gmrt-downloader)
 
-## Distribution
-The standalone Python apps are available through several avenues for different users:
+# Distribution
+The most recent releases are available as fully packaged .exe files through GitHub.
 
-1. **Typical users**: each app is packaged with all libraries and zipped for easy download on [Google Drive](https://drive.google.com/drive/folders/1i6765f_Ga6J33L5kWuED7sVCuwf7q-fR?usp=sharing) (with [version notes](https://docs.google.com/document/d/18XU4z0LjhTxsW8WDP8iiTGI03OooAcq_qZrLkN11Yto/edit#heading=h.gc51zfpr1aug)).
-    1. Just download, unzip, and run the .exe (similar to Sound Speed Manager).
-    1. The zipped packages are not available through GitHub due to file size limits.
+To download the .exe, click 'Assets' under each release linked below. Source code is available within the GitHub repository for each assessment tool.
 
-1. **GitHub users**: apps and libraries are packaged in the [multibeam_tools_distribution](https://github.com/MBAdv/multibeam_tools_distribution) repository.
-    1. Due to GitHub's file size limits, these are not zipped and may be more cumbersome to download for normal use. Versions may be lagging behind the Google Drive distribution due to (user) errors working with GitHub.
+1. [Swath Coverage Plotter](https://github.com/seamapper/SwathCoverage/releases)
+1. [Swath Accuracy Plotter](https://github.com/seamapper/SwathAccuracy/releases)
+1. [BIST Plotter]()
+1. [ECDIS Converter]()
+1. [File Trimmer]()
+1. [SAT Planner](https://github.com/seamapper/SAT_Planner/releases)
+1. [GMRT Downloader](https://github.com/seamapper/GMRTdownloader/releases)
 
-1. **Python folks**: source code is available in the [multibeam_tools](https://github.com/MBAdv/multibeam_tools) repository.
+Older versions are available through [Google Drive](https://drive.google.com/drive/folders/1i6765f_Ga6J33L5kWuED7sVCuwf7q-fR?usp=sharing) (with [version notes](https://docs.google.com/document/d/18XU4z0LjhTxsW8WDP8iiTGI03OooAcq_qZrLkN11Yto/edit#heading=h.gc51zfpr1aug)).
 
-## Using the tools
+1. Download, unzip, and run the .exe (similar to Sound Speed Manager).
+1. The zipped packages for older versions are not available through GitHub due to file size limits.
+
+Source code for older versions is available in the [multibeam_tools](https://github.com/MBAdv/multibeam_tools) repository.
+
+# Using the tools
 These tools are intended to give users the same plotting and reporting functions used by the MAC for routine performance testing (e.g., [sea acceptance trials](https://github.com/oceanmapping/community/wiki/Sea-Acceptance-Testing) and quality assurance testing).  Currently, only Kongsberg data formats are supported.
 
 **Hint: Most of the app features include tooltips; just hover over a button, list, or checkbox to get more information!**
@@ -28,7 +38,7 @@ Examples and use cases for these assessment tools have been presented at various
 
 As always, suggestions are welcome for improving the workflow in each application.
 
-## Collecting the data
+# Collecting the data
 Instructions for data acquisition and processing are presented in the following sections.  Appropriate site selection and acquisition parameters are critical for meaningful assessment.
 
 As a starting point, the [MBES Test Site Database](https://arcg.is/0XHHjj) is routinely updated with 'proven' swath coverage and accuracy test sites (in addition to calibration sites) that may be helpful for your planning purposes.  Many of these sites and settings are documented in [MAC reports](https://mac.unols.org/reports/) alongside performance plots generated with these tools, all publicly available for reference with your system.  
@@ -792,5 +802,12 @@ _Note: In order to support waypoints outside of the designated UTM zone, [utm.to
 
 ## Feedback
 Please provide feedback to mac-help@unols.org if you encounter (format-compatible) text file inputs that do not parse correctly or find export files that do not load properly into other systems.
+
+# SAT Planner
+In development. See the readme section for the [SAT Planner](https://github.com/seamapper/SAT_Planner)
+
+# GMRT Downloader
+In development. See the readme section for the [GMRT Downloader](https://github.com/seamapper/GMRTdownloader)
+
 
 
