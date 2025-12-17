@@ -15,7 +15,7 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
-1. Download new releases of the [Assessment Tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) and let us know what you think
+1. New releases of the [Assessment Tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) are available for download and feedback
 1. Review the recommended [SIS 5 setup](https://kongsbergdiscovery.net/em/0139430/) and [Runtime Parameters](https://github.com/oceanmapping/community/wiki/Data-Acquisition#runtime-parameters) as helpful starting points
 1. Check out the [MFP research vessel map](https://mfphub.global/) to find your friends on the high seas 
 1. [Life and Science at Sea](https://repository.oceanbestpractices.org/handle/11329/2608) covers a wealth of seagoing experience and practical guidance
