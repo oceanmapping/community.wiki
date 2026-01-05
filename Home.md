@@ -15,6 +15,7 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
+1. RVTEC 2025 [recordings](https://youtube.com/playlist?list=PLK1ksry28z-HPX1jUWRtGVoSZlNQyciro&si=xNdlfoevQow65MED) and [slides](https://www.unols.org/event/meeting/unols-2025-rvtec-meeting) are now available
 1. New releases of the [Assessment Tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) are available for download and feedback
 1. Review the recommended [SIS 5 setup](https://kongsbergdiscovery.net/em/0139430/) and [Runtime Parameters](https://github.com/oceanmapping/community/wiki/Data-Acquisition#runtime-parameters) as helpful starting points
 1. Check out the [MFP research vessel map](https://mfphub.global/) to find your friends on the high seas 
