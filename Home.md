@@ -15,13 +15,15 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
+1. Make a test plan with the [Echosounder Test Site Database](https://arcg.is/0j5qLj3) or [SAT/QAT Planner](https://github.com/seamapper/SAT_Planner)
+1. Already have a plan? [Share your test sites](https://forms.gle/qn2jx4sPomV3oq3a9) with the world (EK cals too!) and help others assess their systems
 1. RVTEC 2025 [recordings](https://youtube.com/playlist?list=PLK1ksry28z-HPX1jUWRtGVoSZlNQyciro&si=xNdlfoevQow65MED) and [slides](https://www.unols.org/event/meeting/unols-2025-rvtec-meeting) are now available
 1. New releases of the [Assessment Tools](https://github.com/oceanmapping/community/wiki/Assessment-Tools) are available for download and feedback
 1. Review the recommended [SIS 5 setup](https://kongsbergdiscovery.net/em/0139430/) and [Runtime Parameters](https://github.com/oceanmapping/community/wiki/Data-Acquisition#runtime-parameters) as helpful starting points
 1. Check out the [MFP research vessel map](https://mfphub.global/) to find your friends on the high seas 
 1. [Life and Science at Sea](https://repository.oceanbestpractices.org/handle/11329/2608) covers a wealth of seagoing experience and practical guidance
 1. Find the [RVTEC 2024 presentations](https://youtube.com/playlist?list=PLK1ksry28z-HAybbzu2z4cOFxNyLOleqt&si=WeSqIs9RMlYMtHik) on YouTube (e.g., [EK80 Best Practices](https://youtu.be/eA_Lsb116fA?si=Wpb96nXgBmoWukOv) and [MAC Assessment Tools demo](https://youtu.be/SkKiuSMcxpI?si=ld8k4xLKWj59sgKD))
-1. Make a test plan with the [Echosounder Test Site Database](https://arcg.is/yOmjD) and [share your sites](https://forms.gle/qn2jx4sPomV3oq3a9) with the world (EK cals too!)
+1. Make a test plan with the [Echosounder Test Site Database](https://arcg.is/0j5qLj3) and [share your sites](https://forms.gle/qn2jx4sPomV3oq3a9) with the world (EK cals too!)
 1. Check out the [Multibeam Survey Planning Template](https://github.com/oceanmapping/community/wiki/Data-Acquisition#planning-surveys) to help science parties define their mapping goals
 1. Help out your navigators with the [ECDIS Converter](https://github.com/oceanmapping/community/wiki/Assessment-Tools#ecdis-converter) for survey line plans
 1. Share non-commercial news under the [Community Announcements and Awareness](https://github.com/oceanmapping/community/discussions/categories/community-announcements-and-awareness) section
