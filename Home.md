@@ -15,6 +15,7 @@ We hope you'll [add your expertise](https://github.com/oceanmapping/community/wi
 See the [Contribution Guidelines](https://github.com/oceanmapping/community/wiki/Contributing) to see who is contributing and how we are moderating the site content.
 
 ## Recently updated
+1. SIS 5 users rejoice: Kongsberg now offers [transducer impedance measurment](https://www.kongsberg.com/what-we-do/ocean-space/seafloor-mapping/em/impedance-measurement-service/) without touching the cables
 1. Make a test plan with the [Echosounder Test Site Database](https://arcg.is/0j5qLj3) or [SAT/QAT Planner](https://github.com/seamapper/SAT_Planner)
 1. Already have a plan? [Share your test sites](https://forms.gle/qn2jx4sPomV3oq3a9) with the world (EK cals too!) and help others assess their systems
 1. RVTEC 2025 [recordings](https://youtube.com/playlist?list=PLK1ksry28z-HPX1jUWRtGVoSZlNQyciro&si=xNdlfoevQow65MED) and [slides](https://www.unols.org/event/meeting/unols-2025-rvtec-meeting) are now available
